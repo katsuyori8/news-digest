@@ -1,11 +1,99 @@
 {
- "updated": "2026-11-28T23:36:45.130425+00:00",
+ "updated": "2026-11-29T06:10:53.500193+00:00",
  "items": [
   {
-   "title": "Watch Saturday's Scottish Premiership highlights",
-   "desc": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell.",
-   "link": "https://www.bbc.com/sport/videos/cq0k6ndr73zko",
-   "time": "2026-11-28T22:28:25+00:00",
+   "title": "Derby day arrives as Liverpool find belief again with Iraola",
+   "desc": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
+   "link": "https://www.bbc.com/sport/football/articles/cmn4k7vdqx4vo",
+   "time": "2026-11-29T06:08:23+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+   "desc": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+   "link": "https://www.bbc.com/news/articles/cm3vgznnkdqdo",
+   "time": "2026-11-29T06:00:15+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "The Beach Boys co-founder Mike Love dies aged 85",
+   "desc": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+   "link": "https://www.bbc.com/news/articles/cw0k6n23453jo",
+   "time": "2026-11-29T05:58:50+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+   "desc": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+   "link": "https://www.bbc.com/news/articles/cmd7122nrnygo",
+   "time": "2026-11-29T04:12:53+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+   "desc": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
+   "link": "https://www.bbc.com/news/articles/crp3evzxy71lo",
+   "time": "2026-11-29T02:37:22+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Google halts 'illegal construction' of Belgian AI data centre",
+   "desc": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+   "link": "https://www.bbc.com/news/articles/c9m2jz4vnmreo",
+   "time": "2026-11-29T02:28:05+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+   "desc": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+   "link": "https://www.bbc.com/news/articles/c58j4mw1ndwyo",
+   "time": "2026-11-29T02:17:31+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "The backlash over 'fake' assistance dogs",
+   "desc": "More people are using medical assistance dogs - but it's creating tensions",
+   "link": "https://www.bbc.com/news/articles/ck1l0e2rdyd1o",
+   "time": "2026-11-29T00:42:38+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
+   "desc": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
+   "link": "https://www.bbc.com/food/articles/cxe89zqpepvvo",
+   "time": "2026-11-29T00:33:05+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+   "desc": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+   "link": "https://www.bbc.com/news/articles/cm98x7ky84g7o",
+   "time": "2026-11-29T00:06:11+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+   "desc": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+   "link": "https://www.bbc.com/news/articles/cqlym41jnezgo",
+   "time": "2026-11-28T23:14:55+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Selby, Williams and Wilson progress at UK Championship",
+   "desc": "Defending champion Mark Selby moves into the last 16 of the UK Championship with a comfortable 6-2 win over Matthew Selt, while Mark Williams defeats Stephen Maguire 6-5 in a see-saw affair at York Barbican.",
+   "link": "https://www.bbc.com/sport/snooker/articles/ckpqr55y9yj0o",
+   "time": "2026-11-28T22:33:50+00:00",
    "cat": "sport",
    "top": false
   },
@@ -58,12 +146,12 @@
    "top": true
   },
   {
-   "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-   "desc": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
-   "link": "https://www.bbc.com/news/articles/cmd7122nrnygo",
-   "time": "2026-11-28T21:06:28+00:00",
+   "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+   "desc": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+   "link": "https://www.bbc.com/news/articles/c6wy4wkkd97no",
+   "time": "2026-11-28T20:57:51+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Pochettino's Man Utd in crisis after Brentford battering",
@@ -94,15 +182,7 @@
    "desc": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
    "link": "https://www.bbc.com/news/articles/cm62pnnv5q4po",
    "time": "2026-11-28T19:54:16+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-   "desc": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
-   "link": "https://www.bbc.com/sport/football/articles/cm782446d9n6o",
-   "time": "2026-11-28T19:39:15+00:00",
-   "cat": "sport",
+   "cat": "world",
    "top": false
   },
   {
@@ -151,7 +231,7 @@
    "link": "https://www.bbc.com/news/articles/c84gnq3qq9rno",
    "time": "2026-11-28T18:01:05+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Difficult to be positive after Brentford loss - Pochettino",
@@ -183,7 +263,7 @@
    "link": "https://www.bbc.com/news/articles/cm752q30q5leo",
    "time": "2026-11-28T16:53:20+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Set time aside for children to read for pleasure, schools to be told",
@@ -200,14 +280,6 @@
    "time": "2026-11-28T16:40:46+00:00",
    "cat": "uk",
    "top": false
-  },
-  {
-   "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-   "desc": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-   "link": "https://www.bbc.com/news/articles/cr9309nyg2vno",
-   "time": "2026-11-28T16:18:58+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
@@ -287,7 +359,7 @@
    "link": "https://www.bbc.com/news/articles/cm5y10yydln3o",
    "time": "2026-11-28T10:34:58+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Jake Bugg reflects on 'vulnerable' new album he almost didn't release",
@@ -314,28 +386,12 @@
    "top": false
   },
   {
-   "title": "Eight killed in Peruvian military helicopter crash",
-   "desc": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-   "link": "https://www.bbc.com/news/articles/cwp9d85mlp88o",
-   "time": "2026-11-28T04:19:16+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-   "desc": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-   "link": "https://www.bbc.com/news/articles/cq36gk151xkdo",
-   "time": "2026-11-28T04:13:45+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
    "desc": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
    "link": "https://www.bbc.com/news/articles/cq3dgp88p744o",
    "time": "2026-11-28T03:03:36+00:00",
    "cat": "cul",
-   "top": true
+   "top": false
   },
   {
    "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
@@ -343,14 +399,6 @@
    "link": "https://www.bbc.com/news/articles/cre3dj5n7dpwo",
    "time": "2026-11-28T01:55:33+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-   "desc": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
-   "link": "https://www.bbc.com/news/articles/cqkgr4g5nrnlo",
-   "time": "2026-11-28T01:31:28+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -362,14 +410,6 @@
    "top": false
   },
   {
-   "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
-   "desc": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-   "link": "https://www.bbc.com/news/articles/c65y1l9j7j9ko",
-   "time": "2026-11-28T01:12:28+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "Should I get a flu vaccine now?",
    "desc": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
    "link": "https://www.bbc.com/news/articles/cq8e018jyjngo",
@@ -378,27 +418,11 @@
    "top": false
   },
   {
-   "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-   "desc": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-   "link": "https://www.bbc.com/news/articles/cmx2898wq2qjo",
-   "time": "2026-11-28T00:56:55+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
    "desc": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
    "link": "https://www.bbc.com/news/articles/c6zxvy9j0wpjo",
    "time": "2026-11-27T22:03:22+00:00",
    "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-   "desc": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-   "link": "https://www.bbc.com/news/articles/c8wy5p4gdnwvo",
-   "time": "2026-11-27T21:55:53+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -415,14 +439,6 @@
    "link": "https://www.bbc.com/news/articles/cq074p95z4llo",
    "time": "2026-11-27T19:03:18+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "desc": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-   "link": "https://www.bbc.com/news/articles/c820q9wgrpyyo",
-   "time": "2026-11-27T18:00:40+00:00",
-   "cat": "world",
    "top": false
   },
   {
