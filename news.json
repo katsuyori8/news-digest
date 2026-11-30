@@ -1,11 +1,115 @@
 {
- "updated": "2026-11-29T22:32:04.785096+00:00",
+ "updated": "2026-11-30T03:59:15.894990+00:00",
  "items": [
   {
-   "title": "Watch: Match of the Day",
-   "desc": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
-   "link": "https://www.bbc.com/iplayer/episode/m0035186",
-   "time": "2026-11-30T00:01:59+00:00",
+   "title": "Kim Jong Un to visit China, says state media",
+   "desc": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+   "link": "https://www.bbc.com/news/articles/c6zjrp3lk84zo",
+   "time": "2026-11-30T03:37:32+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+   "desc": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+   "link": "https://www.bbc.com/news/videos/c65y190jx9gqo",
+   "time": "2026-11-30T02:40:09+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+   "desc": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+   "link": "https://www.bbc.com/news/videos/ckz74pv3q38no",
+   "time": "2026-11-30T02:00:50+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Flights delayed across US on one of busiest travel days of the year",
+   "desc": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+   "link": "https://www.bbc.com/news/articles/c6x29nl15n9po",
+   "time": "2026-11-30T01:28:40+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+   "desc": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+   "link": "https://www.bbc.com/news/articles/ckregv25130do",
+   "time": "2026-11-30T00:20:52+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+   "desc": "The party argues smart glasses should only be sold to blind or partially sighted people.",
+   "link": "https://www.bbc.com/news/articles/cke893p1zz86o",
+   "time": "2026-11-30T00:11:14+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Samaritans boss rejects calls to halt closures despite row with volunteers",
+   "desc": "The suicide prevention charity is set to close more than half of its 200 branches in the UK and Ireland.",
+   "link": "https://www.bbc.com/news/articles/cm93rdv2237vo",
+   "time": "2026-11-30T00:10:58+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Cancer-finding blood tests for patients with baffling disease",
+   "desc": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began.",
+   "link": "https://www.bbc.com/news/articles/ck62pw71237wo",
+   "time": "2026-11-30T00:10:40+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
+   "desc": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+   "link": "https://www.bbc.com/news/articles/cqn8340xvvxlo",
+   "time": "2026-11-30T00:09:35+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+   "desc": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+   "link": "https://www.bbc.com/news/articles/crgqx4dl0xqvo",
+   "time": "2026-11-30T00:02:13+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "What's a tax code? And why you should check yours",
+   "desc": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "link": "https://www.bbc.com/news/articles/cjy5xpn0n9pko",
+   "time": "2026-11-30T00:01:31+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
+   "desc": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+   "link": "https://www.bbc.com/sport/tennis/articles/c6174941dke1o",
+   "time": "2026-11-29T23:53:23+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+   "desc": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+   "link": "https://www.bbc.com/news/articles/c64gn0lkvzq9o",
+   "time": "2026-11-29T23:19:35+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Has Scotland got another three-team title race on its hands?",
+   "desc": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+   "link": "https://www.bbc.com/sport/football/articles/c6y490y2j0vjo",
+   "time": "2026-11-29T23:16:23+00:00",
    "cat": "sport",
    "top": false
   },
@@ -18,18 +122,10 @@
    "top": true
   },
   {
-   "title": "Russell's luck is bad but Mercedes' pace is frightening",
+   "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
    "desc": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
    "link": "https://www.bbc.com/sport/formula1/articles/cwe85zdmgzjeo",
    "time": "2026-11-29T21:39:57+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Who has made Troy's Premier League team of the week?",
-   "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "link": "https://www.bbc.com/sport/football/articles/cm3egp9x124lo",
-   "time": "2026-11-29T21:32:07+00:00",
    "cat": "sport",
    "top": false
   },
@@ -39,7 +135,7 @@
    "link": "https://www.bbc.com/news/articles/cmx2rd4glgy0o",
    "time": "2026-11-29T21:25:49+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Reform UK council leader voted out by own party",
@@ -63,7 +159,7 @@
    "link": "https://www.bbc.com/sport/football/articles/c9m2j7nxg8kmo",
    "time": "2026-11-29T20:44:18+00:00",
    "cat": "sport",
-   "top": false
+   "top": true
   },
   {
    "title": "Arsenal not at their best - but do they have realistic title rivals?",
@@ -71,7 +167,7 @@
    "link": "https://www.bbc.com/sport/football/articles/cmq8l3xvp0vdo",
    "time": "2026-11-29T20:30:23+00:00",
    "cat": "sport",
-   "top": true
+   "top": false
   },
   {
    "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
@@ -143,14 +239,6 @@
    "link": "https://www.bbc.com/news/articles/c60rk0kgxklzo",
    "time": "2026-11-29T17:36:28+00:00",
    "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Runners pay tribute to Olympian Ciara Mageean with coastal run",
-   "desc": "Two-time Olympic runner Ciara Mageean died at the age of 34 earlier this month.",
-   "link": "https://www.bbc.com/news/articles/cxlyl9yp23jlo",
-   "time": "2026-11-29T17:15:55+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -175,7 +263,7 @@
    "link": "https://www.bbc.com/news/articles/cmqj5envp778o",
    "time": "2026-11-29T15:50:48+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
@@ -210,20 +298,12 @@
    "top": false
   },
   {
-   "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-   "desc": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
-   "link": "https://www.bbc.com/news/articles/ckp80j72nry5o",
-   "time": "2026-11-29T13:38:36+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
    "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
    "desc": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
    "link": "https://www.bbc.com/news/videos/cm205vl77x57o",
    "time": "2026-11-29T12:45:33+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "The Beach Boys co-founder Mike Love dies aged 85",
@@ -242,34 +322,10 @@
    "top": false
   },
   {
-   "title": "Lego octopus believed to be from cargo spill 29 years ago found on beach",
-   "desc": "Adam Bailey finds a \"rare\" Lego octopus from a cargo spill that happened in 1997.",
-   "link": "https://www.bbc.com/news/articles/cwkgr7k8e82mo",
-   "time": "2026-11-29T07:23:28+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "More than 150,000 civil servants still chasing pensions a year after admin switch",
-   "desc": "Adele Dolby, from Bradford, is among thousands still waiting to receive their civil service pension.",
-   "link": "https://www.bbc.com/news/articles/cvlyj6ljk4y2o",
-   "time": "2026-11-29T07:16:34+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
    "desc": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
    "link": "https://www.bbc.com/news/articles/cmge320wven1o",
    "time": "2026-11-29T05:44:25+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-   "desc": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-   "link": "https://www.bbc.com/news/articles/c58j4mw1ndwyo",
-   "time": "2026-11-29T02:17:31+00:00",
    "cat": "world",
    "top": false
   },
@@ -287,14 +343,6 @@
    "link": "https://www.bbc.com/news/articles/ck1l0e2rdyd1o",
    "time": "2026-11-29T00:42:38+00:00",
    "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "desc": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-   "link": "https://www.bbc.com/news/articles/cqlym41jnezgo",
-   "time": "2026-11-28T23:14:55+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -318,7 +366,7 @@
    "desc": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
    "link": "https://www.bbc.com/news/articles/cm62pnnv5q4po",
    "time": "2026-11-28T19:54:16+00:00",
-   "cat": "world",
+   "cat": "sci",
    "top": false
   },
   {
@@ -327,14 +375,6 @@
    "link": "https://www.bbc.com/news/articles/c9p83xpeegz8o",
    "time": "2026-11-28T17:30:49+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "desc": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-   "link": "https://www.bbc.com/news/articles/cm752q30q5leo",
-   "time": "2026-11-28T16:53:20+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -482,22 +522,6 @@
    "top": false
   },
   {
-   "title": "Floating nature islands installed in parks as Glasgow Games legacy",
-   "desc": "The islands, being planted in five Glasgow parks, are designed to encourage wildlife and help clean the water.",
-   "link": "https://www.bbc.com/news/articles/cwe9kxdm1k4lo",
-   "time": "2026-11-27T06:19:13+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Major Thanksgiving storm brings flooding, flight delays across US",
-   "desc": "Almost one million customers in the US had no power on Thursday evening as storms descended on both US coasts, bringing wind gusts, heavy rain and flooding.",
-   "link": "https://www.bbc.com/news/articles/ckm2mz3prq77o",
-   "time": "2026-11-27T05:15:26+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
    "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
    "desc": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
    "link": "https://www.bbc.com/news/articles/c65yme31k7m2o",
@@ -538,14 +562,6 @@
    "top": false
   },
   {
-   "title": "When will Poundland shops close? Five key questions answered",
-   "desc": "Why is Poundland closing down, and what will happen to staff and suppliers?",
-   "link": "https://www.bbc.com/news/articles/c6z9d3pv93glo",
-   "time": "2026-11-26T17:21:21+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
    "title": "Millions of people to see average monthly mortgage payments rise by £100",
    "desc": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
    "link": "https://www.bbc.com/news/articles/cwg5r02zel9qo",
@@ -558,14 +574,6 @@
    "desc": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
    "link": "https://www.bbc.com/news/articles/c62klzxvyzyqo",
    "time": "2026-11-26T13:40:46+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "New boss appointed to lead Travelodge",
-   "desc": "The new CEO will lead the Thame-based company from 1 December following Jo Boydell's resignation.",
-   "link": "https://www.bbc.com/news/articles/cqx2wx89kg0eo",
-   "time": "2026-11-26T12:03:49+00:00",
    "cat": "biz",
    "top": false
   },
