@@ -1,6 +1,486 @@
 {
- "updated": "2026-12-03T00:54:06.961329+00:00",
+ "updated": "2026-12-04T01:48:43.183512+00:00",
  "items": [
+  {
+   "title": "Carney abandons 2030 climate target as his major projects bill advances",
+   "desc": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+   "link": "https://www.bbc.com/news/articles/cmdx1jkl51wlo",
+   "time": "2026-12-04T01:41:18+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "How 2026 became one of the most extraordinary weather years on record",
+   "desc": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+   "link": "https://www.bbc.com/weather/articles/ck4gn6504462o",
+   "time": "2026-12-04T00:56:00+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
+   "desc": "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see! Let’s see it!'\" the pop megastar said.",
+   "link": "https://www.bbc.com/news/articles/c69vwx1rdx18o",
+   "time": "2026-12-04T00:51:56+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+   "desc": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+   "link": "https://www.bbc.com/news/articles/ckgj3wdp62glo",
+   "time": "2026-12-04T00:22:08+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "New York City to ban fast e-bikes after fatal crashes",
+   "desc": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+   "link": "https://www.bbc.com/news/articles/c3rrgnj48p05o",
+   "time": "2026-12-04T00:19:25+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Why people see totally different social media comments",
+   "desc": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+   "link": "https://www.bbc.com/news/articles/cwn70dlxn31vo",
+   "time": "2026-12-04T00:14:54+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+   "desc": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+   "link": "https://www.bbc.com/news/articles/c8e39xwq0q35o",
+   "time": "2026-12-04T00:09:49+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Who has made Troy's Premier League team of the week?",
+   "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "link": "https://www.bbc.com/sport/football/articles/cx5y125y0rr7o",
+   "time": "2026-12-04T00:04:54+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "How raising cows taught city kids about their food",
+   "desc": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
+   "link": "https://www.bbc.com/news/articles/ck0j0llv83nno",
+   "time": "2026-12-04T00:00:08+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "'I really enjoyed that' - Allen into UK quarter-final",
+   "desc": "Northern Ireland's Mark Allen continues his return to snooker with an impressive victory over four-time world champion John Higgins in a last-16 thriller at the UK Championship.",
+   "link": "https://www.bbc.com/sport/snooker/articles/cx5y1264lg4do",
+   "time": "2026-12-03T23:52:30+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "desc": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+   "link": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
+   "time": "2026-12-03T23:02:31+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "I had chemo in a room with a picture of me on the wall, says comedian Rhod Gilbert",
+   "desc": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
+   "link": "https://www.bbc.com/news/articles/c6808154en8go",
+   "time": "2026-12-03T23:02:29+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "What we learned from Jensen Huang's tense Senate hearing",
+   "desc": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+   "link": "https://www.bbc.com/news/videos/cmwy0w15jwe9o",
+   "time": "2026-12-03T22:57:43+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
+   "desc": "BBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+   "link": "https://www.bbc.com/sport/football/articles/cr7821ved12po",
+   "time": "2026-12-03T22:53:08+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "desc": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "link": "https://www.bbc.com/news/articles/cw1l0r63np6qo",
+   "time": "2026-12-03T22:51:27+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+   "desc": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
+   "link": "https://www.bbc.com/sport/football/articles/c623jrn9k9gjo",
+   "time": "2026-12-03T22:46:44+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+   "desc": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+   "link": "https://www.bbc.com/news/articles/c933g8e8zpzro",
+   "time": "2026-12-03T22:41:31+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Bergvall rescues a point for Spurs against Fulham",
+   "desc": "In-form striker Rodrigo Muniz gives Fulham the lead in the first half, before three changes at the break by Roberto De Zerbi inspire Spurs to fight back for a draw through Lukas Bergvall's deflected effort.",
+   "link": "https://www.bbc.com/sport/football/videos/c6ly5exzvnpzo",
+   "time": "2026-12-03T22:34:40+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'I was racing' - Woods shoots 77 on Tour comeback",
+   "desc": "Tiger Woods says he felt like he \"was racing all day\" on his return to competitive golf on the PGA Tour for the first time in more than two years.",
+   "link": "https://www.bbc.com/sport/golf/articles/ckx27y6231yxo",
+   "time": "2026-12-03T22:24:58+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "desc": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "link": "https://www.bbc.com/news/articles/ck879rx3ywxxo",
+   "time": "2026-12-03T22:21:29+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+   "desc": "Sunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool's opening goal in the Black Cats' 2-1 defeat at Anfield.",
+   "link": "https://www.bbc.com/sport/football/articles/cqd01y7zvdp1o",
+   "time": "2026-12-03T22:13:20+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+   "desc": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.",
+   "link": "https://www.bbc.com/news/articles/c63egd49k3x5o",
+   "time": "2026-12-03T22:10:56+00:00",
+   "cat": "cul",
+   "top": true
+  },
+  {
+   "title": "Endrick asks to leave Real Madrid  - Friday's gossip",
+   "desc": "Endrick asks to leave Real Madrid amid interest from AC Milan, Manchester United expect at least three departures in January and Chelsea are set to offer Alex Scott a long-term contract.",
+   "link": "https://www.bbc.com/sport/football/articles/cwj3kvxxp4k7o",
+   "time": "2026-12-03T21:46:13+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "King Charles and Idris Elba to appear as double act for charity film",
+   "desc": "The monarch and the movie star mark the 50th anniversary of the King's Trust by discussing how it has helped young people.",
+   "link": "https://www.bbc.com/news/articles/cmx20wg75gw0o",
+   "time": "2026-12-03T21:36:06+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Licence fee decision will be made with cost of living in mind, PM says",
+   "desc": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+   "link": "https://www.bbc.com/news/articles/c61wrz3njvlgo",
+   "time": "2026-12-03T21:29:18+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Watch: World's largest wildlife crossing opens in California",
+   "desc": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+   "link": "https://www.bbc.com/news/videos/ckj05ny9en1go",
+   "time": "2026-12-03T20:03:29+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+   "desc": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+   "link": "https://www.bbc.com/news/articles/cmwy8161dg59o",
+   "time": "2026-12-03T19:10:57+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "A bad month for VAR - but has it actually got worse?",
+   "desc": "It has been a month of VAR controversy in the Premier League, topped by the Viktor Gyokeres saga. Is it getting worse?",
+   "link": "https://www.bbc.com/sport/football/articles/cklyew1d45xjo",
+   "time": "2026-12-03T19:02:55+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Pride and Prejudice director says new series is a 'huge responsibility'",
+   "desc": "Euros Lyn directed Neflix's Pride and Prejudice series, which stars Jack Lowden and Emma Corrin.",
+   "link": "https://www.bbc.com/news/articles/cv8e05d414l9o",
+   "time": "2026-12-03T19:01:39+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "China seeks to regulate relationships between humans and robots",
+   "desc": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+   "link": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o",
+   "time": "2026-12-03T18:53:03+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+   "desc": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+   "link": "https://www.bbc.com/news/articles/cwkgrj32pmm1o",
+   "time": "2026-12-03T18:50:25+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
+   "desc": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
+   "link": "https://www.bbc.com/news/articles/c6x28yxye5eno",
+   "time": "2026-12-03T18:44:02+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Unusual yellow warning for fog could cause longer journey times",
+   "desc": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
+   "link": "https://www.bbc.com/news/articles/cqr7gj95rxp8o",
+   "time": "2026-12-03T18:34:15+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "desc": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+   "link": "https://www.bbc.com/news/articles/cr20vzlgq2z5o",
+   "time": "2026-12-03T17:49:22+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Co-op Live substance likely to have been CS spray, police say",
+   "desc": "Fans described a \"horrible smell\" after the substance was released and people \"screaming\".",
+   "link": "https://www.bbc.com/news/articles/cmgred51znx2o",
+   "time": "2026-12-03T17:47:21+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Can't rein them in: Sam Fender and Olivia Dean track named Radio 1's song of the year",
+   "desc": "Female artists dominate, with Ella Langley and Zara Larsson also in the station's top three \"biggest songs\" of 2026.",
+   "link": "https://www.bbc.com/news/articles/cqd01yg10xz0o",
+   "time": "2026-12-03T17:46:54+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "'Landlord tax' to be introduced in Scotland, Gilruth announces in Budget",
+   "desc": "Finance Secretary Jenny Gilruth has announced the government's tax and spending plans for 2027-28.",
+   "link": "https://www.bbc.com/news/articles/c6qx5y8lgjn1o",
+   "time": "2026-12-03T17:44:42+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Failures around baby's birth contributed to death, inquest finds",
+   "desc": "Kallie Hope Watson was born on 2 August 2020 and died on 20 January 2021.",
+   "link": "https://www.bbc.com/news/articles/c9rkgr05r6r2o",
+   "time": "2026-12-03T17:40:48+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "What is the threat to online security and how worried should we be?",
+   "desc": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+   "link": "https://www.bbc.com/news/articles/c6wy4gxvxnj1o",
+   "time": "2026-12-03T17:33:59+00:00",
+   "cat": "tech",
+   "top": false
+  },
+  {
+   "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+   "desc": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+   "link": "https://www.bbc.com/news/articles/cqm2jvm4dg0mo",
+   "time": "2026-12-03T17:14:10+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Palestine Action group guilty of £1m factory damage",
+   "desc": "The group were convicted of criminal damage relating to a raid at the Instro Precision site in Kent.",
+   "link": "https://www.bbc.com/news/articles/cr894yx2yqj2o",
+   "time": "2026-12-03T17:01:50+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+   "desc": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+   "link": "https://www.bbc.com/news/articles/c63egdj4p3wqo",
+   "time": "2026-12-03T16:46:35+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "England and Wales saw record number of abortions in 2024, latest data shows",
+   "desc": "It is the highest rate per women aged 15 to 44 since the Abortion Act came into effect in 1968.",
+   "link": "https://www.bbc.com/news/articles/c6evrnepp21mo",
+   "time": "2026-12-03T16:19:02+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
+   "desc": "\"My chapter at BBC Weather will soon draw to a close,\" the long-serving presenter posted on Instagram.",
+   "link": "https://www.bbc.com/news/articles/cj752xd45702o",
+   "time": "2026-12-03T16:14:27+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "I can do better when racing Leclerc, says Hamilton",
+   "desc": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
+   "link": "https://www.bbc.com/sport/formula1/articles/cmj4rl8k8g8wo",
+   "time": "2026-12-03T15:48:27+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "The project mapping out NI's coastlines for future generations",
+   "desc": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
+   "link": "https://www.bbc.com/news/videos/cqdj1nlvzwepo",
+   "time": "2026-12-03T15:32:30+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Why are tech firms worried about our online security?",
+   "desc": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.",
+   "link": "https://www.bbc.com/news/videos/c9rkgrxn0623o",
+   "time": "2026-12-03T15:30:34+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Boy watched Lee Rigby killing before stabbings",
+   "desc": "The boy has admitted stabbing two pupils at Kingsbury High School but denies attempted murder.",
+   "link": "https://www.bbc.com/news/articles/cm9q8pwnve10o",
+   "time": "2026-12-03T15:16:24+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "desc": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+   "link": "https://www.bbc.com/news/articles/cm9w9xrkqk5no",
+   "time": "2026-12-03T14:55:41+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "£65 for seven matches - Women's World Cup praised for not pricing out fans",
+   "desc": "With tickets working out at under £10 per game, Fifa's ticket pricing for next year's Women's World Cup in Brazil is receiving plaudits.",
+   "link": "https://www.bbc.com/sport/football/articles/cmx29pk5nplvo",
+   "time": "2026-12-03T14:24:16+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+   "desc": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+   "link": "https://www.bbc.com/news/articles/cmx2905gy18qo",
+   "time": "2026-12-03T13:56:25+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Race to form new Israeli governing coalition hit by ultimatum",
+   "desc": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+   "link": "https://www.bbc.com/news/articles/cxr5g723j55ro",
+   "time": "2026-12-03T13:51:18+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "How Genk goalkeepers became envy of Europe",
+   "desc": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
+   "link": "https://www.bbc.com/sport/football/articles/cwr7gl1p8zvyo",
+   "time": "2026-12-03T13:16:31+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
+   "desc": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+   "link": "https://www.bbc.com/news/articles/c3vg2kq44gx1o",
+   "time": "2026-12-03T12:36:41+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Damon Albarn could face ban for speeding at 95mph",
+   "desc": "The singer was pulled over in his £150,000 Mercedes after undertaking a police car.",
+   "link": "https://www.bbc.com/news/articles/cmpw4nx9ggw2o",
+   "time": "2026-12-03T12:33:54+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Meet the people working to save NI's coastline from climate change",
+   "desc": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+   "link": "https://www.bbc.com/news/articles/cjg462661wxgo",
+   "time": "2026-12-03T11:26:27+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+   "desc": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+   "link": "https://www.bbc.com/news/articles/ckqx5ywn9r5lo",
+   "time": "2026-12-03T10:18:30+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
+   "desc": "Pushing Daisies creator Bryan Fuller describes him as the \"epitome of professionalism and comedic genius\".",
+   "link": "https://www.bbc.com/news/articles/cr3wgzeq9pzeo",
+   "time": "2026-12-03T10:08:54+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Record-breaking El Niño pushes global temperatures to new heights",
+   "desc": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+   "link": "https://www.bbc.com/news/articles/cklyexwdev96o",
+   "time": "2026-12-03T09:49:12+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+   "desc": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+   "link": "https://www.bbc.com/news/articles/c6jrejp0x2pyo",
+   "time": "2026-12-03T07:12:58+00:00",
+   "cat": "biz",
+   "top": false
+  },
   {
    "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
    "desc": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
@@ -10,42 +490,10 @@
    "top": false
   },
   {
-   "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
-   "desc": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
-   "link": "https://www.bbc.com/sport/football/articles/ck24e60gdq1zo",
-   "time": "2026-12-03T00:36:57+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
    "desc": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
    "link": "https://www.bbc.com/news/articles/cr62pdz2d67eo",
    "time": "2026-12-03T00:31:07+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
-   "desc": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
-   "link": "https://www.bbc.com/sport/football/articles/cwvg2r0jyx1po",
-   "time": "2026-12-03T00:16:50+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-   "desc": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-   "link": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
-   "time": "2026-12-03T00:15:42+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-   "desc": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
-   "link": "https://www.bbc.com/news/articles/cw1l0r63np6qo",
-   "time": "2026-12-03T00:10:18+00:00",
    "cat": "biz",
    "top": false
   },
@@ -54,15 +502,7 @@
    "desc": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
    "link": "https://www.bbc.com/news/articles/c6wy070x0j8do",
    "time": "2026-12-03T00:08:05+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Meet the people working to save NI's coastline from climate change",
-   "desc": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
-   "link": "https://www.bbc.com/news/articles/cjg462661wxgo",
-   "time": "2026-12-03T00:01:49+00:00",
-   "cat": "sci",
+   "cat": "tech",
    "top": false
   },
   {
@@ -74,243 +514,11 @@
    "top": false
   },
   {
-   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-   "desc": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-   "link": "https://www.bbc.com/news/articles/c6jrejp0x2pyo",
-   "time": "2026-12-03T00:01:15+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Rubio warns Ukraine war risks spreading into other countries",
-   "desc": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-   "link": "https://www.bbc.com/news/articles/cqe85n2mmkg3o",
-   "time": "2026-12-02T23:41:16+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "What video is real and what's fake from California storm?",
    "desc": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
    "link": "https://www.bbc.com/news/videos/cr20v89ey01lo",
    "time": "2026-12-02T23:24:12+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
-   "desc": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
-   "link": "https://www.bbc.com/sport/football/articles/c5n4el4kj237o",
-   "time": "2026-12-02T23:05:43+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "What footage is real and what's fake from the California floods?",
-   "desc": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding.",
-   "link": "https://www.bbc.com/news/videos/c63rg757lgpxo",
-   "time": "2026-12-02T23:02:26+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-   "desc": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-   "link": "https://www.bbc.com/news/articles/c3174x15x75wo",
-   "time": "2026-12-02T23:01:50+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "O'Sullivan beats Robertson to reach UK quarter-finals",
-   "desc": "Ronnie O'Sullivan moves into the quarter-finals of the UK Championship for the 21st time with a 6-3 victory over Neil Robertson.",
-   "link": "https://www.bbc.com/sport/snooker/articles/cm8e092d23gpo",
-   "time": "2026-12-02T23:01:45+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
-   "desc": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
-   "link": "https://www.bbc.com/sport/football/videos/cm4gnelrn81lo",
-   "time": "2026-12-02T23:00:02+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Man Utd woes continue with defeat at Newcastle",
-   "desc": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
-   "link": "https://www.bbc.com/sport/football/videos/ckn801y02leyo",
-   "time": "2026-12-02T22:43:32+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Arsenal drop points at Brentford after late Ouattara strike",
-   "desc": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford.",
-   "link": "https://www.bbc.com/sport/football/videos/cwzd9g4017n7o",
-   "time": "2026-12-02T22:38:37+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Decision on Rosebank oil field likely to be pushed into next year",
-   "desc": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-   "link": "https://www.bbc.com/news/articles/ck7823xn27q9o",
-   "time": "2026-12-02T22:37:03+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Nursery CCTV pilot to begin next year as part of broader safeguarding reforms",
-   "desc": "The pilot will test CCTV in up to 90 nurseries in England from September 2027.",
-   "link": "https://www.bbc.com/news/articles/c6n4edw1v77do",
-   "time": "2026-12-02T22:32:59+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Barcola's stoppage-time winner sinks spirited Sunderland",
-   "desc": "Bradley Barcola scores his first Premier League goal to snatch a dramatic late win for Liverpool which heaps more woe on struggling Sunderland.",
-   "link": "https://www.bbc.com/sport/football/videos/c6wy0pdq9y4wo",
-   "time": "2026-12-02T22:31:31+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
-   "desc": "Chelsea strike twice in stoppage time to secure a dramatic victory just as Crystal Palace stood on their brink of their first Premier League win under new manager Thomas Frank.",
-   "link": "https://www.bbc.com/sport/football/videos/cr8948xy92y9o",
-   "time": "2026-12-02T22:31:21+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Innocent Bellingham 'in prison' after losing appeal - Mourinho",
-   "desc": "Real Madrid boss Jose Mourinho says Jude Bellingham \"was in prison\" as he served a one-match ban for his side's 4-0 win at Real Sociedad on Wednesday.",
-   "link": "https://www.bbc.com/sport/football/articles/crd91zpll9gpo",
-   "time": "2026-12-02T22:27:57+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Prince Harry's bid for publicly funded security in UK rejected",
-   "desc": "A spokesperson for the Sussexes says Prince Harry \"wants what every husband and father needs - to know that his wife and children are safe.\"",
-   "link": "https://www.bbc.com/news/videos/cm1j6947p35lo",
-   "time": "2026-12-02T22:12:36+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Government confirm 'historic' £1.7bn rail fleet deal",
-   "desc": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-   "link": "https://www.bbc.com/news/articles/c3vg2kq44gx1o",
-   "time": "2026-12-02T22:00:36+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Duke and Duchess of Sussex denied extra police protection",
-   "desc": "A government spokesperson said it could not comment on individual security cases, but arrangements were \"rigorous and proportionate\".",
-   "link": "https://www.bbc.com/news/articles/c63dg0793zyvo",
-   "time": "2026-12-02T21:58:58+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "British runner 'critical' after Colombia crash",
-   "desc": "Mike Humphreys was close to completing his run along the length of South America for MND.",
-   "link": "https://www.bbc.com/news/articles/crp3e903v723o",
-   "time": "2026-12-02T21:57:32+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-   "desc": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
-   "link": "https://www.bbc.com/news/articles/cq98x906k86go",
-   "time": "2026-12-02T21:35:09+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Hugh Jackman 'on verge of Norwich City investment'",
-   "desc": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
-   "link": "https://www.bbc.com/news/articles/cr3wg72nzjq7o",
-   "time": "2026-12-02T21:12:25+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-   "desc": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
-   "link": "https://www.bbc.com/news/videos/cqy80jm9497go",
-   "time": "2026-12-02T20:42:41+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Public inquiry call after toxic waste documentary",
-   "desc": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
-   "link": "https://www.bbc.com/news/articles/c3j4rq072er7o",
-   "time": "2026-12-02T20:27:07+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Girl allegedly killed by stepfather, court told",
-   "desc": "Milon Matubber, who was arrested at Stansted Airport, is accused of killing 16-year-old Wania Islam.",
-   "link": "https://www.bbc.com/news/articles/ck4gn68l4n61o",
-   "time": "2026-12-02T19:12:41+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Brit Awards spotlights next big stars with Critics' Choice nominees",
-   "desc": "Three artists have been shortlisted for the award which showcases up-and-coming talent.",
-   "link": "https://www.bbc.com/news/articles/cvde164y7ypjo",
-   "time": "2026-12-02T18:51:26+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told",
-   "desc": "While MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.",
-   "link": "https://www.bbc.com/news/articles/c94gn4415lmgo",
-   "time": "2026-12-02T18:29:22+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Ex-chief inspector jailed for rape faced sack over WhatsApp messages before conviction",
-   "desc": "Glen Mahony, who was jailed for rape in November 2026, was the most senior officer in the chats.",
-   "link": "https://www.bbc.com/news/articles/c9p834lk46pmo",
-   "time": "2026-12-02T18:25:34+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Michael Sheen to play King Henry VIII in new drama series",
-   "desc": "Sheen is known for playing real-life roles, from Andrew Mountbatten-Windsor to ex-PM Tony Blair.",
-   "link": "https://www.bbc.com/news/articles/cvkg5990k5w5o",
-   "time": "2026-12-02T18:01:27+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "How Sir Michael Caine had the last laugh with his film flops",
-   "desc": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
-   "link": "https://www.bbc.com/news/articles/c90k6deryjrpo",
-   "time": "2026-12-02T17:59:37+00:00",
-   "cat": "cul",
-   "top": true
-  },
-  {
-   "title": "Trump condemns decision to strip John Wayne's name from California airport",
-   "desc": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-   "link": "https://www.bbc.com/news/articles/cqj3k8gj8xlgo",
-   "time": "2026-12-02T17:59:24+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -322,75 +530,11 @@
    "top": false
   },
   {
-   "title": "Two arrested in UK on suspicion of assisting Iran",
-   "desc": "The Met Police says the two people were arrested in Hertfordshire on Tuesday.",
-   "link": "https://www.bbc.com/news/articles/c3x29pkel15do",
-   "time": "2026-12-02T17:41:40+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Verstappen to make debut at Daytona 24-hour race",
-   "desc": "Four-time Formula 1 world champion Max Verstappen will try to win one of American motorsport's biggest events during the F1 off-season.",
-   "link": "https://www.bbc.com/sport/formula1/articles/cv4gn9yjxwdro",
-   "time": "2026-12-02T17:31:31+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Hit songwriter Kamille to represent UK at Eurovision 2027",
    "desc": "The musician has previously written number one hits for Little Mix, Clean Bandit, and Jess Glynne.",
    "link": "https://www.bbc.com/news/articles/crgqxzjyvlq7o",
    "time": "2026-12-02T17:23:59+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Parker thought career was over after positive drugs test",
-   "desc": "Former world heavyweight champion Joseph Parker says he thought his career was over after he was suspended following a positive test for cocaine.",
-   "link": "https://www.bbc.com/sport/boxing/articles/c65y19ej3n58o",
-   "time": "2026-12-02T17:21:52+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Badenoch brands school plans 'evil' in angry clash with PM",
-   "desc": "The prime minister hit back at PMQs, accusing the Tories of turning schools into \"exam factories\".",
-   "link": "https://www.bbc.com/news/articles/ckq6e0qpd28qo",
-   "time": "2026-12-02T17:21:15+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-   "desc": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-   "link": "https://www.bbc.com/news/articles/c62058qv7nx9o",
-   "time": "2026-12-02T17:17:36+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-   "desc": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-   "link": "https://www.bbc.com/news/articles/cqkg7dpwe4dgo",
-   "time": "2026-12-02T16:57:18+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
-   "desc": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
-   "link": "https://www.bbc.com/news/articles/cr89487pl9xyo",
-   "time": "2026-12-02T16:49:54+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Surfers, sinkholes and rescue missions - California battered by storms",
-   "desc": "A slow-moving winter storm brought life-threatening flash flooding to parts of southern California.",
-   "link": "https://www.bbc.com/news/videos/c61wr92rdpnjo",
-   "time": "2026-12-02T16:27:36+00:00",
-   "cat": "sci",
    "top": false
   },
   {
@@ -402,226 +546,10 @@
    "top": false
   },
   {
-   "title": "Two children and police officer killed by man in New Jersey",
-   "desc": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
-   "link": "https://www.bbc.com/news/articles/c8qlqkpr4n0wo",
-   "time": "2026-12-02T16:11:27+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Ex-top civil servant to chair review of BBC coverage of Israeli-Palestinian conflict",
-   "desc": "The review is part of a series of regular thematic reviews carried out to monitor editorial standards at the BBC.",
-   "link": "https://www.bbc.com/news/articles/cj20qg3n0y72o",
-   "time": "2026-12-02T15:46:46+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
-   "desc": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-   "link": "https://www.bbc.com/news/articles/c5y4jxy0lj0jo",
-   "time": "2026-12-02T15:15:51+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-   "desc": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-   "link": "https://www.bbc.com/news/articles/ck7v2mqd93mgo",
-   "time": "2026-12-02T14:53:53+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Open second bank account in case of cyber shutdown, Britons told",
-   "desc": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-   "link": "https://www.bbc.com/news/articles/c9j3k88vmek7o",
-   "time": "2026-12-02T14:48:03+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-   "desc": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-   "link": "https://www.bbc.com/news/articles/ckvg2j1ze5xzo",
-   "time": "2026-12-02T13:50:57+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
-   "desc": "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader.",
-   "link": "https://www.bbc.com/news/articles/cqx2w3nr3jppo",
-   "time": "2026-12-02T13:41:56+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Phoebe Bridgers' fans criticise huge delays to enter London's O2 concert",
-   "desc": "The US singer kicked off the UK leg of her tour last week and is due to play a second show at the O2 later.",
-   "link": "https://www.bbc.com/news/articles/ck1ew4vl5n1yo",
-   "time": "2026-12-02T13:32:46+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Where will Warren Buffett's billions go?",
-   "desc": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-   "link": "https://www.bbc.com/news/articles/c6vg2r1k37k4o",
-   "time": "2026-12-02T13:11:25+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
    "title": "Universal Credit back online six days after cyber attack hit DWP",
    "desc": "Millions of people lost access to online services following the cyber attack.",
    "link": "https://www.bbc.com/news/articles/crp3e92v4z43o",
    "time": "2026-12-02T13:10:16+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
-   "desc": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
-   "link": "https://www.bbc.com/news/articles/c6jrej28x8xro",
-   "time": "2026-12-02T12:59:18+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
-   "desc": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
-   "link": "https://www.bbc.com/news/articles/cq36gz582ex6o",
-   "time": "2026-12-02T11:31:35+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-   "desc": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-   "link": "https://www.bbc.com/news/articles/c6y80j3yexgyo",
-   "time": "2026-12-02T10:18:44+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-   "desc": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-   "link": "https://www.bbc.com/news/articles/cm1dvznyq7eko",
-   "time": "2026-12-02T09:37:40+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-   "desc": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-   "link": "https://www.bbc.com/news/articles/c6wy0pe2g1jdo",
-   "time": "2026-12-02T07:15:18+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Woman speaks out for first time on alleged 2006 sexual assault by Russell Brand",
-   "desc": "Alexis, not her real name, says Brand sexually assaulted her shortly after meeting at a comedy club in 2006.",
-   "link": "https://www.bbc.com/news/articles/cq4gn9py2g42o",
-   "time": "2026-12-02T06:08:02+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "North Korea and China pledged closer ties in Kim's first state visit",
-   "desc": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-   "link": "https://www.bbc.com/news/articles/c6j9myvpx1xvo",
-   "time": "2026-12-02T05:04:02+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "desc": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-   "link": "https://www.bbc.com/news/articles/cj5y12ge4rd3o",
-   "time": "2026-12-02T04:40:45+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "England's waste mountains are growing. Why are they so hard to stop?",
-   "desc": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
-   "link": "https://www.bbc.com/news/articles/cwrkgljp7gezo",
-   "time": "2026-12-02T01:19:35+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Could hackers take control of your car?",
-   "desc": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-   "link": "https://www.bbc.com/news/articles/cm98x37pn9z2o",
-   "time": "2026-12-02T00:49:42+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-   "desc": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
-   "link": "https://www.bbc.com/news/articles/cjqqwk5j03ko",
-   "time": "2026-12-02T00:09:36+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-   "desc": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
-   "link": "https://www.bbc.com/news/videos/cwdd15ye27gyo",
-   "time": "2026-12-01T20:00:58+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "I was rescued by boat but heavy rain ruined my car",
-   "desc": "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock.",
-   "link": "https://www.bbc.com/news/videos/cm1j69r7l102o",
-   "time": "2026-12-01T15:28:54+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Shoppers and staff rescued from flooded retail park",
-   "desc": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
-   "link": "https://www.bbc.com/news/videos/c6rrgk550yn2o",
-   "time": "2026-12-01T12:08:11+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-   "desc": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-   "link": "https://www.bbc.com/news/articles/cvze760e47ddo",
-   "time": "2026-12-01T11:19:10+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
-   "desc": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
-   "link": "https://www.bbc.com/news/articles/cmgreqerdz75o",
-   "time": "2026-12-01T10:56:33+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "How Nvidia became a money-making machine worth trillions",
-   "desc": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-   "link": "https://www.bbc.com/news/articles/cmlywr43871do",
-   "time": "2026-12-01T10:22:28+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-   "desc": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-   "link": "https://www.bbc.com/news/articles/c6y80vl349zko",
-   "time": "2026-12-01T08:40:34+00:00",
    "cat": "tech",
    "top": false
   }
