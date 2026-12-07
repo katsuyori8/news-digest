@@ -1,6 +1,158 @@
 {
- "updated": "2026-12-06T19:05:10.826071+00:00",
+ "updated": "2026-12-07T01:24:55.226292+00:00",
  "items": [
+  {
+   "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+   "desc": "On set with the stars of the new Harry Potter TV series.",
+   "link": "https://www.bbc.com/news/articles/cq39g790rmngo",
+   "time": "2026-12-07T01:20:04+00:00",
+   "cat": "cul",
+   "top": true
+  },
+  {
+   "title": "Hospital bosses given one month to draw up plans to end corridor care",
+   "desc": "Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.",
+   "link": "https://www.bbc.com/news/articles/c6808m5exr8eo",
+   "time": "2026-12-07T00:56:27+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "desc": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+   "link": "https://www.bbc.com/news/articles/cje39dnq1lplo",
+   "time": "2026-12-07T00:45:21+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+   "desc": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+   "link": "https://www.bbc.com/news/articles/c54gn3mwgx8no",
+   "time": "2026-12-07T00:28:13+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+   "desc": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
+   "link": "https://www.bbc.com/news/articles/cklyew7pg22go",
+   "time": "2026-12-07T00:05:38+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+   "desc": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+   "link": "https://www.bbc.com/news/articles/cm5y1qvxlvedo",
+   "time": "2026-12-07T00:05:33+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+   "desc": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+   "link": "https://www.bbc.com/sport/football/articles/c9n70jpnvkyvo",
+   "time": "2026-12-06T23:27:20+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Watch: What hurdles remain before a new Israeli government forms?",
+   "desc": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+   "link": "https://www.bbc.com/news/videos/cmx2rveez66ko",
+   "time": "2026-12-06T22:51:59+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Eisenkot says he's ready to form Israeli government",
+   "desc": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+   "link": "https://www.bbc.com/news/articles/c6z9d0gqe2pno",
+   "time": "2026-12-06T22:43:46+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Who has made Troy's Premier League team of the week?",
+   "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "link": "https://www.bbc.com/sport/football/articles/cwq6ej2d6qmno",
+   "time": "2026-12-06T22:06:07+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'It takes time' - Woods reflects after finishing last on return",
+   "desc": "Tiger Woods says he will need to be patient after finishing in last place at the Hero World Challenge on his return to competitive golf.",
+   "link": "https://www.bbc.com/sport/golf/articles/c6zjrw31nprgo",
+   "time": "2026-12-06T21:53:21+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+   "desc": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
+   "link": "https://www.bbc.com/news/articles/cqrmg8m28gd2o",
+   "time": "2026-12-06T21:45:56+00:00",
+   "cat": "cul",
+   "top": true
+  },
+  {
+   "title": "Kroupi on Arsenal's radar - Monday's gossip",
+   "desc": "Arsenal have Eli Junior Kroupi and Antonio Nusa on their radar, Bayern Munich are leading the race for Phil Foden, Chelsea want to keep hold of Estevao, plus more.",
+   "link": "https://www.bbc.com/sport/football/articles/ckq5v75pgl4po",
+   "time": "2026-12-06T21:38:23+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+   "desc": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+   "link": "https://www.bbc.com/sport/football/articles/crx20epv4p14o",
+   "time": "2026-12-06T21:31:26+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Body of missing child found in pond, say police",
+   "desc": "The child's death is being treated as unexplained but not suspicious, says Surrey Police.",
+   "link": "https://www.bbc.com/news/articles/c98r74lknvmgo",
+   "time": "2026-12-06T20:36:16+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+   "desc": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
+   "link": "https://www.bbc.com/sport/football/videos/c32l5g5n952eo",
+   "time": "2026-12-06T20:00:11+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Runner hurt in Colombia crash improving, say team",
+   "desc": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+   "link": "https://www.bbc.com/news/articles/cwlymvmk35r3o",
+   "time": "2026-12-06T19:42:03+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
+   "desc": "This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.",
+   "link": "https://www.bbc.com/sport/formula1/articles/cm0qj9d40377o",
+   "time": "2026-12-06T19:27:42+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
+   "desc": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle full-back came on as a substitute and conceded a penalty before being sent off.",
+   "link": "https://www.bbc.com/sport/football/articles/c94gndrd8dmzo",
+   "time": "2026-12-06T19:26:15+00:00",
+   "cat": "sport",
+   "top": false
+  },
   {
    "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
    "desc": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
@@ -15,7 +167,7 @@
    "link": "https://www.bbc.com/news/articles/cxq6ejrddn1vo",
    "time": "2026-12-06T18:53:33+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
@@ -26,14 +178,6 @@
    "top": true
   },
   {
-   "title": "Emotional Verstappen passes Piastri for thrilling win",
-   "desc": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
-   "link": "https://www.bbc.com/sport/formula1/articles/cwzr5054zd7xo",
-   "time": "2026-12-06T18:45:30+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
    "desc": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
    "link": "https://www.bbc.com/sport/football/articles/c893reykwez5o",
@@ -42,44 +186,20 @@
    "top": false
   },
   {
-   "title": "Luton score four in FA Cup win over Fylde",
-   "desc": "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde.",
-   "link": "https://www.bbc.com/sport/football/videos/c3vg2nxv9djgo",
-   "time": "2026-12-06T18:26:09+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Trump takes opening session lead in UK Championship final",
-   "desc": "Judd Trump produces a dominant display to establish a 6-2 lead over world champion Wu Yize in the opening session of the UK Championship final in York.",
-   "link": "https://www.bbc.com/sport/snooker/videos/cmx20ed97kkjo",
-   "time": "2026-12-06T18:04:27+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "desc": "Schumer, who first won election to public office in 1974,  said on Sunday that \"this is where I pass the baton\".",
+   "desc": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
    "link": "https://www.bbc.com/news/articles/c804w3w6el56o",
    "time": "2026-12-06T18:02:44+00:00",
    "cat": "world",
    "top": false
   },
   {
-   "title": "Body of missing child found in water, say police",
-   "desc": "The child's death is being treated as unexplained but not suspicious, says Surrey Police.",
-   "link": "https://www.bbc.com/news/articles/c98r74lknvmgo",
-   "time": "2026-12-06T17:53:01+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
    "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-   "desc": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+   "desc": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
    "link": "https://www.bbc.com/news/articles/c83vge4n64qyo",
    "time": "2026-12-06T17:18:09+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Dozens killed in attacks in Nigerian plateau, local group says",
@@ -87,22 +207,6 @@
    "link": "https://www.bbc.com/news/articles/c6ewv711r4n0o",
    "time": "2026-12-06T17:18:08+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
-   "desc": "Newcastle United head coach Matthias Jaissle reacts to his side's 1-0 defeat by Sunderland in the Tyne–Wear derby, insisting that the decision to award the Black Cats a penalty after Amar Dedic's challenge on Wilson Isidor was \"unacceptable\".",
-   "link": "https://www.bbc.com/sport/football/videos/cv98xjz829neo",
-   "time": "2026-12-06T17:13:21+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Antonelli hugely impressive but who has been a revelation? - 2026 driver ratings",
-   "desc": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the 2026 season.",
-   "link": "https://www.bbc.com/sport/formula1/articles/c6174zjyn15jo",
-   "time": "2026-12-06T16:58:02+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -122,6 +226,14 @@
    "top": true
   },
   {
+   "title": "Trump defeats Wu to claim third UK title",
+   "desc": "Perhaps nobody had told Judd Trump the narrative heading into the weekend at the UK Championship had revolved around a changing of the guard and new era of Chinese domination. Or perhaps they did and he simply ignored it.",
+   "link": "https://www.bbc.com/sport/snooker/articles/cxlyld2g9d69o",
+   "time": "2026-12-06T16:27:23+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
    "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
    "desc": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
    "link": "https://www.bbc.com/news/articles/cw8dv58jd8n6o",
@@ -135,14 +247,6 @@
    "link": "https://www.bbc.com/news/articles/cwm2j1j8j2g1o",
    "time": "2026-12-06T14:43:37+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Blackpool into round three with victory over Salisbury",
-   "desc": "Blackpool are into the third round of the FA cup with a 3-0 victory over Salisbury, despite a spirited effort from the sixth-tier side.",
-   "link": "https://www.bbc.com/sport/football/videos/cmrlgeyjj9dro",
-   "time": "2026-12-06T14:35:30+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -170,20 +274,12 @@
    "top": true
   },
   {
-   "title": "Surfer dies in shark attack in eastern Australia",
-   "desc": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
-   "link": "https://www.bbc.com/news/articles/cqg7le3xp31eo",
-   "time": "2026-12-06T13:24:41+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "One year on from Bondi Beach shooting, Australia remembers",
    "desc": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
    "link": "https://www.bbc.com/news/videos/c893rw3wkpwxo",
    "time": "2026-12-06T13:04:25+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
@@ -226,30 +322,6 @@
    "top": false
   },
   {
-   "title": "McIlroy considers taking break after 2027 Ryder Cup",
-   "desc": "Rory McIlroy says \"disappearing for a few months sounds like a nice thing to do\" after the Ryder Cup next September, if the year goes well.",
-   "link": "https://www.bbc.com/sport/golf/articles/cxyvd9zp5eqyo",
-   "time": "2026-12-06T10:51:28+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-   "desc": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-   "link": "https://www.bbc.com/news/articles/cmy0e526n42jo",
-   "time": "2026-12-06T10:51:18+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "British runner 'stable' after Colombia crash",
-   "desc": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
-   "link": "https://www.bbc.com/news/articles/cwlymvmk35r3o",
-   "time": "2026-12-06T10:48:06+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Hits, misses and hidden gems - the games that made 2026",
    "desc": "These are the games that caught our attention, and what they told us about the wider video game industry.",
    "link": "https://www.bbc.com/news/articles/cwm25d75l8gro",
@@ -263,22 +335,6 @@
    "link": "https://www.bbc.com/weather/articles/cr15e70gwe20o",
    "time": "2026-12-06T09:49:06+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Who has qualified for 2027 Women's World Cup?",
-   "desc": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
-   "link": "https://www.bbc.com/sport/football/articles/cq39gwd2l202o",
-   "time": "2026-12-06T09:32:50+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "'Cutting contact with my family was devastating, but I found peace'",
-   "desc": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-   "link": "https://www.bbc.com/news/articles/cqkgmknzj3n8o",
-   "time": "2026-12-06T08:58:29+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -335,14 +391,6 @@
    "link": "https://www.bbc.com/news/articles/cj4gn0xwxqx9o",
    "time": "2026-12-06T00:19:34+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
-   "desc": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
-   "link": "https://www.bbc.com/sport/football/videos/cjp3v223ggwxo",
-   "time": "2026-12-05T23:55:17+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -426,27 +474,11 @@
    "top": false
   },
   {
-   "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-   "desc": "There has been a backlash against extending the TV licence to cover streaming services.",
-   "link": "https://www.bbc.com/news/articles/cm5y1526nr29o",
-   "time": "2026-12-04T21:32:30+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
    "desc": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
    "link": "https://www.bbc.com/news/articles/cqgm340l8x41o",
    "time": "2026-12-04T21:14:42+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "State pension and child maintenance sites back online after cyber-attack",
-   "desc": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
-   "link": "https://www.bbc.com/news/articles/c64gnrgdxex7o",
-   "time": "2026-12-04T19:29:18+00:00",
-   "cat": "biz",
+   "cat": "tech",
    "top": false
   },
   {
@@ -463,22 +495,6 @@
    "link": "https://www.bbc.com/news/articles/ck9q8prpge2xo",
    "time": "2026-12-04T17:17:58+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "GB News loses legal challenge over £100,000 Ofcom fine",
-   "desc": "A judge rejects its effort to argue it did not breach the broadcasting code with a show featuring just Rishi Sunak.",
-   "link": "https://www.bbc.com/news/articles/cv0l3xd49n45o",
-   "time": "2026-12-04T16:48:06+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "desc": "Economists had expected the economy to add 90,000 in the month.",
-   "link": "https://www.bbc.com/news/articles/c5y4jgzp8n3mo",
-   "time": "2026-12-04T14:59:42+00:00",
-   "cat": "biz",
    "top": false
   },
   {
@@ -506,26 +522,10 @@
    "top": false
   },
   {
-   "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
-   "desc": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-   "link": "https://www.bbc.com/news/articles/ckj05n9p4v3mo",
-   "time": "2026-12-04T12:17:21+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
    "title": "Celine Dion announces first UK concerts in eight years",
    "desc": "The Canadian superstar recently made an acclaimed comeback after health problems.",
    "link": "https://www.bbc.com/news/articles/cm702lg869j1o",
    "time": "2026-12-04T12:01:14+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
-   "desc": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
-   "link": "https://www.bbc.com/news/articles/crq5vywwg971o",
-   "time": "2026-12-04T11:44:26+00:00",
    "cat": "cul",
    "top": false
   },
@@ -599,14 +599,6 @@
    "link": "https://www.bbc.com/news/articles/c69vwx1rdx18o",
    "time": "2026-12-04T00:51:56+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Why people see totally different social media comments",
-   "desc": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-   "link": "https://www.bbc.com/news/articles/cwn70dlxn31vo",
-   "time": "2026-12-04T00:14:54+00:00",
-   "cat": "tech",
    "top": false
   },
   {
