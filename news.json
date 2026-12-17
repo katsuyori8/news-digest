@@ -1,12 +1,220 @@
 {
- "updated": "2026-12-17T02:05:12.906354+00:00",
+ "updated": "2026-12-17T08:44:34.324522+00:00",
  "items": [
+  {
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "desc": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+   "link": "https://www.bbc.com/news/articles/c6x2wvzz2ez1o",
+   "time": "2026-12-17T08:39:29+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+   "desc": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+   "link": "https://www.bbc.com/news/articles/cmy5xxr3kl59o",
+   "time": "2026-12-17T08:37:35+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Poundland saved in last-minute rescue deal",
+   "desc": "The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.",
+   "link": "https://www.bbc.com/news/articles/cwkgrxjz08gmo",
+   "time": "2026-12-17T08:26:10+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Nigeria hit by nationwide blackout after power grid collapse",
+   "desc": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+   "link": "https://www.bbc.com/news/articles/cqx2eegnde7zo",
+   "time": "2026-12-17T08:13:32+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "The Spurs player who returned four months after brain surgery",
+   "desc": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
+   "link": "https://www.bbc.com/sport/football/articles/cqrmgy3yn7ymo",
+   "time": "2026-12-17T07:59:07+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+   "desc": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+   "link": "https://www.bbc.com/news/articles/ck9d77ej24e6o",
+   "time": "2026-12-17T07:58:48+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Weekly sports quiz: Who won SPOTY team of the year?",
+   "desc": "How much attention have you paid to what's happened in the world of sport over the past seven days?",
+   "link": "https://www.bbc.com/sport/articles/cmjwjejddxp4o",
+   "time": "2026-12-17T07:55:01+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Allianz Stadium to stage more events to boost revenue",
+   "desc": "The RFU says the decision to bring additional non-sporting events to Allianz Stadium will bring \"meaningful benefits\" for both England rugby and the local area.",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/cvwy00663nwro",
+   "time": "2026-12-17T07:43:18+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Free bus travel for 16 and 17-year-olds in England promised in PM's 10-year plan",
+   "desc": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
+   "link": "https://www.bbc.com/news/articles/c6x2eemk330go",
+   "time": "2026-12-17T07:22:57+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Can Palmer salvage his season with Chelsea?",
+   "desc": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
+   "link": "https://www.bbc.com/sport/football/articles/cm702pze6r5no",
+   "time": "2026-12-17T07:13:29+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
+   "desc": "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says.",
+   "link": "https://www.bbc.com/news/articles/ck868z8017p6o",
+   "time": "2026-12-17T07:12:47+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "2026 will be UK's hottest year on record",
+   "desc": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+   "link": "https://www.bbc.com/news/videos/ck3rg5rzn5qgo",
+   "time": "2026-12-17T07:12:25+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Smith out of first Test with illness, Tribe debuts",
+   "desc": "Jamie Smith is dramatically ruled out on the morning of England’s first Test against South Africa, handing a debut to Glamorgan’s Asa Tribe.",
+   "link": "https://www.bbc.com/sport/cricket/articles/c83vggwg2x9ro",
+   "time": "2026-12-17T07:11:59+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Who am I? Plus today's other quizzes",
+   "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.com/sport/football/articles/c9vg2251rgpjo",
+   "time": "2026-12-17T06:28:04+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+   "desc": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+   "link": "https://www.bbc.com/sport/articles/cm93rvwpg4r4o",
+   "time": "2026-12-17T06:24:11+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "desc": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "link": "https://www.bbc.com/news/articles/c61wrrqwve1do",
+   "time": "2026-12-17T06:22:05+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "I've always been called slow & now I know why - Joyce",
+   "desc": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+   "link": "https://www.bbc.com/sport/boxing/articles/cme3d0g0wglno",
+   "time": "2026-12-17T06:20:18+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Residents face Christmas in limbo after evacuation",
+   "desc": "Those living and who run businesses at Caxton Works in Canning Town still do not know when they can return home.",
+   "link": "https://www.bbc.com/news/articles/ckn90r40v53vo",
+   "time": "2026-12-17T06:07:53+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Evans named BBC Wales Sports Personality of the Year 2026",
+   "desc": "World rally champion Elfyn Evans is the BBC Cymru Wales Sports Personality of the Year for 2026 after a stellar year of competition.",
+   "link": "https://www.bbc.com/sport/motorsport/articles/c6rmg0mx341po",
+   "time": "2026-12-17T06:00:20+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "desc": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+   "link": "https://www.bbc.com/news/articles/ckj0552m0816o",
+   "time": "2026-12-17T05:13:55+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "link": "https://www.bbc.com/news/articles/c6j9mkke711no",
+   "time": "2026-12-17T04:43:02+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Met Police to patrol near mosques and Islamic schools after email threat",
+   "desc": "The Met said the email \"clearly intended to cause harm and fear\" but there was no evidence of an imminent actual threat.",
+   "link": "https://www.bbc.com/news/articles/c9ly447ve481o",
+   "time": "2026-12-17T04:15:58+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "desc": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "link": "https://www.bbc.com/news/articles/cq98xxl48wy6o",
+   "time": "2026-12-17T03:28:01+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+   "desc": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
+   "link": "https://www.bbc.com/news/articles/ck8688q10nv7o",
+   "time": "2026-12-17T03:09:13+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
+   "desc": "Doechii and her record label blame Capitol Records for not paying Gotye for the use of his song in her viral hit Anxiety.",
+   "link": "https://www.bbc.com/news/articles/cmn0d60g97pwo",
+   "time": "2026-12-17T02:36:51+00:00",
+   "cat": "cul",
+   "top": false
+  },
   {
    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
    "desc": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
    "link": "https://www.bbc.com/news/articles/cm742kd8j9qyo",
-   "time": "2026-12-17T01:55:34+00:00",
-   "cat": "biz",
+   "time": "2026-12-17T02:23:09+00:00",
+   "cat": "tech",
+   "top": false
+  },
+  {
+   "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+   "desc": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+   "link": "https://www.bbc.com/news/articles/cmx288nrnrr2o",
+   "time": "2026-12-17T02:00:49+00:00",
+   "cat": "world",
    "top": false
   },
   {
@@ -16,14 +224,6 @@
    "time": "2026-12-17T01:19:32+00:00",
    "cat": "biz",
    "top": false
-  },
-  {
-   "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
-   "desc": "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says.",
-   "link": "https://www.bbc.com/news/articles/ck868z8017p6o",
-   "time": "2026-12-17T01:09:39+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Robert Pattinson will be 'a rock star James Bond', director says",
@@ -42,14 +242,6 @@
    "top": true
   },
   {
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "link": "https://www.bbc.com/news/articles/c6j9mkke711no",
-   "time": "2026-12-17T01:00:52+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
    "desc": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
    "link": "https://www.bbc.com/news/articles/cq98xz602kepo",
@@ -58,27 +250,19 @@
    "top": true
   },
   {
-   "title": "2026 will be warmest year ever for UK, Met Office says",
+   "title": "UK to have warmest year ever in 2026, Met Office says",
    "desc": "This year is expected to beat the record average annual temperature for the second year in a row.",
    "link": "https://www.bbc.com/news/articles/cmvg269xzpppo",
    "time": "2026-12-17T00:51:09+00:00",
-   "cat": "sci",
+   "cat": "uk",
    "top": true
-  },
-  {
-   "title": "Why Arsenal & Man City enter play-offs without fear",
-   "desc": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
-   "link": "https://www.bbc.com/sport/football/articles/c8p3vv946kdvo",
-   "time": "2026-12-17T00:20:59+00:00",
-   "cat": "sport",
-   "top": false
   },
   {
    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
    "desc": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
    "link": "https://www.bbc.com/news/articles/crly5ke0gx7eo",
    "time": "2026-12-17T00:18:13+00:00",
-   "cat": "biz",
+   "cat": "world",
    "top": true
   },
   {
@@ -94,8 +278,16 @@
    "desc": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
    "link": "https://www.bbc.com/news/articles/c6ly7lr2zzr1o",
    "time": "2026-12-17T00:07:29+00:00",
-   "cat": "biz",
+   "cat": "uk",
    "top": true
+  },
+  {
+   "title": "Australia v New Zealand - second Test scorecard",
+   "desc": "Latest scorecard as Australia face New Zealand in the second Test in Adelaide.",
+   "link": "https://www.bbc.com/sport/cricket/scorecard/e-237190",
+   "time": "2026-12-17T00:00:00+00:00",
+   "cat": "sport",
+   "top": false
   },
   {
    "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
@@ -122,27 +314,11 @@
    "top": false
   },
   {
-   "title": "Hearn considering offers for Matchroom Sport",
-   "desc": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
-   "link": "https://www.bbc.com/sport/articles/c6vg22wv0eqxo",
-   "time": "2026-12-16T22:52:08+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
    "desc": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
    "link": "https://www.bbc.com/news/articles/cwjd7m7kyke9o",
    "time": "2026-12-16T22:31:12+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Latvian security guard jailed for spying for Russia",
-   "desc": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-   "link": "https://www.bbc.com/news/articles/cmg46747990qo",
-   "time": "2026-12-16T22:15:30+00:00",
-   "cat": "world",
+   "cat": "biz",
    "top": false
   },
   {
@@ -154,7 +330,7 @@
    "top": false
   },
   {
-   "title": "New BBC licence fee plan for every household set out by culture secretary",
+   "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
    "desc": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
    "link": "https://www.bbc.com/news/articles/cq782p35yp4ko",
    "time": "2026-12-16T21:27:42+00:00",
@@ -167,14 +343,6 @@
    "link": "https://www.bbc.com/news/articles/cr782p8756ggo",
    "time": "2026-12-16T21:15:58+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
-   "desc": "Ex-police officer and whistleblower Maggie Oliver says authorities have \"run a mile\" from the issue.",
-   "link": "https://www.bbc.com/news/articles/cm782p85ew04o",
-   "time": "2026-12-16T20:24:22+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -194,51 +362,11 @@
    "top": false
   },
   {
-   "title": "Man who plotted terror attacks jailed for 20 years",
-   "desc": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
-   "link": "https://www.bbc.com/news/articles/cmzx9l2w4920o",
-   "time": "2026-12-16T18:44:57+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "'Tragic' deaths took place at NHS Grampian despite warnings, MSPs told",
-   "desc": "A senior surgeon says it was common knowledge that a unit at the Aberdeen Royal Infirmary was dysfunctional.",
-   "link": "https://www.bbc.com/news/articles/cm62pyx06pg1o",
-   "time": "2026-12-16T18:35:36+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Welsh teams 'not a serious option' to join Prem",
-   "desc": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
-   "link": "https://www.bbc.com/sport/rugby-union/articles/c3zxvjvp80yxo",
-   "time": "2026-12-16T18:28:51+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
    "desc": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
    "link": "https://www.bbc.com/news/articles/cr1ewx1n0ejvo",
    "time": "2026-12-16T18:10:29+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Ex-MP guilty of sexually assaulting woman",
-   "desc": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.",
-   "link": "https://www.bbc.com/news/articles/cw4gn1nlz717o",
-   "time": "2026-12-16T17:53:35+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Florida couple charged after pet raccoon kills baby at nursery",
-   "desc": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-   "link": "https://www.bbc.com/news/articles/cxlyl4ey63lqo",
-   "time": "2026-12-16T17:46:06+00:00",
-   "cat": "world",
+   "cat": "cul",
    "top": false
   },
   {
@@ -247,30 +375,6 @@
    "link": "https://www.bbc.com/news/articles/cqvg200n0877o",
    "time": "2026-12-16T17:45:34+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "After slow revolution, England run the Bullring",
-   "desc": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
-   "link": "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo",
-   "time": "2026-12-16T17:30:54+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
-   "desc": "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber.",
-   "link": "https://www.bbc.com/news/articles/cj62pyx5w6qgo",
-   "time": "2026-12-16T16:56:12+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Two arrested in fraud investigation at Evri",
-   "desc": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
-   "link": "https://www.bbc.com/news/articles/ck782pyp35jeo",
-   "time": "2026-12-16T16:53:13+00:00",
-   "cat": "biz",
    "top": false
   },
   {
@@ -286,15 +390,7 @@
    "desc": "Sheffield City Council say it will work to remove and preserve the club's original signage",
    "link": "https://www.bbc.com/news/articles/cm2kleejp7v8o",
    "time": "2026-12-16T16:42:44+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Scheffler equals Woods record with fifth PGA Tour award",
-   "desc": "Scottie Scheffler is crowned the PGA Tour's player of the year, equalling Tiger Woods' record of five consecutive wins.",
-   "link": "https://www.bbc.com/sport/golf/articles/c6jd7mmm78yxo",
-   "time": "2026-12-16T16:38:16+00:00",
-   "cat": "sport",
+   "cat": "cul",
    "top": false
   },
   {
@@ -306,27 +402,11 @@
    "top": false
   },
   {
-   "title": "What does the new BBC funding plan mean for you?",
-   "desc": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
-   "link": "https://www.bbc.com/news/videos/cq33gxxmyev2o",
-   "time": "2026-12-16T16:00:47+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "How much will the new BBC licence fee cost and who will pay?",
-   "desc": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
-   "link": "https://www.bbc.com/news/articles/cz9k27yy839o",
-   "time": "2026-12-16T15:56:17+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Banksy unveils new artwork in Wales",
+   "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
    "desc": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
    "link": "https://www.bbc.com/news/articles/cw8dvznpd19yo",
    "time": "2026-12-16T15:33:19+00:00",
-   "cat": "uk",
+   "cat": "cul",
    "top": false
   },
   {
@@ -338,43 +418,11 @@
    "top": false
   },
   {
-   "title": "Five sports added to Ahmedabad Commonwealth Games",
-   "desc": "Archery, badminton, shooting, squash and wrestling are confirmed for the 2030 Commonwealth Games, with the full line-up to be announced next year.",
-   "link": "https://www.bbc.com/sport/articles/cwrkgy517xj4o",
-   "time": "2026-12-16T15:05:52+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "desc": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-   "link": "https://www.bbc.com/news/articles/cwdr18prkzj2o",
-   "time": "2026-12-16T14:22:58+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-   "desc": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-   "link": "https://www.bbc.com/news/articles/cmpqrg33388yo",
-   "time": "2026-12-16T14:21:56+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Travelodge criticised for ending bookings for rough sleepers",
    "desc": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
    "link": "https://www.bbc.com/news/articles/c91436106dleo",
    "time": "2026-12-16T14:12:01+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "McIlroy to co-design course to host 2031 Ryder Cup",
-   "desc": "Rory McIlroy will help design the 2031 Ryder Cup course at Camiral alongside architect Gil Hanse and his partner Jim Wagner.",
-   "link": "https://www.bbc.com/sport/golf/articles/c699ezdydz7jo",
-   "time": "2026-12-16T13:46:17+00:00",
-   "cat": "sport",
+   "cat": "biz",
    "top": false
   },
   {
@@ -386,51 +434,11 @@
    "top": false
   },
   {
-   "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-   "desc": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-   "link": "https://www.bbc.com/news/articles/cj62pyx0zvlro",
-   "time": "2026-12-16T13:27:46+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Newcastle United announce plan to build new stadium",
-   "desc": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-   "link": "https://www.bbc.com/sport/football/articles/cjqlqnxe06xlo",
-   "time": "2026-12-16T13:03:29+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "What is happening to UK prices?",
-   "desc": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-   "link": "https://www.bbc.com/news/articles/c17rgd8e9gjo",
-   "time": "2026-12-16T12:28:25+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-   "desc": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
-   "link": "https://www.bbc.com/news/articles/cwjd7mpxl0dvo",
-   "time": "2026-12-16T10:58:13+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Baker becomes IPL's most expensive England player & Stokes returns",
-   "desc": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-   "link": "https://www.bbc.com/sport/cricket/articles/cmz9d824x33vo",
-   "time": "2026-12-16T09:14:47+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
    "desc": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
    "link": "https://www.bbc.com/news/articles/ck1ewx698w3qo",
    "time": "2026-12-16T09:11:30+00:00",
-   "cat": "uk",
+   "cat": "biz",
    "top": false
   },
   {
@@ -447,14 +455,6 @@
    "link": "https://www.bbc.com/news/articles/c6kg7leedxvlo",
    "time": "2026-12-16T06:21:05+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-   "desc": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-   "link": "https://www.bbc.com/news/articles/c6205rz9np0ro",
-   "time": "2026-12-16T05:41:11+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -538,22 +538,6 @@
    "top": false
   },
   {
-   "title": "Clare Balding named as new Desert Island Discs presenter",
-   "desc": "The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.",
-   "link": "https://www.bbc.com/news/articles/cmkg5kngejlwo",
-   "time": "2026-12-15T13:04:13+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-   "desc": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
-   "link": "https://www.bbc.com/news/videos/ckx27ze80x2zo",
-   "time": "2026-12-15T10:00:20+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
    "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
    "desc": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
    "link": "https://www.bbc.com/news/videos/c6gqxw2g0gydo",
@@ -582,14 +566,6 @@
    "desc": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
    "link": "https://www.bbc.com/news/articles/cwyvd0j1ml0lo",
    "time": "2026-12-14T01:09:17+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Rare species of spider found in Wales for the first time",
-   "desc": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
-   "link": "https://www.bbc.com/news/articles/c6g7l4l5r3p7o",
-   "time": "2026-12-13T12:50:20+00:00",
    "cat": "sci",
    "top": false
   }
