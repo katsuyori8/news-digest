@@ -1,20 +1,156 @@
 {
- "updated": "2026-12-16T21:52:45.387490+00:00",
+ "updated": "2026-12-17T02:05:12.906354+00:00",
  "items": [
+  {
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "desc": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+   "link": "https://www.bbc.com/news/articles/cm742kd8j9qyo",
+   "time": "2026-12-17T01:55:34+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "desc": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "link": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+   "time": "2026-12-17T01:19:32+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
+   "desc": "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says.",
+   "link": "https://www.bbc.com/news/articles/ck868z8017p6o",
+   "time": "2026-12-17T01:09:39+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Robert Pattinson will be 'a rock star James Bond', director says",
+   "desc": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
+   "link": "https://www.bbc.com/news/articles/cqx2x8xd72nyo",
+   "time": "2026-12-17T01:07:04+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+   "desc": "Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?",
+   "link": "https://www.bbc.com/news/articles/cke89rm31487o",
+   "time": "2026-12-17T01:02:16+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "link": "https://www.bbc.com/news/articles/c6j9mkke711no",
+   "time": "2026-12-17T01:00:52+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+   "desc": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+   "link": "https://www.bbc.com/news/articles/cq98xz602kepo",
+   "time": "2026-12-17T00:59:09+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "2026 will be warmest year ever for UK, Met Office says",
+   "desc": "This year is expected to beat the record average annual temperature for the second year in a row.",
+   "link": "https://www.bbc.com/news/articles/cmvg269xzpppo",
+   "time": "2026-12-17T00:51:09+00:00",
+   "cat": "sci",
+   "top": true
+  },
+  {
+   "title": "Why Arsenal & Man City enter play-offs without fear",
+   "desc": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+   "link": "https://www.bbc.com/sport/football/articles/c8p3vv946kdvo",
+   "time": "2026-12-17T00:20:59+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "desc": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "link": "https://www.bbc.com/news/articles/crly5ke0gx7eo",
+   "time": "2026-12-17T00:18:13+00:00",
+   "cat": "biz",
+   "top": true
+  },
+  {
+   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "desc": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+   "link": "https://www.bbc.com/news/articles/c63rg228pjrpo",
+   "time": "2026-12-17T00:10:30+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Interest rate vote on knife-edge ahead of decision",
+   "desc": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+   "link": "https://www.bbc.com/news/articles/c6ly7lr2zzr1o",
+   "time": "2026-12-17T00:07:29+00:00",
+   "cat": "biz",
+   "top": true
+  },
+  {
+   "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+   "desc": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+   "link": "https://www.bbc.com/sport/football/articles/ckp800ld82mpo",
+   "time": "2026-12-16T23:56:54+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+   "desc": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+   "link": "https://www.bbc.com/sport/football/articles/cx62pyme4d35o",
+   "time": "2026-12-16T23:24:15+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Solid start for Humphries as flu-hit Barney beats Hayter",
+   "desc": "Luke Humphries starts his bid for a second world title with a comfortable first-round victory, while Raymond van Barneveld beats Gemma Hayter and Josh Rock a suffers shock exit.",
+   "link": "https://www.bbc.com/sport/darts/articles/cw23jdx5r7npo",
+   "time": "2026-12-16T23:22:16+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Hearn considering offers for Matchroom Sport",
+   "desc": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
+   "link": "https://www.bbc.com/sport/articles/c6vg22wv0eqxo",
+   "time": "2026-12-16T22:52:08+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+   "desc": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+   "link": "https://www.bbc.com/news/articles/cwjd7m7kyke9o",
+   "time": "2026-12-16T22:31:12+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Latvian security guard jailed for spying for Russia",
+   "desc": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+   "link": "https://www.bbc.com/news/articles/cmg46747990qo",
+   "time": "2026-12-16T22:15:30+00:00",
+   "cat": "world",
+   "top": false
+  },
   {
    "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
    "desc": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
    "link": "https://www.bbc.com/news/articles/c52e8997z3zwo",
    "time": "2026-12-16T21:50:42+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-   "desc": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-   "link": "https://www.bbc.com/news/articles/crly5ke0gx7eo",
-   "time": "2026-12-16T21:48:51+00:00",
-   "cat": "tech",
    "top": false
   },
   {
@@ -30,24 +166,8 @@
    "desc": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
    "link": "https://www.bbc.com/news/articles/cr782p8756ggo",
    "time": "2026-12-16T21:15:58+00:00",
-   "cat": "tech",
+   "cat": "biz",
    "top": false
-  },
-  {
-   "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-   "desc": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-   "link": "https://www.bbc.com/sport/football/articles/cx62pyme4d35o",
-   "time": "2026-12-16T20:49:20+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "link": "https://www.bbc.com/news/articles/c6j9mkke711no",
-   "time": "2026-12-16T20:46:34+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
@@ -55,7 +175,7 @@
    "link": "https://www.bbc.com/news/articles/cm782p85ew04o",
    "time": "2026-12-16T20:24:22+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
@@ -66,27 +186,11 @@
    "top": true
   },
   {
-   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
    "desc": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
    "link": "https://www.bbc.com/news/articles/c8wy599yl94no",
    "time": "2026-12-16T19:26:16+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-   "desc": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
-   "link": "https://www.bbc.com/sport/football/articles/ck792pyq3z9po",
-   "time": "2026-12-16T19:05:54+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "desc": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "link": "https://www.bbc.com/news/articles/c3pw4glkp202o",
-   "time": "2026-12-16T19:05:16+00:00",
-   "cat": "biz",
    "top": false
   },
   {
@@ -95,7 +199,7 @@
    "link": "https://www.bbc.com/news/articles/cmzx9l2w4920o",
    "time": "2026-12-16T18:44:57+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "'Tragic' deaths took place at NHS Grampian despite warnings, MSPs told",
@@ -154,20 +258,12 @@
    "top": false
   },
   {
-   "title": "Shock exit for Rock but Doets survives double trouble",
-   "desc": "Josh Rock suffers shock exit in the first round of the World Darts Championship as Kevin Doets survives some big trouble on his doubles to go through.",
-   "link": "https://www.bbc.com/sport/darts/articles/cw23jdx5r7npo",
-   "time": "2026-12-16T17:06:55+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
    "desc": "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber.",
    "link": "https://www.bbc.com/news/articles/cj62pyx5w6qgo",
    "time": "2026-12-16T16:56:12+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Two arrested in fraud investigation at Evri",
@@ -202,22 +298,6 @@
    "top": false
   },
   {
-   "title": "Fifa to revamp Peace Prize after Trump controversy",
-   "desc": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
-   "link": "https://www.bbc.com/sport/football/articles/cm0ev00gwz47o",
-   "time": "2026-12-16T16:06:39+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-   "desc": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-   "link": "https://www.bbc.com/news/articles/ckj05l606jggo",
-   "time": "2026-12-16T16:02:12+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Messy politics of funding the BBC far from over",
    "desc": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
    "link": "https://www.bbc.com/news/articles/c699ezl09n8xo",
@@ -242,20 +322,12 @@
    "top": false
   },
   {
-   "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-   "desc": "The US court did not name the officials involved and no-one in Ghana has been  charged over the matter.",
-   "link": "https://www.bbc.com/news/articles/c9rkgy38xz4ko",
-   "time": "2026-12-16T15:46:04+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Banksy unveils new artwork in Wales",
    "desc": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
    "link": "https://www.bbc.com/news/articles/cw8dvznpd19yo",
    "time": "2026-12-16T15:33:19+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
@@ -271,22 +343,6 @@
    "link": "https://www.bbc.com/sport/articles/cwrkgy517xj4o",
    "time": "2026-12-16T15:05:52+00:00",
    "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Landlords who fail to fix properties face fast-track seizure",
-   "desc": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
-   "link": "https://www.bbc.com/news/articles/c6m2ldj30rmwo",
-   "time": "2026-12-16T14:34:08+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "desc": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-   "link": "https://www.bbc.com/news/articles/cm742kd8j9qyo",
-   "time": "2026-12-16T14:30:12+00:00",
-   "cat": "biz",
    "top": false
   },
   {
@@ -311,7 +367,7 @@
    "link": "https://www.bbc.com/news/articles/c91436106dleo",
    "time": "2026-12-16T14:12:01+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "McIlroy to co-design course to host 2031 Ryder Cup",
@@ -346,14 +402,6 @@
    "top": false
   },
   {
-   "title": "Why cyber hacking is helping revive technology many thought obsolete",
-   "desc": "A family business is helping Kodak's return to the international microfilm market.",
-   "link": "https://www.bbc.com/news/articles/c8vg2xz9lwz0o",
-   "time": "2026-12-16T12:39:36+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
    "title": "What is happening to UK prices?",
    "desc": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
    "link": "https://www.bbc.com/news/articles/c17rgd8e9gjo",
@@ -362,35 +410,11 @@
    "top": false
   },
   {
-   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "desc": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-   "link": "https://www.bbc.com/news/articles/c6gm30dg29rlo",
-   "time": "2026-12-16T12:01:59+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Katie Price pays tribute to mum Amy, 74, after her death",
-   "desc": "Amy Price dies after suffering with terminal lung disease.",
-   "link": "https://www.bbc.com/news/articles/c8vg2xdxgvdvo",
-   "time": "2026-12-16T11:57:15+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "Burnham warns AI-led cyber attacks could target bank accounts",
    "desc": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
    "link": "https://www.bbc.com/news/articles/cwjd7mpxl0dvo",
    "time": "2026-12-16T10:58:13+00:00",
    "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Boxer Khelif wins first fight since Olympic controversy",
-   "desc": "Imane Khelif says she is \"only looking at the positive\" after winning her first professional bout since claiming Olympic gold in 2024.",
-   "link": "https://www.bbc.com/sport/boxing/articles/ck1l039m2l3ro",
-   "time": "2026-12-16T09:35:20+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -407,14 +431,6 @@
    "link": "https://www.bbc.com/news/articles/ck1ewx698w3qo",
    "time": "2026-12-16T09:11:30+00:00",
    "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Tesco plans grocery deliveries by drone",
-   "desc": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-   "link": "https://www.bbc.com/news/articles/cw143dyg47m4o",
-   "time": "2026-12-16T07:44:32+00:00",
-   "cat": "biz",
    "top": false
   },
   {
@@ -454,7 +470,7 @@
    "desc": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
    "link": "https://www.bbc.com/news/articles/c3ewve4eqdrdo",
    "time": "2026-12-16T03:00:46+00:00",
-   "cat": "biz",
+   "cat": "cul",
    "top": false
   },
   {
@@ -546,14 +562,6 @@
    "top": false
   },
   {
-   "title": "Will the Nvidia scandal help rival chip makers?",
-   "desc": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-   "link": "https://www.bbc.com/news/articles/cr8682j969d2o",
-   "time": "2026-12-15T00:03:13+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
    "title": "New environment minister appointed to tackle climate change challenge",
    "desc": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
    "link": "https://www.bbc.com/news/articles/c6grev7d0qn0o",
@@ -582,14 +590,6 @@
    "desc": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
    "link": "https://www.bbc.com/news/articles/c6g7l4l5r3p7o",
    "time": "2026-12-13T12:50:20+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Escaped tiger recaptured alive in India after a week on loose",
-   "desc": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-   "link": "https://www.bbc.com/news/articles/c6eq4ee2e997o",
-   "time": "2026-12-13T02:25:54+00:00",
    "cat": "sci",
    "top": false
   }
