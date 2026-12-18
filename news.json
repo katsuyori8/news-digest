@@ -1,8 +1,248 @@
 {
- "updated": "2026-12-18T10:44:11.889567+00:00",
+ "updated": "2026-12-18T16:38:10.820593+00:00",
  "items": [
   {
-   "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+   "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
+   "desc": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+   "link": "https://www.bbc.com/news/articles/cr4gngq496nyo",
+   "time": "2026-12-18T16:29:25+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "link": "https://www.bbc.com/news/articles/cm879zv1v791o",
+   "time": "2026-12-18T16:25:48+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+   "desc": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+   "link": "https://www.bbc.com/news/articles/c9gklllyxd5xo",
+   "time": "2026-12-18T16:24:32+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Football regulator opens investigation into Hull City",
+   "desc": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+   "link": "https://www.bbc.com/sport/football/articles/cj3vgvk9g54zo",
+   "time": "2026-12-18T16:13:06+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Boy detained for 15 years for school murder attempt",
+   "desc": "The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.",
+   "link": "https://www.bbc.com/news/articles/c6e9kklepmvgo",
+   "time": "2026-12-18T16:09:11+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+   "desc": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+   "link": "https://www.bbc.com/news/articles/c9rkggkp74lpo",
+   "time": "2026-12-18T16:03:19+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "German states back commission to assess possible ban on far-right AfD",
+   "desc": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+   "link": "https://www.bbc.com/news/articles/cm7022219kl4o",
+   "time": "2026-12-18T15:51:58+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Superb England take charge of first Test in SA",
+   "desc": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+   "link": "https://www.bbc.com/sport/cricket/articles/cj75225vg269o",
+   "time": "2026-12-18T15:48:04+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
+   "desc": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
+   "link": "https://www.bbc.com/news/articles/cx053352qemdo",
+   "time": "2026-12-18T15:46:31+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Letter bomb at Royal Mail sorting office 'was intended for police station'",
+   "desc": "It was the ninth such device found in recent weeks and police say the New IRA is likely to be responsible.",
+   "link": "https://www.bbc.com/news/articles/cm93035g8731o",
+   "time": "2026-12-18T15:37:37+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "desc": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+   "link": "https://www.bbc.com/news/articles/cm4gnnnyq5pzo",
+   "time": "2026-12-18T15:20:54+00:00",
+   "cat": "tech",
+   "top": false
+  },
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "link": "https://www.bbc.com/news/articles/cvglrr7804rro",
+   "time": "2026-12-18T15:16:26+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "US man who faced nine execution dates told by judge he can walk free from court",
+   "desc": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+   "link": "https://www.bbc.com/news/articles/cmkgvvgqwwwno",
+   "time": "2026-12-18T14:43:54+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+   "desc": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+   "link": "https://www.bbc.com/news/videos/cqzjrjyk3ze9o",
+   "time": "2026-12-18T14:21:37+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "England full-back Furbank out with second head injury of season",
+   "desc": "Harelquins are without England full-back George Furbank because of a head injury, among this weekend's Prem teams.",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/cvy0erd79713o",
+   "time": "2026-12-18T14:01:45+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "desc": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+   "link": "https://www.bbc.com/news/articles/cxlyllyzmj93o",
+   "time": "2026-12-18T14:00:56+00:00",
+   "cat": "tech",
+   "top": false
+  },
+  {
+   "title": "Strictly's first deaf contestant rarely goes to theatre because shows are not captioned",
+   "desc": "Rose Ayling-Ellis said productions that offer captions often do so for a few performances each year.",
+   "link": "https://www.bbc.com/news/articles/cwnv444rl810o",
+   "time": "2026-12-18T13:59:57+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Why has the King got involved in Burnham's Lords plan?",
+   "desc": "The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.",
+   "link": "https://www.bbc.com/news/videos/cjlyddyg22rxo",
+   "time": "2026-12-18T13:00:09+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Arsenal to face PSG in Champions League play-off",
+   "desc": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+   "link": "https://www.bbc.com/sport/football/articles/ck1wrrvxx89eo",
+   "time": "2026-12-18T12:57:18+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Justin Timberlake tells documentary he was abused as a toddler",
+   "desc": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+   "link": "https://www.bbc.com/news/articles/cw05334vvlv8o",
+   "time": "2026-12-18T12:49:23+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Eight people die as floods hit Tanzania's main city",
+   "desc": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+   "link": "https://www.bbc.com/news/articles/ck053336011zo",
+   "time": "2026-12-18T12:34:50+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+   "desc": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
+   "link": "https://www.bbc.com/news/articles/ck4gnn13rr6mo",
+   "time": "2026-12-18T12:28:24+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "desc": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "link": "https://www.bbc.com/news/articles/c9n70004py6ko",
+   "time": "2026-12-18T12:20:42+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Pochettino happy with Rashford talks over nightclub appearance",
+   "desc": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+   "link": "https://www.bbc.com/sport/football/articles/cm4gnnn93nzgo",
+   "time": "2026-12-18T11:52:33+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "US politicians pressure PM on details of a potential united Ireland vote",
+   "desc": "Congress members say the question of a border poll is \"here to stay\" - but the UK rejects the calls.",
+   "link": "https://www.bbc.com/news/articles/cqm2554vnlgzo",
+   "time": "2026-12-18T11:25:09+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Ursid meteor shower to light up the night sky this week",
+   "desc": "How, when and where can I best view the Ursid meteor shower?",
+   "link": "https://www.bbc.com/weather/articles/cq99ed887zpro",
+   "time": "2026-12-18T11:23:49+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Purdy powers 49ers past Chargers for seventh straight win",
+   "desc": "Brock Purdy throws three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers.",
+   "link": "https://www.bbc.com/sport/american-football/videos/cjp3vvvvwg69o",
+   "time": "2026-12-18T11:21:04+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Kanye West settles lawsuit over house music sample on Donda 2",
+   "desc": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission.",
+   "link": "https://www.bbc.com/news/articles/ck62ppp9w4evo",
+   "time": "2026-12-18T11:17:04+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Rapper's locker room visit regrettable -  Sharks",
+   "desc": "The San Jose Sharks say it is \"regrettable\" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.",
+   "link": "https://www.bbc.com/sport/ice-hockey/articles/c9j3kk43z1m3o",
+   "time": "2026-12-18T10:53:31+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "desc": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "link": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
+   "time": "2026-12-18T10:44:25+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
    "desc": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
    "link": "https://www.bbc.com/news/articles/ckvg22dl1nq2o",
    "time": "2026-12-18T10:28:56+00:00",
@@ -18,47 +258,23 @@
    "top": false
   },
   {
-   "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
-   "desc": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
-   "link": "https://www.bbc.com/sport/football/articles/cm4gnn1g0vz8o",
-   "time": "2026-12-18T10:22:59+00:00",
+   "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
+   "desc": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
+   "link": "https://www.bbc.com/news/articles/cwdr117m45pvo",
+   "time": "2026-12-18T10:22:03+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Why the Scottish Premiership is Europe's most entertaining league",
+   "desc": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+   "link": "https://www.bbc.com/sport/football/articles/crvg26n3p871o",
+   "time": "2026-12-18T10:04:51+00:00",
    "cat": "sport",
    "top": false
   },
   {
-   "title": "Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery",
-   "desc": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
-   "link": "https://www.bbc.com/news/articles/cwdr117m45pvo",
-   "time": "2026-12-18T10:22:03+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "US politicians call for transparency on criteria for vote on Irish unity",
-   "desc": "Congress members say the question of a border poll is \"here to stay\" - but the UK rejects the calls.",
-   "link": "https://www.bbc.com/news/articles/cqm2554vnlgzo",
-   "time": "2026-12-18T10:13:33+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "desc": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "link": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
-   "time": "2026-12-18T09:47:36+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "desc": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-   "link": "https://www.bbc.com/news/articles/cvglrr7804rro",
-   "time": "2026-12-18T09:30:56+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+   "title": "The vulnerability of Liverpool's new cult hero",
    "desc": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
    "link": "https://www.bbc.com/sport/football/articles/cmewvvdgnk5ko",
    "time": "2026-12-18T09:15:33+00:00",
@@ -70,8 +286,8 @@
    "desc": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
    "link": "https://www.bbc.com/news/videos/cx9877qvz432o",
    "time": "2026-12-18T08:37:28+00:00",
-   "cat": "world",
-   "top": true
+   "cat": "uk",
+   "top": false
   },
   {
    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
@@ -94,7 +310,7 @@
    "desc": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
    "link": "https://www.bbc.com/news/articles/c5y4jj91yrlyo",
    "time": "2026-12-18T08:12:12+00:00",
-   "cat": "world",
+   "cat": "biz",
    "top": false
   },
   {
@@ -111,14 +327,14 @@
    "link": "https://www.bbc.com/news/articles/cqx2ee6evd8eo",
    "time": "2026-12-18T07:48:21+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
    "desc": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
    "link": "https://www.bbc.com/news/articles/cq8e00j065nro",
    "time": "2026-12-18T07:06:04+00:00",
-   "cat": "world",
+   "cat": "tech",
    "top": false
   },
   {
@@ -130,34 +346,10 @@
    "top": false
   },
   {
-   "title": "Who am I? Plus today's other quizzes",
-   "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "link": "https://www.bbc.com/sport/football/articles/cklyww39400zo",
-   "time": "2026-12-18T06:31:14+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Derek Brockway bids farewell after nearly 30 years presenting Wales' weather",
-   "desc": "During his 30-year career, BBC's Derek walked Wales' coast and even a short stint as first minister.",
-   "link": "https://www.bbc.com/news/articles/cqrmg0g40z9ko",
-   "time": "2026-12-18T06:25:11+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "British groom killed during wedding celebrations in Pakistan",
-   "desc": "Police said the 24-year-old was trying to resolve a dispute between relatives when he was killed.",
-   "link": "https://www.bbc.com/news/articles/cmwy001w1v41o",
-   "time": "2026-12-18T06:19:04+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Swim coach sex case missing from major safeguarding review",
-   "desc": "Swim England widens a review after cases missed include a coach who had sex with two teenage girls.",
-   "link": "https://www.bbc.com/news/articles/cm2l5pv8zg7ro",
-   "time": "2026-12-18T06:14:58+00:00",
+   "title": "Our restaurant had 100 no-shows or cancellations in one week at the busiest time of year",
+   "desc": "One restaurant owner says 40 cancellations in one day cost his business between £2,000 and £3,000.",
+   "link": "https://www.bbc.com/news/articles/ckzd9zqz575vo",
+   "time": "2026-12-18T06:12:14+00:00",
    "cat": "uk",
    "top": false
   },
@@ -170,27 +362,11 @@
    "top": false
   },
   {
-   "title": "Drivers risking lives for online views at illegal street races and car meets, police warn",
-   "desc": "Car meets where people take huge risks can have lethal consequences. The police say they must be stopped.",
-   "link": "https://www.bbc.com/news/articles/cm8e08nerdz7o",
-   "time": "2026-12-18T06:04:01+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
    "desc": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
    "link": "https://www.bbc.com/news/articles/cw1mddpmd47po",
    "time": "2026-12-18T06:03:26+00:00",
    "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-   "desc": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-   "link": "https://www.bbc.com/news/articles/cm3eglnlvn8po",
-   "time": "2026-12-18T03:13:59+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -210,14 +386,6 @@
    "top": false
   },
   {
-   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-   "desc": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-   "link": "https://www.bbc.com/news/articles/ckg5rrpvl33go",
-   "time": "2026-12-18T02:02:10+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
    "desc": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
    "link": "https://www.bbc.com/news/articles/ck4gnnew6yd1o",
@@ -230,16 +398,8 @@
    "desc": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
    "link": "https://www.bbc.com/news/articles/c6vg2y7zye99o",
    "time": "2026-12-18T00:42:47+00:00",
-   "cat": "cul",
+   "cat": "biz",
    "top": false
-  },
-  {
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "link": "https://www.bbc.com/news/articles/cm879zv1v791o",
-   "time": "2026-12-18T00:32:48+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Amazon versus Walmart – the race for faster delivery",
@@ -255,7 +415,7 @@
    "link": "https://www.bbc.com/news/articles/c6kgrr3kxl47o",
    "time": "2026-12-18T00:01:55+00:00",
    "cat": "biz",
-   "top": true
+   "top": false
   },
   {
    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -266,107 +426,11 @@
    "top": false
   },
   {
-   "title": "Third seed Price knocked out of World Championship",
-   "desc": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
-   "link": "https://www.bbc.com/sport/darts/articles/ckpdwwj6jqy3o",
-   "time": "2026-12-17T23:16:12+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-   "desc": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-   "link": "https://www.bbc.com/sport/football/articles/cklyeeld5eg3o",
-   "time": "2026-12-17T22:30:26+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-   "desc": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-   "link": "https://www.bbc.com/news/articles/c6kgvvkj4q8vo",
-   "time": "2026-12-17T22:13:02+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Talksport commentator Nicholas apologises for suicide remark",
-   "desc": "Talksport commentator Mark Nicholas apologises after making a reference to suicide on the opening day of England's first Test in South Africa.",
-   "link": "https://www.bbc.com/sport/cricket/articles/c9m2jjklrxe6o",
-   "time": "2026-12-17T22:05:43+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Man Utd target defender Simakan - Friday's gossip",
-   "desc": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
-   "link": "https://www.bbc.com/sport/football/articles/cm9d77xzz644o",
-   "time": "2026-12-17T21:24:52+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Loan shark postmaster found with gun, knives, £37k cash and gold bars jailed",
-   "desc": "Jonathan Barry is jailed after threatening to ruin victims' careers and pass debts to their children.",
-   "link": "https://www.bbc.com/news/articles/cr9300kjzlqvo",
-   "time": "2026-12-17T21:06:24+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "At least 13 killed by mudslide in Peruvian Andes",
    "desc": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
    "link": "https://www.bbc.com/news/articles/cmz6qq8qlj59o",
    "time": "2026-12-17T20:51:07+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Medics viewed tiger attack victim's body without permission, inquest told",
-   "desc": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
-   "link": "https://www.bbc.com/news/articles/c3y0xxvdvnnzo",
-   "time": "2026-12-17T20:27:27+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
-   "desc": "The government is aiming to remove foreign national offenders who cannot be deported to their country of origin.",
-   "link": "https://www.bbc.com/news/articles/cqx2ee7z7xmgo",
-   "time": "2026-12-17T18:43:37+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "How MI5 stopped an Iran 'assassination' plot in London",
-   "desc": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK.",
-   "link": "https://www.bbc.com/news/articles/cqz0kvd457r4o",
-   "time": "2026-12-17T18:28:09+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "'It's not what Banksy would want' - Shop owner 'not trying to make fast buck' from artwork",
-   "desc": "Masood Shafi's Power Up shop has had people visiting from all over to see Banksy's latest artwork.",
-   "link": "https://www.bbc.com/news/articles/cqvg22nj7dd0o",
-   "time": "2026-12-17T17:45:54+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Man convicted of the murder of Chloe Mitchell",
-   "desc": "Brandon Rainey, of James Street in Ballymena, denied the murder of the 21-year-old in 2023.",
-   "link": "https://www.bbc.com/news/articles/cqe8770xkxz9o",
-   "time": "2026-12-17T17:42:33+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-   "desc": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-   "link": "https://www.bbc.com/sport/football/articles/ck9870ey46d1o",
-   "time": "2026-12-17T17:35:39+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -394,27 +458,11 @@
    "top": false
   },
   {
-   "title": "Better than Eriksson's start but ultras unhappy - Serie A's shock leaders",
-   "desc": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-   "link": "https://www.bbc.com/sport/football/articles/cmn0d6wep3eko",
-   "time": "2026-12-17T16:29:22+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Keith Richards' letter to Tony Blair over Iraq war released in declassified papers",
    "desc": "Newly-released papers also show ex-Welsh MP Ann Clwyd playing a key role helping make the case for war.",
    "link": "https://www.bbc.com/news/articles/crn80qvw9dneo",
    "time": "2026-12-17T16:05:04+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Medical experts submit new report to challenge Letby appeal evidence",
-   "desc": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
-   "link": "https://www.bbc.com/news/articles/cwkgrr3y0zreo",
-   "time": "2026-12-17T15:52:53+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -426,14 +474,6 @@
    "top": false
   },
   {
-   "title": "Ex Bake Off contestant accused of having indecent images of child",
-   "desc": "John Mincher, 39, appears in court charged with making indecent images of a child.",
-   "link": "https://www.bbc.com/news/articles/c61wrr8z77reo",
-   "time": "2026-12-17T14:44:58+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
    "desc": "One of the UK's leading gig promoters, he also worked with the Rolling Stones and Led Zeppelin.",
    "link": "https://www.bbc.com/news/articles/cme3ddj71l04o",
@@ -442,19 +482,11 @@
    "top": false
   },
   {
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "desc": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-   "link": "https://www.bbc.com/news/articles/cwkgrxjz08gmo",
-   "time": "2026-12-17T14:04:59+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
    "desc": "The social media platform said it strongly disagreed with the decision and would be appealing.",
    "link": "https://www.bbc.com/news/articles/cqe8770kw60go",
    "time": "2026-12-17T14:03:48+00:00",
-   "cat": "biz",
+   "cat": "tech",
    "top": false
   },
   {
@@ -498,6 +530,14 @@
    "top": false
   },
   {
+   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+   "desc": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+   "link": "https://www.bbc.com/news/videos/cv0l33067j22o",
+   "time": "2026-12-17T07:52:54+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
    "title": "2026 will be UK's hottest year on record",
    "desc": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
    "link": "https://www.bbc.com/news/videos/ck3rg5rzn5qgo",
@@ -522,26 +562,10 @@
    "top": false
   },
   {
-   "title": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
-   "desc": "Doechii and her record label blame Capitol Records for not paying Gotye for the use of his song in her viral hit Anxiety.",
-   "link": "https://www.bbc.com/news/articles/cmn0d60g97pwo",
-   "time": "2026-12-17T02:36:51+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
    "desc": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
    "link": "https://www.bbc.com/news/articles/cm742kd8j9qyo",
    "time": "2026-12-17T02:23:09+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "desc": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "link": "https://www.bbc.com/news/articles/c3pw4glkp202o",
-   "time": "2026-12-17T01:19:32+00:00",
    "cat": "tech",
    "top": false
   },
@@ -559,14 +583,6 @@
    "link": "https://www.bbc.com/news/articles/cmvg269xzpppo",
    "time": "2026-12-17T00:51:09+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "desc": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-   "link": "https://www.bbc.com/news/articles/crly5ke0gx7eo",
-   "time": "2026-12-17T00:18:13+00:00",
-   "cat": "tech",
    "top": false
   },
   {
@@ -594,26 +610,10 @@
    "top": false
   },
   {
-   "title": "Ursid meteor shower to light up the night sky this week",
-   "desc": "How, when and where can I best view the Ursid meteor shower?",
-   "link": "https://www.bbc.com/weather/articles/cq99ed887zpro",
-   "time": "2026-12-15T16:26:57+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
    "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
    "desc": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
    "link": "https://www.bbc.com/news/articles/cx62pm6d8ppgo",
    "time": "2026-12-15T14:10:23+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-   "desc": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-   "link": "https://www.bbc.com/news/articles/c5y4j3v7eydeo",
-   "time": "2026-12-15T13:46:54+00:00",
    "cat": "sci",
    "top": false
   }
