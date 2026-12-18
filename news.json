@@ -1,11 +1,91 @@
 {
- "updated": "2026-12-17T23:46:33.058184+00:00",
+ "updated": "2026-12-18T04:25:48.499345+00:00",
  "items": [
+  {
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "desc": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "link": "https://www.bbc.com/news/articles/cq8e00j065nro",
+   "time": "2026-12-18T03:17:44+00:00",
+   "cat": "tech",
+   "top": false
+  },
+  {
+   "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+   "desc": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+   "link": "https://www.bbc.com/news/articles/cm3eglnlvn8po",
+   "time": "2026-12-18T03:13:59+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+   "desc": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+   "link": "https://www.bbc.com/news/articles/c6n4kkwwvyl3o",
+   "time": "2026-12-18T02:38:57+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "desc": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+   "link": "https://www.bbc.com/news/articles/cr15ee24ll50o",
+   "time": "2026-12-18T02:13:28+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "desc": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+   "link": "https://www.bbc.com/news/articles/ckg5rrpvl33go",
+   "time": "2026-12-18T02:02:10+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "With one week to go will it be a white Christmas?",
+   "desc": "The Christmas Day forecast is not yet set in stone, but does it look like snow will be likely or not? BBC Weather Presenter Matt Taylor offers his expertise.",
+   "link": "https://www.bbc.com/weather/articles/cq4gnne4p849o",
+   "time": "2026-12-18T00:37:14+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "desc": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+   "link": "https://www.bbc.com/news/articles/cjdx13drg319o",
+   "time": "2026-12-18T00:34:48+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "desc": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "link": "https://www.bbc.com/news/articles/cm879zv1v791o",
+   "time": "2026-12-18T00:32:48+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "desc": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+   "link": "https://www.bbc.com/news/articles/cqd01ryg2jy1o",
+   "time": "2026-12-18T00:02:50+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Why some cyclists run red lights - and what could stop them",
+   "desc": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+   "link": "https://www.bbc.com/news/articles/c6kgrr3kxl47o",
+   "time": "2026-12-18T00:01:55+00:00",
+   "cat": "biz",
+   "top": true
+  },
   {
    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
    "desc": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
    "link": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
-   "time": "2026-12-17T23:45:51+00:00",
+   "time": "2026-12-17T23:57:19+00:00",
    "cat": "world",
    "top": true
   },
@@ -111,7 +191,7 @@
    "link": "https://www.bbc.com/news/articles/c3y0xxvdvnnzo",
    "time": "2026-12-17T20:27:27+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "How debutant Tribe seized the day in the Bullring",
@@ -170,19 +250,19 @@
    "top": true
   },
   {
-   "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-   "desc": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-   "link": "https://www.bbc.com/news/articles/c6n4kkwwvyl3o",
-   "time": "2026-12-17T18:26:09+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "'It's not what Banksy would want' - Shop owner 'not trying to make fast buck' from artwork",
    "desc": "Masood Shafi's Power Up shop has had people visiting from all over to see Banksy's latest artwork.",
    "link": "https://www.bbc.com/news/articles/cqvg22nj7dd0o",
    "time": "2026-12-17T17:45:54+00:00",
    "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Man convicted of the murder of Chloe Mitchell",
+   "desc": "Brandon Rainey, of James Street in Ballymena, denied the murder of the 21-year-old in 2023.",
+   "link": "https://www.bbc.com/news/articles/cqe8770xkxz9o",
+   "time": "2026-12-17T17:42:33+00:00",
+   "cat": "uk",
    "top": false
   },
   {
@@ -215,7 +295,7 @@
    "link": "https://www.bbc.com/news/articles/c38x00rw0qvxo",
    "time": "2026-12-17T17:21:41+00:00",
    "cat": "cul",
-   "top": true
+   "top": false
   },
   {
    "title": "Five countries first to receive cash from UN loss and damage climate fund",
@@ -223,7 +303,7 @@
    "link": "https://www.bbc.com/news/articles/c699eeg377vgo",
    "time": "2026-12-17T16:38:34+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
@@ -250,14 +330,6 @@
    "top": false
   },
   {
-   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-   "desc": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-   "link": "https://www.bbc.com/news/articles/c5gm3327y983o",
-   "time": "2026-12-17T15:55:52+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Sicily to offer €500 a month to stop young people leaving",
    "desc": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
    "link": "https://www.bbc.com/news/articles/cmp3vvkwred1o",
@@ -271,7 +343,7 @@
    "link": "https://www.bbc.com/news/articles/cwkgrr3y0zreo",
    "time": "2026-12-17T15:52:53+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
@@ -310,7 +382,7 @@
    "desc": "One of the UK's leading gig promoters, he also worked with the Rolling Stones and Led Zeppelin.",
    "link": "https://www.bbc.com/news/articles/cme3ddj71l04o",
    "time": "2026-12-17T14:33:15+00:00",
-   "cat": "uk",
+   "cat": "cul",
    "top": false
   },
   {
@@ -352,14 +424,6 @@
    "time": "2026-12-17T13:43:08+00:00",
    "cat": "biz",
    "top": false
-  },
-  {
-   "title": "Flu warning ahead of Christmas parties",
-   "desc": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
-   "link": "https://www.bbc.com/news/articles/cjn500kqv4l5o",
-   "time": "2026-12-17T13:38:04+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
@@ -418,19 +482,11 @@
    "top": false
   },
   {
-   "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-   "desc": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-   "link": "https://www.bbc.com/news/articles/cwvg229jekv9o",
-   "time": "2026-12-17T10:12:48+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "A company has been hacked and my data has been stolen - what should I do?",
    "desc": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
    "link": "https://www.bbc.com/news/articles/cmwy599l73edo",
    "time": "2026-12-17T10:07:16+00:00",
-   "cat": "biz",
+   "cat": "tech",
    "top": false
   },
   {
@@ -439,14 +495,6 @@
    "link": "https://www.bbc.com/news/videos/ck3rg5rzn5qgo",
    "time": "2026-12-17T07:12:25+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-   "desc": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-   "link": "https://www.bbc.com/news/articles/c61wrrqwve1do",
-   "time": "2026-12-17T06:22:05+00:00",
-   "cat": "biz",
    "top": false
   },
   {
@@ -514,22 +562,6 @@
    "top": false
   },
   {
-   "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-   "desc": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
-   "link": "https://www.bbc.com/news/articles/ckvg2y59w9npo",
-   "time": "2026-12-17T00:01:02+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "desc": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-   "link": "https://www.bbc.com/news/articles/cr782p8756ggo",
-   "time": "2026-12-16T21:15:58+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
    "title": "Charting a comeback for one of Scotland's rarest birds",
    "desc": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
    "link": "https://www.bbc.com/news/videos/c6205r54e8lqo",
@@ -546,27 +578,11 @@
    "top": false
   },
   {
-   "title": "Meta launches changes for teens in US following $18bn settlement",
-   "desc": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-   "link": "https://www.bbc.com/news/articles/cjzx9lrrnwl1o",
-   "time": "2026-12-16T13:31:55+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-   "desc": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-   "link": "https://www.bbc.com/news/articles/c804w0xqr0dqo",
-   "time": "2026-12-16T07:42:40+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
    "desc": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
    "link": "https://www.bbc.com/news/articles/c6kg7leedxvlo",
    "time": "2026-12-16T06:21:05+00:00",
-   "cat": "tech",
+   "cat": "sci",
    "top": false
   },
   {
