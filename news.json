@@ -1,12 +1,92 @@
 {
- "updated": "2026-12-18T20:57:30.024676+00:00",
+ "updated": "2026-12-19T00:14:46.759090+00:00",
  "items": [
   {
-   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-   "desc": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-   "link": "https://www.bbc.com/news/articles/cm8686wjj5z7o",
-   "time": "2026-12-18T20:23:54+00:00",
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "desc": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+   "link": "https://www.bbc.com/news/articles/cwkgrrjdgek1o",
+   "time": "2026-12-19T00:12:39+00:00",
    "cat": "world",
+   "top": false
+  },
+  {
+   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "desc": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+   "link": "https://www.bbc.com/news/articles/cm8686wjj5z7o",
+   "time": "2026-12-18T23:55:21+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "desc": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+   "link": "https://www.bbc.com/news/articles/ck1l00re22gyo",
+   "time": "2026-12-18T23:54:54+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Russell leads Bath to record away win at Newcastle",
+   "desc": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/cv36gly600e8o",
+   "time": "2026-12-18T23:07:20+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+   "desc": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
+   "link": "https://www.bbc.com/news/articles/crgj3j26q4x4o",
+   "time": "2026-12-18T22:46:45+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "link": "https://www.bbc.com/news/articles/cvglrr7804rro",
+   "time": "2026-12-18T21:45:15+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "desc": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+   "link": "https://www.bbc.com/news/articles/cw7v2vep53yvo",
+   "time": "2026-12-18T21:18:24+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+   "desc": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+   "link": "https://www.bbc.com/sport/football/articles/c98r7r5pdrejo",
+   "time": "2026-12-18T21:17:26+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Van Gerwen through and Coates beats Wright",
+   "desc": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
+   "link": "https://www.bbc.com/sport/darts/articles/crz6q6xyge6yo",
+   "time": "2026-12-18T21:14:45+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+   "desc": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
+   "link": "https://www.bbc.com/news/articles/cw3dgde9kxrxo",
+   "time": "2026-12-18T21:12:38+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+   "desc": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+   "link": "https://www.bbc.com/sport/football/articles/ck3wgwpjpypjo",
+   "time": "2026-12-18T20:53:24+00:00",
+   "cat": "sport",
    "top": false
   },
   {
@@ -26,14 +106,6 @@
    "top": false
   },
   {
-   "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
-   "desc": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
-   "link": "https://www.bbc.com/news/articles/cw3dgde9kxrxo",
-   "time": "2026-12-18T20:00:37+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
    "desc": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
    "link": "https://www.bbc.com/news/articles/c65y1yde4ke1o",
@@ -46,7 +118,7 @@
    "desc": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
    "link": "https://www.bbc.com/news/articles/c6jd7d52y3v5o",
    "time": "2026-12-18T19:55:04+00:00",
-   "cat": "world",
+   "cat": "uk",
    "top": true
   },
   {
@@ -82,35 +154,11 @@
    "top": false
   },
   {
-   "title": "Debutant Coates, 20, beats two-time winner Wright",
-   "desc": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
-   "link": "https://www.bbc.com/sport/darts/articles/crz6q6xyge6yo",
-   "time": "2026-12-18T18:26:35+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "link": "https://www.bbc.com/news/articles/cvglrr7804rro",
-   "time": "2026-12-18T18:22:59+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "007 will return - James Bond game sequel revealed to be in the works",
    "desc": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
    "link": "https://www.bbc.com/news/articles/cxlyllyzmj93o",
    "time": "2026-12-18T18:08:57+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
-   "desc": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
-   "link": "https://www.bbc.com/sport/cricket/articles/c5y4j4d47dg9o",
-   "time": "2026-12-18T17:41:19+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -247,14 +295,14 @@
    "link": "https://www.bbc.com/news/articles/cw05334vvlv8o",
    "time": "2026-12-18T12:49:23+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Eight people die as floods hit Tanzania's main city",
    "desc": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
    "link": "https://www.bbc.com/news/articles/ck053336011zo",
    "time": "2026-12-18T12:34:50+00:00",
-   "cat": "world",
+   "cat": "sci",
    "top": false
   },
   {
@@ -310,7 +358,7 @@
    "desc": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
    "link": "https://www.bbc.com/news/articles/ckvg22dl1nq2o",
    "time": "2026-12-18T10:28:56+00:00",
-   "cat": "uk",
+   "cat": "biz",
    "top": false
   },
   {
@@ -318,14 +366,6 @@
    "desc": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
    "link": "https://www.bbc.com/news/articles/cwdr117m45pvo",
    "time": "2026-12-18T10:22:03+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Palace statement was 'reasonable', Burnham says",
-   "desc": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
-   "link": "https://www.bbc.com/news/videos/cx9877qvz432o",
-   "time": "2026-12-18T08:37:28+00:00",
    "cat": "uk",
    "top": false
   },
@@ -338,19 +378,11 @@
    "top": false
   },
   {
-   "title": "Brazil striker Endrick wants to leave Real Madrid",
-   "desc": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
-   "link": "https://www.bbc.com/sport/football/articles/c64gnn74r9y3o",
-   "time": "2026-12-18T08:02:40+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
    "desc": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
    "link": "https://www.bbc.com/news/articles/cqx2ee6evd8eo",
    "time": "2026-12-18T07:48:21+00:00",
-   "cat": "world",
+   "cat": "biz",
    "top": false
   },
   {
@@ -376,14 +408,6 @@
    "time": "2026-12-18T06:03:26+00:00",
    "cat": "uk",
    "top": false
-  },
-  {
-   "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
-   "desc": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-   "link": "https://www.bbc.com/news/articles/c6n4kkwwvyl3o",
-   "time": "2026-12-18T02:38:57+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Crypto thefts soar past $9bn to new high, researchers say",
@@ -423,14 +447,6 @@
    "link": "https://www.bbc.com/news/articles/c5dj11rl8jz9o",
    "time": "2026-12-17T23:22:33+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-   "desc": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-   "link": "https://www.bbc.com/sport/football/articles/ck9870ey46d1o",
-   "time": "2026-12-17T17:35:39+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -522,27 +538,11 @@
    "top": false
   },
   {
-   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-   "desc": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-   "link": "https://www.bbc.com/news/videos/cv0l33067j22o",
-   "time": "2026-12-17T07:52:54+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "2026 will be UK's hottest year on record",
    "desc": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
    "link": "https://www.bbc.com/news/videos/ck3rg5rzn5qgo",
    "time": "2026-12-17T07:12:25+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "What will Apple deal mean for publicly owned Beatles artefacts?",
-   "desc": "Questions are raised about what happens to taxpayer-owned Beatles artefacts as part of a new deal with Apple Corps.",
-   "link": "https://www.bbc.com/news/articles/c9n7033d4ev4o",
-   "time": "2026-12-17T06:16:00+00:00",
-   "cat": "cul",
    "top": false
   },
   {
