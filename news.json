@@ -1,27 +1,107 @@
 {
- "updated": "2026-12-19T20:03:20.927154+00:00",
+ "updated": "2026-12-19T23:18:15.059864+00:00",
  "items": [
   {
-   "title": "Sheehan treble as seven-try Leinster beat Glasgow",
-   "desc": "Dan Sheehan scores a hat-trick of tries as Leinster bounce back from a rare Champions Cup pool stage defeat with a bonus-point United Rugby Championship victory over Glasgow Warriors.",
-   "link": "https://www.bbc.com/sport/rugby-union/articles/cx1l0l9m9vy9o",
-   "time": "2026-12-19T19:27:52+00:00",
+   "title": "Match of the Day",
+   "desc": "Five games from the Premier League, including high-flying Hull’s trip to Manchester City.",
+   "link": "https://www.bbc.com/iplayer/episode/m0035znn",
+   "time": "2026-12-19T23:37:55+00:00",
    "cat": "sport",
    "top": false
   },
   {
-   "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-   "desc": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-   "link": "https://www.bbc.com/sport/football/articles/crkgvg1k3qdyo",
-   "time": "2026-12-19T19:24:58+00:00",
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "desc": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "link": "https://www.bbc.com/news/articles/cwgklldrp8lko",
+   "time": "2026-12-19T23:05:29+00:00",
+   "cat": "tech",
+   "top": false
+  },
+  {
+   "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+   "desc": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+   "link": "https://www.bbc.com/sport/football/articles/cr15e59v5ggdo",
+   "time": "2026-12-19T22:30:48+00:00",
    "cat": "sport",
    "top": false
   },
   {
-   "title": "Clement celebrates Norwich win on call with team",
-   "desc": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
-   "link": "https://www.bbc.com/sport/football/articles/cm9d7d30304no",
-   "time": "2026-12-19T19:24:12+00:00",
+   "title": "King's Christmas message to come from Highgrove for first time",
+   "desc": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
+   "link": "https://www.bbc.com/news/articles/c617478zl2q8o",
+   "time": "2026-12-19T22:02:29+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+   "desc": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+   "link": "https://www.bbc.com/sport/football/articles/cr5y1yz7g0k3o",
+   "time": "2026-12-19T21:58:13+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Strictly Come Dancing crowns its latest winner",
+   "desc": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+   "link": "https://www.bbc.com/news/articles/c6x2999jqdnzo",
+   "time": "2026-12-19T21:49:01+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "link": "https://www.bbc.com/news/articles/c6wy4y2m19vdo",
+   "time": "2026-12-19T20:38:17+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+   "desc": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
+   "link": "https://www.bbc.com/sport/football/articles/cqx2vzknk8p8o",
+   "time": "2026-12-19T20:35:02+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+   "desc": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+   "link": "https://www.bbc.com/sport/football/videos/cx8dvllr906vo",
+   "time": "2026-12-19T20:17:15+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Coventry earn late point to extend Bournemouth's winless run",
+   "desc": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+   "link": "https://www.bbc.com/sport/football/videos/cmy8611vnp78o",
+   "time": "2026-12-19T20:00:40+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+   "desc": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+   "link": "https://www.bbc.com/sport/football/videos/cw7v2vjddpv5o",
+   "time": "2026-12-19T20:00:34+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+   "desc": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+   "link": "https://www.bbc.com/sport/football/videos/cmq5v990lle9o",
+   "time": "2026-12-19T20:00:31+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+   "desc": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+   "link": "https://www.bbc.com/sport/football/videos/ck868ee7wx5no",
+   "time": "2026-12-19T20:00:18+00:00",
    "cat": "sport",
    "top": false
   },
@@ -50,34 +130,10 @@
    "top": false
   },
   {
-   "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
-   "desc": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
-   "link": "https://www.bbc.com/sport/football/articles/cvde1epdw0jzo",
-   "time": "2026-12-19T19:06:55+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "The Rangers 'revelation' who trains in his local park",
-   "desc": "Kim Min-Su's influence on Rangers is beginning to tell and the youngster is making his presence felt around Glasgow, too.",
-   "link": "https://www.bbc.com/sport/football/articles/c6n90rnxlqr4o",
-   "time": "2026-12-19T18:49:48+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Donnarumma slips up again to leave questions over Man City keeper",
    "desc": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
    "link": "https://www.bbc.com/sport/football/articles/ckq6e6jmd102o",
    "time": "2026-12-19T18:46:10+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
-   "desc": "Chelsea earn a hard-fought 2-1 win away to Brighton & Hove Albion to extend their unbeaten run in the Women's Super League to 21 matches and stay top of the table going into the winter break.",
-   "link": "https://www.bbc.com/sport/football/videos/c6wy0kk7epjvo",
-   "time": "2026-12-19T18:37:44+00:00",
    "cat": "sport",
    "top": false
   },
@@ -122,30 +178,6 @@
    "top": true
   },
   {
-   "title": "Ford guides Sale to shock win at leaders Leicester",
-   "desc": "George Ford kicks 16 points as Sale upset the form book to win 31-24 at Prem leaders Leicester.",
-   "link": "https://www.bbc.com/sport/rugby-union/articles/cmj4r7neknr9o",
-   "time": "2026-12-19T17:13:03+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Greaves last woman standing as Chisnall beats Ashton",
-   "desc": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
-   "link": "https://www.bbc.com/sport/darts/articles/cm5y1yvveql2o",
-   "time": "2026-12-19T16:55:25+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Three teens arrested after shopping centre disorder",
-   "desc": "Kent Police says a \"significant number\" of officers attended Bluewater on Friday.",
-   "link": "https://www.bbc.com/news/articles/c9x2e2p4102yo",
-   "time": "2026-12-19T16:52:47+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
    "desc": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
    "link": "https://www.bbc.com/news/articles/cm62p2r1109wo",
@@ -175,7 +207,7 @@
    "link": "https://www.bbc.com/news/articles/c60747znxpkro",
    "time": "2026-12-19T14:49:15+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "West End star Kerry Ellis 'unnerved' after hotel staff entered room",
@@ -234,14 +266,6 @@
    "top": false
   },
   {
-   "title": "Church gave 'cult' priest licence to abuse, says victim",
-   "desc": "Women who were part of the Nine O'Clock Service \"cult\" say Chris Brain could have been stopped sooner.",
-   "link": "https://www.bbc.com/news/articles/ckr5gg0g2zj1o",
-   "time": "2026-12-19T08:24:04+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "US says thousands of Somali refugees could be deported",
    "desc": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
    "link": "https://www.bbc.com/news/articles/c60qjqldx1kxo",
@@ -274,26 +298,10 @@
    "top": false
   },
   {
-   "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-   "desc": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-   "link": "https://www.bbc.com/news/articles/cwx2e25pp62vo",
-   "time": "2026-12-19T03:33:24+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
    "desc": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
    "link": "https://www.bbc.com/news/articles/credq33yx69vo",
    "time": "2026-12-19T01:13:58+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "You love your partner, but whose family gets you for Christmas?",
-   "desc": "From alternating between families to going separate ways - couples tell us how they're spending it.",
-   "link": "https://www.bbc.com/news/articles/c65y112nrr1vo",
-   "time": "2026-12-19T01:09:04+00:00",
    "cat": "world",
    "top": true
   },
@@ -328,22 +336,6 @@
    "time": "2026-12-19T00:00:00+00:00",
    "cat": "world",
    "top": true
-  },
-  {
-   "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-   "desc": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-   "link": "https://www.bbc.com/news/articles/crkgvv488pj9o",
-   "time": "2026-12-18T23:01:59+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-   "desc": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
-   "link": "https://www.bbc.com/sport/football/articles/ck3wgwpjpypjo",
-   "time": "2026-12-18T20:53:24+00:00",
-   "cat": "sport",
-   "top": false
   },
   {
    "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -591,22 +583,6 @@
    "link": "https://www.bbc.com/news/articles/cq98xxl48wy6o",
    "time": "2026-12-17T03:28:01+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "desc": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-   "link": "https://www.bbc.com/news/articles/cm742kd8j9qyo",
-   "time": "2026-12-17T02:23:09+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Robert Pattinson will be 'a rock star James Bond', director says",
-   "desc": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-   "link": "https://www.bbc.com/news/articles/cqx2x8xd72nyo",
-   "time": "2026-12-17T01:07:04+00:00",
-   "cat": "cul",
    "top": false
   },
   {
