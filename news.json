@@ -1,13 +1,165 @@
 {
- "updated": "2026-12-19T05:37:01.704082+00:00",
+ "updated": "2026-12-19T11:37:57.277285+00:00",
  "items": [
+  {
+   "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
+   "desc": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.",
+   "link": "https://www.bbc.com/news/articles/ck9872g0z686o",
+   "time": "2026-12-19T11:30:36+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Muller and Gauld help Vancouver win first MLS Cup",
+   "desc": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+   "link": "https://www.bbc.com/sport/football/articles/cmx272925q9do",
+   "time": "2026-12-19T10:38:08+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Three teens arrested after shopping centre disorder",
+   "desc": "Kent Police says a \"significant number\" of officers attended Bluewater on Friday.",
+   "link": "https://www.bbc.com/news/articles/c9x2e2p4102yo",
+   "time": "2026-12-19T10:26:48+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+   "desc": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+   "link": "https://www.bbc.com/news/articles/c60747znxpkro",
+   "time": "2026-12-19T10:25:40+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+   "desc": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+   "link": "https://www.bbc.com/news/articles/cwj3k3xz4rjzo",
+   "time": "2026-12-19T10:21:20+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "New Zealand lead despite another Head century",
+   "desc": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
+   "link": "https://www.bbc.com/sport/cricket/articles/cwrkgkjkr12ko",
+   "time": "2026-12-19T10:21:17+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+   "desc": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
+   "link": "https://www.bbc.com/news/articles/crgj3j26q4x4o",
+   "time": "2026-12-19T10:17:07+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Do Celtic face goalkeeping conundrum for critical spell?",
+   "desc": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
+   "link": "https://www.bbc.com/sport/football/articles/cm2d96wnp87zo",
+   "time": "2026-12-19T09:40:07+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
+   "desc": "It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.",
+   "link": "https://www.bbc.com/weather/articles/cklylyn7y44eo",
+   "time": "2026-12-19T09:38:37+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Church gave 'cult' priest licence to abuse, says victim",
+   "desc": "Women who were part of the Nine O'Clock Service \"cult\" say Chris Brain could have been stopped sooner.",
+   "link": "https://www.bbc.com/news/articles/ckr5gg0g2zj1o",
+   "time": "2026-12-19T08:24:04+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Chinese premiere of Dune: Part Three cancelled",
+   "desc": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "link": "https://www.bbc.com/news/articles/c6y80857zv9no",
+   "time": "2026-12-19T08:04:25+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+   "desc": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+   "link": "https://www.bbc.com/sport/football/articles/cmgrevlzevzwo",
+   "time": "2026-12-19T07:39:44+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "US says thousands of Somali refugees could be deported",
+   "desc": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "link": "https://www.bbc.com/news/articles/c60qjqldx1kxo",
+   "time": "2026-12-19T07:27:23+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Meet Donut - a deaf cat with the world's loudest miaow",
+   "desc": "The four-year-old Siberian cat, from Nottingham, is feline fine after scooping two world records.",
+   "link": "https://www.bbc.com/news/articles/c6j4rr48158do",
+   "time": "2026-12-19T07:19:50+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Family of boy, 12, who died after cardiac arrests say they were 'let down at every point'",
+   "desc": "Harrison Angell-Chapman suffered multiple cardiac arrests days after going to his GP.",
+   "link": "https://www.bbc.com/news/articles/crq5v5ddgn7wo",
+   "time": "2026-12-19T07:14:08+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Who am I? Plus today's other quizzes",
+   "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.com/sport/football/articles/cm9q88v15x15o",
+   "time": "2026-12-19T06:30:52+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "How swimming is trying to catch the eye beyond the Olympics",
+   "desc": "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\".",
+   "link": "https://www.bbc.com/sport/swimming/articles/ckx27dxey1lwo",
+   "time": "2026-12-19T06:26:40+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "The people in football with a mission to save lives",
+   "desc": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+   "link": "https://www.bbc.com/sport/football/articles/cmwy8qeqpyjdo",
+   "time": "2026-12-19T06:18:18+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+   "desc": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
+   "link": "https://www.bbc.com/news/articles/cr62ppey5peeo",
+   "time": "2026-12-19T05:57:02+00:00",
+   "cat": "world",
+   "top": true
+  },
   {
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
    "link": "https://www.bbc.com/news/articles/cvglrr7804rro",
    "time": "2026-12-19T05:13:33+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
@@ -18,20 +170,12 @@
    "top": false
   },
   {
-   "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-   "desc": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
-   "link": "https://www.bbc.com/news/articles/cwj3k3xz4rjzo",
-   "time": "2026-12-19T04:28:08+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+   "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
    "desc": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
    "link": "https://www.bbc.com/news/articles/cwx2e25pp62vo",
    "time": "2026-12-19T03:33:24+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
@@ -42,11 +186,11 @@
    "top": false
   },
   {
-   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-   "desc": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-   "link": "https://www.bbc.com/news/articles/c60747znxpkro",
-   "time": "2026-12-19T03:02:12+00:00",
-   "cat": "uk",
+   "title": "You love your partner, but who wins the fight over where to spend Christmas?",
+   "desc": "From alternating between families to going separate ways - couples tell us how they're spending it.",
+   "link": "https://www.bbc.com/news/articles/c65y112nrr1vo",
+   "time": "2026-12-19T01:09:04+00:00",
+   "cat": "world",
    "top": true
   },
   {
@@ -62,15 +206,7 @@
    "desc": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
    "link": "https://www.bbc.com/news/articles/cmlydvp4wdw5o",
    "time": "2026-12-19T00:27:37+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-   "desc": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-   "link": "https://www.bbc.com/news/videos/c68x0x8pp517o",
-   "time": "2026-12-19T00:16:22+00:00",
-   "cat": "world",
+   "cat": "uk",
    "top": true
   },
   {
@@ -80,6 +216,14 @@
    "time": "2026-12-19T00:12:39+00:00",
    "cat": "world",
    "top": false
+  },
+  {
+   "title": "The best albums and songs of 2026",
+   "desc": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
+   "link": "https://www.bbc.com/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d",
+   "time": "2026-12-19T00:00:00+00:00",
+   "cat": "world",
+   "top": true
   },
   {
    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -98,11 +242,11 @@
    "top": false
   },
   {
-   "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
-   "desc": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
-   "link": "https://www.bbc.com/news/articles/crgj3j26q4x4o",
-   "time": "2026-12-18T22:46:45+00:00",
-   "cat": "uk",
+   "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+   "desc": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+   "link": "https://www.bbc.com/news/articles/crkgvv488pj9o",
+   "time": "2026-12-18T23:01:59+00:00",
+   "cat": "world",
    "top": true
   },
   {
@@ -111,14 +255,6 @@
    "link": "https://www.bbc.com/news/articles/cw7v2vep53yvo",
    "time": "2026-12-18T21:18:24+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
-   "desc": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
-   "link": "https://www.bbc.com/sport/football/articles/c98r7r5pdrejo",
-   "time": "2026-12-18T21:17:26+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -131,11 +267,11 @@
   },
   {
    "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
-   "desc": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
+   "desc": "Police Scotland say a 21-year-old woman and a nine-year-old girl were also taken to hospital by ambulance.",
    "link": "https://www.bbc.com/news/articles/cw3dgde9kxrxo",
    "time": "2026-12-18T21:12:38+00:00",
-   "cat": "world",
-   "top": true
+   "cat": "uk",
+   "top": false
   },
   {
    "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
@@ -178,14 +314,6 @@
    "top": false
   },
   {
-   "title": "A day later, England show glimpses of new era",
-   "desc": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
-   "link": "https://www.bbc.com/sport/cricket/articles/c6r7g7nrxj5vo",
-   "time": "2026-12-18T19:41:25+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Dujardin secures double triumph in London",
    "desc": "Three-time Olympic champion Charlotte Dujardin makes it two wins in two days as she rides Brave Heart to victory in the dressage World Cup freestyle event at the London International Horse Show.",
    "link": "https://www.bbc.com/sport/equestrian/articles/cr78289l533go",
@@ -202,51 +330,11 @@
    "top": false
   },
   {
-   "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-   "desc": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-   "link": "https://www.bbc.com/sport/football/articles/cm70221j90ypo",
-   "time": "2026-12-18T17:19:03+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "At least 21 killed by mudslide in Peruvian Andes",
    "desc": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
    "link": "https://www.bbc.com/news/articles/cmz6qq8qlj59o",
    "time": "2026-12-18T17:01:26+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Why Arsenal spent £850k to make Cushing head coach",
-   "desc": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
-   "link": "https://www.bbc.com/sport/articles/crpdwgxw92d2o",
-   "time": "2026-12-18T17:00:07+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Football regulator opens investigation into Hull City",
-   "desc": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
-   "link": "https://www.bbc.com/sport/football/articles/cj3vgvk9g54zo",
-   "time": "2026-12-18T16:40:25+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-   "desc": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
-   "link": "https://www.bbc.com/news/articles/cqn0d03ywprro",
-   "time": "2026-12-18T16:36:56+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
-   "desc": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
-   "link": "https://www.bbc.com/sport/football/articles/cjkgkgwvv9yko",
-   "time": "2026-12-18T16:30:08+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -258,34 +346,10 @@
    "top": false
   },
   {
-   "title": "Boy detained for 15 years for school murder attempt",
-   "desc": "The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.",
-   "link": "https://www.bbc.com/news/articles/c6e9kklepmvgo",
-   "time": "2026-12-18T16:09:11+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
    "desc": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
    "link": "https://www.bbc.com/news/articles/c9rkggkp74lpo",
    "time": "2026-12-18T16:03:19+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "German states back commission to assess possible ban on far-right AfD",
-   "desc": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-   "link": "https://www.bbc.com/news/articles/cm7022219kl4o",
-   "time": "2026-12-18T15:51:58+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Letter bomb at Royal Mail sorting office 'was intended for police station'",
-   "desc": "It was the ninth such device found in recent weeks and police say the New IRA is likely to be responsible.",
-   "link": "https://www.bbc.com/news/articles/cm93035g8731o",
-   "time": "2026-12-18T15:37:37+00:00",
    "cat": "uk",
    "top": false
   },
@@ -306,19 +370,11 @@
    "top": false
   },
   {
-   "title": "Strictly's first deaf contestant rarely goes to theatre because shows are not captioned",
-   "desc": "Rose Ayling-Ellis said productions that offer captions often do so for a few performances each year.",
-   "link": "https://www.bbc.com/news/articles/cwnv444rl810o",
-   "time": "2026-12-18T13:59:57+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Justin Timberlake tells documentary he was abused as a toddler",
    "desc": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
    "link": "https://www.bbc.com/news/articles/cw05334vvlv8o",
    "time": "2026-12-18T12:49:23+00:00",
-   "cat": "world",
+   "cat": "cul",
    "top": false
   },
   {
@@ -330,27 +386,11 @@
    "top": false
   },
   {
-   "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-   "desc": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
-   "link": "https://www.bbc.com/news/articles/ck4gnn13rr6mo",
-   "time": "2026-12-18T12:28:24+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
    "desc": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
    "link": "https://www.bbc.com/news/articles/c9n70004py6ko",
    "time": "2026-12-18T12:20:42+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Pochettino happy with Rashford talks over nightclub appearance",
-   "desc": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-   "link": "https://www.bbc.com/sport/football/articles/cm4gnnn93nzgo",
-   "time": "2026-12-18T11:52:33+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -382,7 +422,7 @@
    "desc": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
    "link": "https://www.bbc.com/news/articles/cwdr117m45pvo",
    "time": "2026-12-18T10:22:03+00:00",
-   "cat": "uk",
+   "cat": "cul",
    "top": false
   },
   {
@@ -410,19 +450,11 @@
    "top": false
   },
   {
-   "title": "Our restaurant had 100 no-shows or cancellations in one week at the busiest time of year",
-   "desc": "One restaurant owner says 40 cancellations in one day cost his business between £2,000 and £3,000.",
-   "link": "https://www.bbc.com/news/articles/ckzd9zqz575vo",
-   "time": "2026-12-18T06:12:14+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
    "desc": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
    "link": "https://www.bbc.com/news/articles/cw1mddpmd47po",
    "time": "2026-12-18T06:03:26+00:00",
-   "cat": "uk",
+   "cat": "sci",
    "top": false
   },
   {
@@ -474,14 +506,6 @@
    "top": false
   },
   {
-   "title": "Fiona Harvey denies antisemitic harassment of lawyer",
-   "desc": "Fiona Harvey has pleaded not guilty to racially and religiously motivated harrassment.",
-   "link": "https://www.bbc.com/news/articles/c38x00rw0qvxo",
-   "time": "2026-12-17T17:21:41+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "Five countries first to receive cash from UN loss and damage climate fund",
    "desc": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
    "link": "https://www.bbc.com/news/articles/c699eeg377vgo",
@@ -511,14 +535,6 @@
    "link": "https://www.bbc.com/news/articles/cqe8770kw60go",
    "time": "2026-12-17T14:03:48+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
-   "desc": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
-   "link": "https://www.bbc.com/news/articles/cqpv99ky8l7vo",
-   "time": "2026-12-17T13:22:47+00:00",
-   "cat": "cul",
    "top": false
   },
   {
