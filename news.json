@@ -1,19 +1,83 @@
 {
- "updated": "2026-12-19T00:14:46.759090+00:00",
+ "updated": "2026-12-19T05:37:01.704082+00:00",
  "items": [
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "link": "https://www.bbc.com/news/articles/cvglrr7804rro",
+   "time": "2026-12-19T05:13:33+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+   "desc": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+   "link": "https://www.bbc.com/news/articles/cknv4v5pg1leo",
+   "time": "2026-12-19T04:47:47+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+   "desc": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
+   "link": "https://www.bbc.com/news/articles/cwj3k3xz4rjzo",
+   "time": "2026-12-19T04:28:08+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+   "desc": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+   "link": "https://www.bbc.com/news/articles/cwx2e25pp62vo",
+   "time": "2026-12-19T03:33:24+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+   "desc": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+   "link": "https://www.bbc.com/news/articles/c804w4evprzko",
+   "time": "2026-12-19T03:10:23+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+   "desc": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+   "link": "https://www.bbc.com/news/articles/c60747znxpkro",
+   "time": "2026-12-19T03:02:12+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "desc": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+   "link": "https://www.bbc.com/news/articles/cm8686wjj5z7o",
+   "time": "2026-12-19T00:33:50+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+   "desc": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+   "link": "https://www.bbc.com/news/articles/cmlydvp4wdw5o",
+   "time": "2026-12-19T00:27:37+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "desc": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+   "link": "https://www.bbc.com/news/videos/c68x0x8pp517o",
+   "time": "2026-12-19T00:16:22+00:00",
+   "cat": "world",
+   "top": true
+  },
   {
    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
    "desc": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
    "link": "https://www.bbc.com/news/articles/cwkgrrjdgek1o",
    "time": "2026-12-19T00:12:39+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "desc": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-   "link": "https://www.bbc.com/news/articles/cm8686wjj5z7o",
-   "time": "2026-12-18T23:55:21+00:00",
    "cat": "world",
    "top": false
   },
@@ -39,14 +103,6 @@
    "link": "https://www.bbc.com/news/articles/crgj3j26q4x4o",
    "time": "2026-12-18T22:46:45+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "link": "https://www.bbc.com/news/articles/cvglrr7804rro",
-   "time": "2026-12-18T21:45:15+00:00",
-   "cat": "world",
    "top": true
   },
   {
@@ -90,14 +146,6 @@
    "top": false
   },
   {
-   "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-   "desc": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
-   "link": "https://www.bbc.com/news/articles/cr4gngq496nyo",
-   "time": "2026-12-18T20:19:17+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
    "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
    "desc": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
    "link": "https://www.bbc.com/sport/football/articles/cqx2e20mdg6ko",
@@ -119,7 +167,7 @@
    "link": "https://www.bbc.com/news/articles/c6jd7d52y3v5o",
    "time": "2026-12-18T19:55:04+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
@@ -127,7 +175,7 @@
    "link": "https://www.bbc.com/news/articles/c6greryl1xlvo",
    "time": "2026-12-18T19:55:02+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "A day later, England show glimpses of new era",
@@ -135,14 +183,6 @@
    "link": "https://www.bbc.com/sport/cricket/articles/c6r7g7nrxj5vo",
    "time": "2026-12-18T19:41:25+00:00",
    "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-   "desc": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-   "link": "https://www.bbc.com/news/articles/c64gnge034p7o",
-   "time": "2026-12-18T19:09:26+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -218,14 +258,6 @@
    "top": false
   },
   {
-   "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-   "desc": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-   "link": "https://www.bbc.com/news/articles/c9gklllyxd5xo",
-   "time": "2026-12-18T16:24:32+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Boy detained for 15 years for school murder attempt",
    "desc": "The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.",
    "link": "https://www.bbc.com/news/articles/c6e9kklepmvgo",
@@ -239,7 +271,7 @@
    "link": "https://www.bbc.com/news/articles/c9rkggkp74lpo",
    "time": "2026-12-18T16:03:19+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "German states back commission to assess possible ban on far-right AfD",
@@ -263,14 +295,6 @@
    "link": "https://www.bbc.com/news/articles/cm4gnnnyq5pzo",
    "time": "2026-12-18T15:20:54+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "US man who faced nine execution dates told by judge he can walk free from court",
-   "desc": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-   "link": "https://www.bbc.com/news/articles/cmkgvvgqwwwno",
-   "time": "2026-12-18T14:43:54+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -311,7 +335,7 @@
    "link": "https://www.bbc.com/news/articles/ck4gnn13rr6mo",
    "time": "2026-12-18T12:28:24+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
@@ -327,14 +351,6 @@
    "link": "https://www.bbc.com/sport/football/articles/cm4gnnn93nzgo",
    "time": "2026-12-18T11:52:33+00:00",
    "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "US politicians pressure PM on details of a potential united Ireland vote",
-   "desc": "Congress members say the question of a border poll is \"here to stay\" - but the UK rejects the calls.",
-   "link": "https://www.bbc.com/news/articles/cqm2554vnlgzo",
-   "time": "2026-12-18T11:25:09+00:00",
-   "cat": "uk",
    "top": false
   },
   {
