@@ -1,13 +1,69 @@
 {
- "updated": "2026-12-19T23:18:15.059864+00:00",
+ "updated": "2026-12-20T02:10:05.198970+00:00",
  "items": [
   {
-   "title": "Match of the Day",
-   "desc": "Five games from the Premier League, including high-flying Hull’s trip to Manchester City.",
-   "link": "https://www.bbc.com/iplayer/episode/m0035znn",
-   "time": "2026-12-19T23:37:55+00:00",
+   "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+   "desc": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+   "link": "https://www.bbc.com/news/articles/cq702dgxz9wdo",
+   "time": "2026-12-20T00:51:47+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "desc": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "link": "https://www.bbc.com/news/articles/cm0eve81dlxro",
+   "time": "2026-12-20T00:40:33+00:00",
+   "cat": "tech",
+   "top": false
+  },
+  {
+   "title": "India's Kumar extends Asia record as Aspinall shines",
+   "desc": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
+   "link": "https://www.bbc.com/sport/darts/articles/cm5y1yvveql2o",
+   "time": "2026-12-20T00:22:01+00:00",
    "cat": "sport",
    "top": false
+  },
+  {
+   "title": "Discovering birdsong's secret language during my painful year",
+   "desc": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+   "link": "https://www.bbc.com/news/articles/c933gxxexlkpo",
+   "time": "2026-12-20T00:17:49+00:00",
+   "cat": "sci",
+   "top": true
+  },
+  {
+   "title": "Police officers injured as Israel anti-government protests turn violent",
+   "desc": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "link": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
+   "time": "2026-12-20T00:05:23+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Donnarumma slips up again to leave questions over Man City keeper",
+   "desc": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+   "link": "https://www.bbc.com/sport/football/articles/ckq6e6jmd102o",
+   "time": "2026-12-20T00:01:36+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Cacace beats Ball in thriller to retain world title",
+   "desc": "Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.",
+   "link": "https://www.bbc.com/sport/boxing/articles/cme393g545n1o",
+   "time": "2026-12-19T23:39:27+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Briefings against King over Lords plan must stop, says No 10",
+   "desc": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+   "link": "https://www.bbc.com/news/articles/cwdr1rvyz3n7o",
+   "time": "2026-12-19T23:21:26+00:00",
+   "cat": "world",
+   "top": true
   },
   {
    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
@@ -15,7 +71,7 @@
    "link": "https://www.bbc.com/news/articles/cwgklldrp8lko",
    "time": "2026-12-19T23:05:29+00:00",
    "cat": "tech",
-   "top": false
+   "top": true
   },
   {
    "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
@@ -50,20 +106,12 @@
    "top": true
   },
   {
-   "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
    "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
    "link": "https://www.bbc.com/news/articles/c6wy4y2m19vdo",
    "time": "2026-12-19T20:38:17+00:00",
    "cat": "world",
    "top": true
-  },
-  {
-   "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
-   "desc": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
-   "link": "https://www.bbc.com/sport/football/articles/cqx2vzknk8p8o",
-   "time": "2026-12-19T20:35:02+00:00",
-   "cat": "sport",
-   "top": false
   },
   {
    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
@@ -127,14 +175,6 @@
    "link": "https://www.bbc.com/news/articles/cm8686eyen6vo",
    "time": "2026-12-19T19:07:20+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Donnarumma slips up again to leave questions over Man City keeper",
-   "desc": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
-   "link": "https://www.bbc.com/sport/football/articles/ckq6e6jmd102o",
-   "time": "2026-12-19T18:46:10+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -218,14 +258,6 @@
    "top": false
   },
   {
-   "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-   "desc": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-   "link": "https://www.bbc.com/news/videos/cm0rkr4zz71ko",
-   "time": "2026-12-19T13:17:05+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
    "desc": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
    "link": "https://www.bbc.com/news/articles/c9m2j2kre53po",
@@ -255,7 +287,7 @@
    "link": "https://www.bbc.com/news/articles/cwj3k3xz4rjzo",
    "time": "2026-12-19T10:21:20+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
@@ -272,14 +304,6 @@
    "time": "2026-12-19T07:27:23+00:00",
    "cat": "world",
    "top": false
-  },
-  {
-   "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
-   "desc": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
-   "link": "https://www.bbc.com/news/articles/cr62ppey5peeo",
-   "time": "2026-12-19T05:57:02+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -303,7 +327,7 @@
    "link": "https://www.bbc.com/news/articles/credq33yx69vo",
    "time": "2026-12-19T01:13:58+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
@@ -328,14 +352,6 @@
    "time": "2026-12-19T00:12:39+00:00",
    "cat": "world",
    "top": false
-  },
-  {
-   "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
-   "desc": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
-   "link": "https://www.bbc.com/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d",
-   "time": "2026-12-19T00:00:00+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -578,14 +594,6 @@
    "top": false
   },
   {
-   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "desc": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-   "link": "https://www.bbc.com/news/articles/cq98xxl48wy6o",
-   "time": "2026-12-17T03:28:01+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
    "title": "2026 expected to be UK's warmest year on record, Met Office says",
    "desc": "This year is expected to beat the record average annual temperature for the second year in a row.",
    "link": "https://www.bbc.com/news/articles/cmvg269xzpppo",
@@ -606,14 +614,6 @@
    "desc": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
    "link": "https://www.bbc.com/news/articles/c6kg7leedxvlo",
    "time": "2026-12-16T06:21:05+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Europe votes to develop independent astronaut programme",
-   "desc": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-   "link": "https://www.bbc.com/news/articles/cv0l3dzx1y0go",
-   "time": "2026-12-15T16:49:01+00:00",
    "cat": "sci",
    "top": false
   }
