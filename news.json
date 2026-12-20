@@ -1,11 +1,91 @@
 {
- "updated": "2026-12-20T02:10:05.198970+00:00",
+ "updated": "2026-12-20T08:37:01.479867+00:00",
  "items": [
   {
-   "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
-   "desc": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
-   "link": "https://www.bbc.com/news/articles/cq702dgxz9wdo",
-   "time": "2026-12-20T00:51:47+00:00",
+   "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+   "desc": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
+   "link": "https://www.bbc.com/sport/football/articles/crq5v57611yzo",
+   "time": "2026-12-20T07:45:20+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Doctors could have saved my husband's life - but they let him die",
+   "desc": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
+   "link": "https://www.bbc.com/news/articles/c6lym3mzexzgo",
+   "time": "2026-12-20T07:27:37+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+   "desc": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+   "link": "https://www.bbc.com/sport/football/articles/c60md3zxl27do",
+   "time": "2026-12-20T06:37:35+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'I don't bounce any more' - Whitaker still jumping at 71",
+   "desc": "At 71, showjumping legend John Whitaker reflects on 50 years of competing at the London International Horse Show and explains why retirement is not on his mind.",
+   "link": "https://www.bbc.com/sport/equestrian/articles/cxzd9d10qz27o",
+   "time": "2026-12-20T06:08:12+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Dozens injured as Israel anti-government protests turn violent",
+   "desc": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "link": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
+   "time": "2026-12-20T05:48:41+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "desc": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+   "link": "https://www.bbc.com/news/articles/cqp8686d0k52o",
+   "time": "2026-12-20T05:26:43+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "desc": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "link": "https://www.bbc.com/news/articles/c933g3k08dd7o",
+   "time": "2026-12-20T04:15:07+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Chinese premiere of Dune: Part Three cancelled",
+   "desc": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "link": "https://www.bbc.com/news/articles/c6y80857zv9no",
+   "time": "2026-12-20T03:56:01+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "When is the 2026 winter solstice, and what does it mean?",
+   "desc": "This year the winter solstice occurs on 21 December - but what does it mean?",
+   "link": "https://www.bbc.com/weather/articles/cqx2xegw9n0no",
+   "time": "2026-12-20T03:20:28+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Serbia seeks international help to investigate factory explosion",
+   "desc": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "link": "https://www.bbc.com/news/articles/c8r4g4v691xgo",
+   "time": "2026-12-20T02:00:53+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+   "desc": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+   "link": "https://www.bbc.com/news/articles/cjy5x549lenro",
+   "time": "2026-12-20T00:49:44+00:00",
    "cat": "world",
    "top": true
   },
@@ -15,7 +95,7 @@
    "link": "https://www.bbc.com/news/articles/cm0eve81dlxro",
    "time": "2026-12-20T00:40:33+00:00",
    "cat": "tech",
-   "top": false
+   "top": true
   },
   {
    "title": "India's Kumar extends Asia record as Aspinall shines",
@@ -34,22 +114,6 @@
    "top": true
   },
   {
-   "title": "Police officers injured as Israel anti-government protests turn violent",
-   "desc": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "link": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
-   "time": "2026-12-20T00:05:23+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Donnarumma slips up again to leave questions over Man City keeper",
-   "desc": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
-   "link": "https://www.bbc.com/sport/football/articles/ckq6e6jmd102o",
-   "time": "2026-12-20T00:01:36+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Cacace beats Ball in thriller to retain world title",
    "desc": "Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.",
    "link": "https://www.bbc.com/sport/boxing/articles/cme393g545n1o",
@@ -62,7 +126,7 @@
    "desc": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
    "link": "https://www.bbc.com/news/articles/cwdr1rvyz3n7o",
    "time": "2026-12-19T23:21:26+00:00",
-   "cat": "world",
+   "cat": "uk",
    "top": true
   },
   {
@@ -111,7 +175,7 @@
    "link": "https://www.bbc.com/news/articles/c6wy4y2m19vdo",
    "time": "2026-12-19T20:38:17+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
@@ -186,22 +250,6 @@
    "top": false
   },
   {
-   "title": "Brook defended after ugly dismissal in first Test",
-   "desc": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
-   "link": "https://www.bbc.com/sport/cricket/articles/cwe85846nl2ro",
-   "time": "2026-12-19T18:09:04+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Jaissle's improving Newcastle are Premier League's best away team",
-   "desc": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-   "link": "https://www.bbc.com/sport/football/articles/cwx2e23g8zvxo",
-   "time": "2026-12-19T17:35:14+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "desc": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
    "link": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo",
@@ -215,7 +263,7 @@
    "link": "https://www.bbc.com/news/articles/cq98x89164weo",
    "time": "2026-12-19T17:16:57+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -230,22 +278,6 @@
    "desc": "The pedestrians were struck as they crossed a road in Worthing on Friday evening, said police.",
    "link": "https://www.bbc.com/news/articles/cqwy0ywew0j1o",
    "time": "2026-12-19T15:51:08+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Letter bomb seized in NI was intended for police station",
-   "desc": "Police believe the device was intended to be delivered to the police station in Strabane and is \"highly likely to be linked\" to a series of previous recent incidents.",
-   "link": "https://www.bbc.com/news/articles/cqm2l2xm3zdxo",
-   "time": "2026-12-19T14:57:30+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-   "desc": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-   "link": "https://www.bbc.com/news/articles/c60747znxpkro",
-   "time": "2026-12-19T14:49:15+00:00",
    "cat": "uk",
    "top": false
   },
@@ -266,14 +298,6 @@
    "top": false
   },
   {
-   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-   "desc": "Cinemas in several Chinese cities have also pulled advance screenings.",
-   "link": "https://www.bbc.com/news/articles/c6y80857zv9no",
-   "time": "2026-12-19T12:37:58+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
    "desc": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.",
    "link": "https://www.bbc.com/news/articles/ck9872g0z686o",
@@ -290,14 +314,6 @@
    "top": false
   },
   {
-   "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
-   "desc": "It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.",
-   "link": "https://www.bbc.com/weather/articles/cklylyn7y44eo",
-   "time": "2026-12-19T09:38:37+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "US says thousands of Somali refugees could be deported",
    "desc": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
    "link": "https://www.bbc.com/news/articles/c60qjqldx1kxo",
@@ -306,26 +322,10 @@
    "top": false
   },
   {
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "link": "https://www.bbc.com/news/articles/cvglrr7804rro",
-   "time": "2026-12-19T05:13:33+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
    "desc": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
    "link": "https://www.bbc.com/news/articles/cknv4v5pg1leo",
    "time": "2026-12-19T04:47:47+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-   "desc": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-   "link": "https://www.bbc.com/news/articles/credq33yx69vo",
-   "time": "2026-12-19T01:13:58+00:00",
    "cat": "world",
    "top": false
   },
@@ -343,14 +343,6 @@
    "link": "https://www.bbc.com/news/articles/cmlydvp4wdw5o",
    "time": "2026-12-19T00:27:37+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-   "desc": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-   "link": "https://www.bbc.com/news/articles/cwkgrrjdgek1o",
-   "time": "2026-12-19T00:12:39+00:00",
-   "cat": "world",
    "top": false
   },
   {
