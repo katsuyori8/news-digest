@@ -1,11 +1,27 @@
 {
- "updated": "2026-12-20T22:42:56.833110+00:00",
+ "updated": "2026-12-21T01:52:39.068466+00:00",
  "items": [
   {
-   "title": "Match of the Day",
-   "desc": "Four games, including second-bottom Manchester United’s trip to league leaders Arsenal.",
-   "link": "https://www.bbc.com/iplayer/episode/m0035xqv",
-   "time": "2026-12-20T23:05:15+00:00",
+   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "desc": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+   "link": "https://www.bbc.com/news/articles/c6pw4grlzepvo",
+   "time": "2026-12-21T00:12:22+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Watch: Tomasz Schafernaker presents his last forecast for BBC",
+   "desc": "Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.",
+   "link": "https://www.bbc.com/news/videos/ckgeedqwndrro",
+   "time": "2026-12-20T23:52:22+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Ipswich sack manager O'Neil after just six months",
+   "desc": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+   "link": "https://www.bbc.com/sport/football/articles/cx8dvz2yeprdo",
+   "time": "2026-12-20T22:54:58+00:00",
    "cat": "sport",
    "top": false
   },
@@ -34,18 +50,18 @@
    "top": false
   },
   {
-   "title": "Bundesliga",
-   "desc": "All the weekend's goals, featuring Leipzig v Dortmund and Leverkusen v Frankfurt",
-   "link": "https://www.bbc.com/iplayer/episode/l0059717",
-   "time": "2026-12-20T21:54:15+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Greaves makes history with comeback & Littler wins",
    "desc": "Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.",
    "link": "https://www.bbc.com/sport/darts/articles/cwx22yn6jdzeo",
    "time": "2026-12-20T21:33:46+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+   "desc": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+   "link": "https://www.bbc.com/sport/football/articles/c65yylgk5jn7o",
+   "time": "2026-12-20T21:30:14+00:00",
    "cat": "sport",
    "top": false
   },
@@ -70,14 +86,6 @@
    "desc": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
    "link": "https://www.bbc.com/sport/football/videos/cqn7088ev33eo",
    "time": "2026-12-20T20:30:09+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Ipswich sack manager O'Neil after just six months",
-   "desc": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-   "link": "https://www.bbc.com/sport/football/articles/cx8dvz2yeprdo",
-   "time": "2026-12-20T20:18:17+00:00",
    "cat": "sport",
    "top": false
   },
@@ -127,7 +135,7 @@
    "link": "https://www.bbc.com/sport/football/articles/c6jrrd7gr1d2o",
    "time": "2026-12-20T18:53:52+00:00",
    "cat": "sport",
-   "top": false
+   "top": true
   },
   {
    "title": "Storm to cause 'problems with Christmas travel' in the US",
@@ -146,28 +154,20 @@
    "top": true
   },
   {
+   "title": "England still 'miles off' despite SA win - Root",
+   "desc": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+   "link": "https://www.bbc.com/sport/cricket/articles/cmkggw12wrzpo",
+   "time": "2026-12-20T17:47:56+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
    "desc": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
    "link": "https://www.bbc.com/news/articles/c6wy4y2m19vdo",
    "time": "2026-12-20T17:12:28+00:00",
    "cat": "world",
    "top": false
-  },
-  {
-   "title": "Watch: BBC reports from Hezbollah protest in Beirut",
-   "desc": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-   "link": "https://www.bbc.com/news/videos/cqkgg2n19l4ro",
-   "time": "2026-12-20T16:23:27+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Safety warning issued two years before Glasgow carnival ride accident",
-   "desc": "A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.",
-   "link": "https://www.bbc.com/news/articles/c83vvxr5k903o",
-   "time": "2026-12-20T15:38:02+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Vance calls out hecklers as he's booed at conservative conference",
@@ -199,7 +199,7 @@
    "link": "https://www.bbc.com/news/articles/cjvggrk1g2vgo",
    "time": "2026-12-20T13:11:23+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Two men held after British man's death in Pakistan",
