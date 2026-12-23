@@ -1,21 +1,101 @@
 {
- "updated": "2026-12-22T21:15:41.863242+00:00",
+ "updated": "2026-12-23T01:35:16.419265+00:00",
  "items": [
   {
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "title": "Exceptionally mild weather could break Christmas temperature records",
+   "desc": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+   "link": "https://www.bbc.com/weather/articles/ck300l8rm0reo",
+   "time": "2026-12-23T01:32:25+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "SpaceX completes first full recovery of Starship rocket",
+   "desc": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+   "link": "https://www.bbc.com/news/videos/cqe88v2gn5nmo",
+   "time": "2026-12-23T01:19:18+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
    "desc": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
    "link": "https://www.bbc.com/news/articles/ck5yy3p0py7qo",
-   "time": "2026-12-22T21:08:21+00:00",
+   "time": "2026-12-23T01:08:35+00:00",
    "cat": "world",
-   "top": false
+   "top": true
+  },
+  {
+   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "desc": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
+   "link": "https://www.bbc.com/news/articles/cq1kk74exxmdo",
+   "time": "2026-12-23T00:36:26+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+   "desc": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+   "link": "https://www.bbc.com/weather/articles/c5x2wvmn2jzeo",
+   "time": "2026-12-23T00:10:34+00:00",
+   "cat": "sci",
+   "top": true
   },
   {
    "title": "Severe weather threatens busy US holiday travel",
    "desc": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
    "link": "https://www.bbc.com/news/articles/crn88j3z3w00o",
-   "time": "2026-12-22T20:45:49+00:00",
+   "time": "2026-12-23T00:07:08+00:00",
    "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Why TV prices are beating inflation",
+   "desc": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "link": "https://www.bbc.com/news/articles/cw0740mk59ydo",
+   "time": "2026-12-23T00:01:37+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Inside Trump's $25m deal to buy American Red Cross building",
+   "desc": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+   "link": "https://www.bbc.com/news/videos/cmd66qw0wdjdo",
+   "time": "2026-12-22T23:17:10+00:00",
+   "cat": "world",
    "top": true
+  },
+  {
+   "title": "Anderson celebrates birthday with win over Smith",
+   "desc": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+   "link": "https://www.bbc.com/sport/darts/articles/cr1553wlkpgdo",
+   "time": "2026-12-22T22:59:36+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "desc": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "link": "https://www.bbc.com/news/articles/cmn003y2p407o",
+   "time": "2026-12-22T22:17:03+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+   "desc": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
+   "link": "https://www.bbc.com/news/articles/cqrkkd74gl1yo",
+   "time": "2026-12-22T21:55:49+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "desc": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+   "link": "https://www.bbc.com/news/articles/cre33wvjq8qno",
+   "time": "2026-12-22T21:32:03+00:00",
+   "cat": "world",
+   "top": false
   },
   {
    "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
@@ -23,7 +103,7 @@
    "link": "https://www.bbc.com/news/articles/cjr44xq451gwo",
    "time": "2026-12-22T20:27:10+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Ipswich close to appointing England assistant Barry",
@@ -38,15 +118,7 @@
    "desc": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
    "link": "https://www.bbc.com/news/videos/cq988yn96773o",
    "time": "2026-12-22T20:13:34+00:00",
-   "cat": "sci",
-   "top": true
-  },
-  {
-   "title": "Hood sees off Noppert again to reach third round",
-   "desc": "Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.",
-   "link": "https://www.bbc.com/sport/darts/articles/cr1553wlkpgdo",
-   "time": "2026-12-22T20:11:48+00:00",
-   "cat": "sport",
+   "cat": "world",
    "top": false
   },
   {
@@ -114,14 +186,6 @@
    "top": false
   },
   {
-   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-   "desc": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-   "link": "https://www.bbc.com/news/articles/c6n88y4lkl92o",
-   "time": "2026-12-22T18:05:19+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Deported foosball champ back in UK for Christmas",
    "desc": "Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.",
    "link": "https://www.bbc.com/news/articles/cm2006njw6vjo",
@@ -135,7 +199,7 @@
    "link": "https://www.bbc.com/news/articles/cq9vvpgzyl84o",
    "time": "2026-12-22T17:58:06+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Alleged Serbian war criminal to be extradited",
@@ -146,12 +210,20 @@
    "top": false
   },
   {
+   "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+   "desc": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/cje33z5642pno",
+   "time": "2026-12-22T17:44:23+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
    "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
    "desc": "Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.",
    "link": "https://www.bbc.com/news/articles/c61wr0jjdzp7o",
    "time": "2026-12-22T17:41:51+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
@@ -175,7 +247,7 @@
    "link": "https://www.bbc.com/news/articles/cmn00er4ddzzo",
    "time": "2026-12-22T17:14:37+00:00",
    "cat": "uk",
-   "top": false
+   "top": true
   },
   {
    "title": "Houthis and Yemen government trade blame after strike kills 17",
@@ -199,7 +271,7 @@
    "link": "https://www.bbc.com/news/articles/cw200mzxd5y2o",
    "time": "2026-12-22T16:02:27+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
@@ -210,20 +282,12 @@
    "top": false
   },
   {
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "desc": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "link": "https://www.bbc.com/news/articles/cre33wvjq8qno",
-   "time": "2026-12-22T15:18:27+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "Festive 1p supermarket veg sale causes farmer fury",
    "desc": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
    "link": "https://www.bbc.com/news/articles/cmdxxrky7xpeo",
    "time": "2026-12-22T15:02:11+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer",
@@ -238,14 +302,6 @@
    "desc": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
    "link": "https://www.bbc.com/news/articles/ckq66r34m9z0o",
    "time": "2026-12-22T14:38:28+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-   "desc": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "link": "https://www.bbc.com/news/articles/cmn003y2p407o",
-   "time": "2026-12-22T14:07:48+00:00",
    "cat": "world",
    "top": false
   },
@@ -334,7 +390,7 @@
    "desc": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
    "link": "https://www.bbc.com/news/articles/ckg558lj0m70o",
    "time": "2026-12-22T10:32:49+00:00",
-   "cat": "uk",
+   "cat": "biz",
    "top": false
   },
   {
@@ -343,14 +399,6 @@
    "link": "https://www.bbc.com/news/articles/cjlyy6wxwpkxo",
    "time": "2026-12-22T10:12:07+00:00",
    "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
-   "desc": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
-   "link": "https://www.bbc.com/sport/cricket/articles/ckg55843j572o",
-   "time": "2026-12-22T07:53:04+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -434,27 +482,11 @@
    "top": false
   },
   {
-   "title": "Winter storm threatens holiday travel in US",
-   "desc": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
-   "link": "https://www.bbc.com/news/videos/ck244pj0lv3eo",
-   "time": "2026-12-21T18:03:26+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
    "title": "China vows measures against US laws to restrict AI chip exports",
    "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "link": "https://www.bbc.com/news/articles/cqp88nw0nxyyo",
    "time": "2026-12-21T15:54:41+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "How to spot the peak of the Ursid meteor shower this week",
-   "desc": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
-   "link": "https://www.bbc.com/weather/articles/c6742x7npkywo",
-   "time": "2026-12-21T15:00:51+00:00",
-   "cat": "sci",
    "top": false
   },
   {
@@ -495,14 +527,6 @@
    "link": "https://www.bbc.com/news/articles/c8lydyw65y0no",
    "time": "2026-12-21T05:45:19+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "desc": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "link": "https://www.bbc.com/news/articles/c35y19vlx8vpo",
-   "time": "2026-12-21T00:43:14+00:00",
-   "cat": "biz",
    "top": false
   },
   {
@@ -550,14 +574,6 @@
    "desc": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
    "link": "https://www.bbc.com/news/articles/cm4gnnnyq5pzo",
    "time": "2026-12-18T15:20:54+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "desc": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-   "link": "https://www.bbc.com/news/articles/cq8e00j065nro",
-   "time": "2026-12-18T07:06:04+00:00",
    "cat": "tech",
    "top": false
   },
