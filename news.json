@@ -1,13 +1,149 @@
 {
- "updated": "2026-12-23T15:56:58.593575+00:00",
+ "updated": "2026-12-23T21:11:10.445812+00:00",
  "items": [
   {
-   "title": "Medals stolen from ex armed forces minister's home",
-   "desc": "Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
-   "link": "https://www.bbc.com/news/articles/cv5yy3y80l40o",
-   "time": "2026-12-23T15:49:16+00:00",
+   "title": "Ukraine and Russia two-day Christmas ceasefire period begins",
+   "desc": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "link": "https://www.bbc.com/news/articles/c9m228j70d4go",
+   "time": "2026-12-23T21:02:40+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "BBC appeals to UN against Iran after being called 'military target'",
+   "desc": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
+   "link": "https://www.bbc.com/news/articles/cm5yy3yleev6o",
+   "time": "2026-12-23T20:17:22+00:00",
    "cat": "uk",
    "top": true
+  },
+  {
+   "title": "Student denies charge over World Cup horn honking",
+   "desc": "The student said he was not \"deliberately trying to cause a disturbance\" during the celebrations.",
+   "link": "https://www.bbc.com/news/articles/c6reezd5rw4jo",
+   "time": "2026-12-23T20:09:19+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Lord offers £50k for ex-minister's stolen medals",
+   "desc": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+   "link": "https://www.bbc.com/news/articles/cv5yy3y80l40o",
+   "time": "2026-12-23T20:04:41+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Only eight to go... Ronaldo nears historic landmark with cup final goal",
+   "desc": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+   "link": "https://www.bbc.com/sport/football/articles/cwdrrdlv1z56o",
+   "time": "2026-12-23T19:20:34+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Translator used local dialects in Welsh-dubbed Star Wars",
+   "desc": "Star Wars: Gobaith Newydd features the voices of Hollywood stars Matthew Rhys and Rhys Ifans.",
+   "link": "https://www.bbc.com/news/articles/c6800r0kv7xvo",
+   "time": "2026-12-23T19:01:26+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "desc": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "link": "https://www.bbc.com/news/articles/cqgkk722013zo",
+   "time": "2026-12-23T18:43:15+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Doumbe charges Paul at chaotic weigh-in",
+   "desc": "Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai.",
+   "link": "https://www.bbc.com/sport/boxing/articles/c8933y353ygxo",
+   "time": "2026-12-23T17:53:47+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Five of Clint Eastwood's essential films and how to watch them",
+   "desc": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
+   "link": "https://www.bbc.com/news/articles/c64ggdnn21peo",
+   "time": "2026-12-23T17:53:00+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Who is in Ballon d'Or contention at halfway point?",
+   "desc": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+   "link": "https://www.bbc.com/sport/football/articles/c6x2w93xw0lro",
+   "time": "2026-12-23T17:45:27+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Firefighter & guide-dog raiser Soutar battles through",
+   "desc": "Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.",
+   "link": "https://www.bbc.com/sport/darts/articles/c6wyyevvn0weo",
+   "time": "2026-12-23T17:24:29+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "desc": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+   "link": "https://www.bbc.com/news/articles/cme33zrnk2ero",
+   "time": "2026-12-23T16:56:28+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "desc": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+   "link": "https://www.bbc.com/news/articles/cw200m0pekdro",
+   "time": "2026-12-23T16:54:36+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Farage to receive state-funded armed security after increase in threats",
+   "desc": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
+   "link": "https://www.bbc.com/news/articles/cmlyy60kv0vyo",
+   "time": "2026-12-23T16:53:24+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Charli XCX denies 'hurtful' claims she ripped off another artist",
+   "desc": "Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album.",
+   "link": "https://www.bbc.com/news/articles/cqpvv2wezz1po",
+   "time": "2026-12-23T16:36:54+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Man jailed after abuse victim signalled stranger",
+   "desc": "Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.",
+   "link": "https://www.bbc.com/news/articles/c9gkk7lg03e4o",
+   "time": "2026-12-23T16:06:58+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "desc": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+   "link": "https://www.bbc.com/news/articles/cmeww1742pv7o",
+   "time": "2026-12-23T16:02:19+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+   "desc": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+   "link": "https://www.bbc.com/sport/football/articles/cmvgglgjeln3o",
+   "time": "2026-12-23T15:59:43+00:00",
+   "cat": "sport",
+   "top": false
   },
   {
    "title": "Woman, 32, charged with murder after death of 60-year-old",
@@ -15,14 +151,6 @@
    "link": "https://www.bbc.com/news/articles/cvp88ex08gl5o",
    "time": "2026-12-23T15:42:07+00:00",
    "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-   "desc": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
-   "link": "https://www.bbc.com/sport/football/articles/cqm22yl2gp78o",
-   "time": "2026-12-23T15:34:40+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -46,11 +174,11 @@
    "desc": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
    "link": "https://www.bbc.com/news/articles/c6p33w0xkvw1o",
    "time": "2026-12-23T15:14:00+00:00",
-   "cat": "uk",
+   "cat": "biz",
    "top": false
   },
   {
-   "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+   "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
    "desc": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
    "link": "https://www.bbc.com/news/videos/cwlyylmzlme2o",
    "time": "2026-12-23T14:08:12+00:00",
@@ -66,43 +194,11 @@
    "top": false
   },
   {
-   "title": "Love for those who died in house fire 'cannot be destroyed'",
-   "desc": "Patrick Maguire, his partner Torrie Canning and brother-in-law Matt Thomas died in a fire in Derry on Saturday.",
-   "link": "https://www.bbc.com/news/articles/c6lyylr17nn2o",
-   "time": "2026-12-23T13:55:29+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Mother of Henry Nowak's killer refused major deportation appeal",
    "desc": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
    "link": "https://www.bbc.com/news/articles/crd66qdx25e7o",
    "time": "2026-12-23T13:38:37+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "desc": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "link": "https://www.bbc.com/news/articles/cqgkk722013zo",
-   "time": "2026-12-23T13:37:26+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Farage to receive state-funded armed security after increase in threats",
-   "desc": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
-   "link": "https://www.bbc.com/news/articles/cmlyy60kv0vyo",
-   "time": "2026-12-23T13:33:31+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "desc": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-   "link": "https://www.bbc.com/news/articles/cme33zrnk2ero",
-   "time": "2026-12-23T13:25:05+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -111,14 +207,6 @@
    "link": "https://www.bbc.com/news/articles/c8933yvgg9wgo",
    "time": "2026-12-23T13:18:40+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Maresca happy with Donnarumma despite mistakes",
-   "desc": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
-   "link": "https://www.bbc.com/sport/football/articles/cmg44q77zw4yo",
-   "time": "2026-12-23T13:06:21+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -135,14 +223,6 @@
    "link": "https://www.bbc.com/news/articles/cqy00g67lxndo",
    "time": "2026-12-23T12:48:59+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Bolton Wanderers footballer charged with rape",
-   "desc": "Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.",
-   "link": "https://www.bbc.com/news/articles/cmdxx93wrx37o",
-   "time": "2026-12-23T12:40:52+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -151,22 +231,6 @@
    "link": "https://www.bbc.com/news/articles/cq622mjrxxrdo",
    "time": "2026-12-23T12:36:17+00:00",
    "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "desc": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
-   "link": "https://www.bbc.com/news/articles/cmeww1742pv7o",
-   "time": "2026-12-23T12:30:29+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Can you name Prem rugby's all-time top try-scorers?",
-   "desc": "After Christian Wade equalled the Prem's all-time try-scoring record, can you name the other players who make up the top 10?",
-   "link": "https://www.bbc.com/sport/rugby-union/articles/cm0qjqd24qzeo",
-   "time": "2026-12-23T12:10:10+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -242,14 +306,6 @@
    "top": false
   },
   {
-   "title": "Robinson ranked world's best bowler - two years after nearly retiring",
-   "desc": "Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.",
-   "link": "https://www.bbc.com/sport/cricket/articles/ck3rrl0jv0e3o",
-   "time": "2026-12-23T08:45:50+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
    "desc": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
    "link": "https://www.bbc.com/news/articles/cw8rrdmrgkzxo",
@@ -263,22 +319,6 @@
    "link": "https://www.bbc.com/news/articles/cm4ggdqgv0e1o",
    "time": "2026-12-23T08:03:46+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "A broken jaw and a thriving business - why is Paul still fighting?",
-   "desc": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
-   "link": "https://www.bbc.com/sport/boxing/articles/cm3rgg9y72dwo",
-   "time": "2026-12-23T07:28:17+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Who am I? Plus today's other quizzes",
-   "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "link": "https://www.bbc.com/sport/football/articles/c5n4eez0xprpo",
-   "time": "2026-12-23T07:07:41+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -382,7 +422,7 @@
    "desc": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
    "link": "https://www.bbc.com/news/videos/cq988yn96773o",
    "time": "2026-12-22T20:13:34+00:00",
-   "cat": "world",
+   "cat": "sci",
    "top": false
   },
   {
@@ -399,14 +439,6 @@
    "link": "https://www.bbc.com/news/articles/cqvggl7ee3j3o",
    "time": "2026-12-22T17:21:29+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
-   "desc": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
-   "link": "https://www.bbc.com/news/articles/cx5yy8ep0plpo",
-   "time": "2026-12-22T17:18:30+00:00",
-   "cat": "cul",
    "top": false
   },
   {
@@ -455,14 +487,6 @@
    "link": "https://www.bbc.com/news/articles/c6zxxg4n80wvo",
    "time": "2026-12-22T11:56:42+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Banksy artwork covered by wooden box next to a portable toilet",
-   "desc": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
-   "link": "https://www.bbc.com/news/articles/c64ggqk4122wo",
-   "time": "2026-12-22T11:39:14+00:00",
-   "cat": "cul",
    "top": false
   },
   {
@@ -570,26 +594,42 @@
    "top": false
   },
   {
-   "title": "How many Wimbledon champions do you know?",
-   "desc": "It's 58 years since the Open era began in tennis - but can you name every Wimbledon singles champion in that time?",
-   "link": "https://www.bbc.com/sport/tennis/articles/cx21gvgrykko",
-   "time": "2026-07-11T08:44:08+00:00",
+   "title": "Why a teen with a viral running style is a sprint sensation",
+   "desc": "Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.",
+   "link": "https://www.bbc.com/sport/athletics/articles/c9j3kgd5yk7zo",
+   "time": "2026-12-15T06:32:28+00:00",
    "cat": "sport",
    "top": false
   },
   {
-   "title": "Test your knowledge on men's World Cup nations",
-   "desc": "Try your best to name every team to have ever participated in a World Cup.",
-   "link": "https://www.bbc.com/sport/football/articles/c3326d1g7p4o",
-   "time": "2026-06-01T05:59:02+00:00",
+   "title": "How ME has had a devastating effect on an Olympic athlete",
+   "desc": "Beth Dobbin ran for Great Britain at the Tokyo Olympics in 2021. Five years on, she is largely bedbound after being diagnosed with ME, a devastating illness for which there is no cure.",
+   "link": "https://www.bbc.com/sport/athletics/articles/crd6dj26v4e4o",
+   "time": "2026-10-16T05:31:22+00:00",
    "cat": "sport",
    "top": false
   },
   {
-   "title": "Can you name every club in the Premier League and EFL?",
-   "desc": "Can you tackle our mega-quiz and name all 92 teams in England's top four divisions?",
-   "link": "https://www.bbc.com/sport/football/articles/ckge70rellxo",
-   "time": "2026-04-03T07:25:41+00:00",
+   "title": "Which supplements athletes take and why",
+   "desc": "There is a long list of supplements taken by elite athletes in the pursuit of marginal gains - what do they take and why?",
+   "link": "https://www.bbc.com/sport/articles/cpd7pwx0233o",
+   "time": "2026-08-20T05:52:21+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "What happened to former England international David Batty",
+   "desc": "England midfielder David Batty quickly shook off his penalty miss against Argentina in 1998. As the two teams prepare to meet in the World Cup knockout stage again, BBC Sport asks: what happened to him?",
+   "link": "https://www.bbc.com/sport/football/articles/cp9jn090kv2o",
+   "time": "2026-07-15T05:59:56+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "About the fan who visited 2,000 grounds across 54 years",
+   "desc": "BBC Sport travels with the UK's ultimate groundhopper to the final match of a decades-long, history-making journey.",
+   "link": "https://www.bbc.com/sport/football/articles/cqj920d1wndo",
+   "time": "2026-04-07T05:06:36+00:00",
    "cat": "sport",
    "top": false
   }
