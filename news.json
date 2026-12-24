@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-24T15:51:27.009264+00:00",
+ "updated": "2026-12-24T21:06:09.521498+00:00",
  "items": [
+  {
+   "title": "'We're on constant combat alert': Uneasy Christmas in Ukraine as ceasefire takes hold",
+   "desc": "Troops on the front line near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "link": "https://www.bbc.com/news/articles/cmd77n2q87qno",
+   "time": "2026-12-24T20:56:02+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "desc": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+   "link": "https://www.bbc.com/news/articles/c6999rjzyrnlo",
+   "time": "2026-12-24T20:54:43+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "desc": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "link": "https://www.bbc.com/news/articles/cm5yyxqy7nrwo",
+   "time": "2026-12-24T19:16:27+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+   "desc": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+   "link": "https://www.bbc.com/sport/football/articles/cr5yy34dxx78o",
+   "time": "2026-12-24T18:59:18+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
+   "desc": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
+   "link": "https://www.bbc.com/news/articles/ckwyy4d2d10zo",
+   "time": "2026-12-24T18:44:18+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Draper won't make injury comeback in Australia",
+   "desc": "Jack Draper decides against making a January comeback from injury at Australian Open.",
+   "link": "https://www.bbc.com/sport/tennis/articles/cqj66kwld70do",
+   "time": "2026-12-24T18:41:07+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Couple told to move caravan parked outside their flood-wrecked home",
+   "desc": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+   "link": "https://www.bbc.com/news/articles/c64ggv8gkwxzo",
+   "time": "2026-12-24T18:33:42+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Warning for Christmas Day swims as large waves and high tides forecast",
+   "desc": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. \nMany people take to the waters in mass organised swims.",
+   "link": "https://www.bbc.com/weather/articles/c6eqqngr533po",
+   "time": "2026-12-24T18:10:35+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+   "desc": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+   "link": "https://www.bbc.com/news/videos/cmd99ngq5yz0o",
+   "time": "2026-12-24T18:08:52+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Tube strike on New Year's Eve called off",
+   "desc": "The day of industrial action by the TSSA union would have affected services on the Piccadilly line.",
+   "link": "https://www.bbc.com/news/articles/cmx22dwlgl5qo",
+   "time": "2026-12-24T17:53:39+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+   "desc": "More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.",
+   "link": "https://www.bbc.com/news/articles/cq5yy013x02jo",
+   "time": "2026-12-24T17:40:07+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+   "desc": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+   "link": "https://www.bbc.com/news/videos/cm799zrlxxx2o",
+   "time": "2026-12-24T17:33:06+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "desc": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+   "link": "https://www.bbc.com/news/articles/cmvggevxrdzno",
+   "time": "2026-12-24T17:14:35+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Belgium's king uses Christmas message to call for end to political crisis",
+   "desc": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+   "link": "https://www.bbc.com/news/articles/c65yyrjn18vno",
+   "time": "2026-12-24T16:58:08+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "link": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+   "time": "2026-12-24T16:40:54+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Man arrested after teenager found with fatal stab wounds after car accident",
+   "desc": "Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.",
+   "link": "https://www.bbc.com/news/articles/cmd66vw04228o",
+   "time": "2026-12-24T16:28:41+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+   "desc": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+   "link": "https://www.bbc.com/sport/football/articles/cwd00g71kdk4o",
+   "time": "2026-12-24T16:25:39+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Hollywood stunt co-ordinator on his dream job",
+   "desc": "Lloyd Bass from Ashford says: \"I probably have the best job in the world.\"",
+   "link": "https://www.bbc.com/news/articles/ck5yyx31z25do",
+   "time": "2026-12-24T15:42:59+00:00",
+   "cat": "cul",
+   "top": false
+  },
   {
    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
    "desc": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
@@ -18,27 +162,11 @@
    "top": false
   },
   {
-   "title": "Westminster Council to sue over council tax U-turn",
-   "desc": "Westminster City Council leader Paul Swaddle says people in greatest need are at risk of suffering the most.",
-   "link": "https://www.bbc.com/news/articles/cmp887yj54e7o",
-   "time": "2026-12-24T15:21:53+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Boys, 15, face attempted murder charges over shooting",
-   "desc": "The pair are also accused of several other crimes following the shooting in Alum Rock.",
-   "link": "https://www.bbc.com/news/articles/cmlyygxd8w3go",
-   "time": "2026-12-24T15:13:45+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
    "desc": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
    "link": "https://www.bbc.com/news/articles/ckgjj77x61neo",
    "time": "2026-12-24T14:53:43+00:00",
-   "cat": "world",
+   "cat": "sci",
    "top": false
   },
   {
@@ -63,15 +191,7 @@
    "link": "https://www.bbc.com/news/articles/cr200g58l81yo",
    "time": "2026-12-24T14:22:48+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
-   "desc": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-   "link": "https://www.bbc.com/sport/football/articles/cme33101z2pzo",
-   "time": "2026-12-24T13:56:24+00:00",
-   "cat": "sport",
-   "top": false
+   "top": true
   },
   {
    "title": "Giant airship company goes into administration",
@@ -82,26 +202,10 @@
    "top": false
   },
   {
-   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "desc": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-   "link": "https://www.bbc.com/news/articles/cmvggevxrdzno",
-   "time": "2026-12-24T13:27:00+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "How England might reshuffle with Tribe 'in isolation' after illness",
    "desc": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
    "link": "https://www.bbc.com/sport/cricket/articles/ck0eenxq137jo",
    "time": "2026-12-24T13:26:21+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Saracens sign England and Lions prop Sinckler",
-   "desc": "England and British and Irish Lions prop Kyle Sinckler will be eligible for a third World Cup after signing a one-year deal with Saracens.",
-   "link": "https://www.bbc.com/sport/rugby-union/articles/cqvggxk33k30o",
-   "time": "2026-12-24T13:17:18+00:00",
    "cat": "sport",
    "top": false
   },
@@ -118,7 +222,7 @@
    "desc": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
    "link": "https://www.bbc.com/sport/football/articles/c674480gm220o",
    "time": "2026-12-24T12:59:24+00:00",
-   "cat": "uk",
+   "cat": "sport",
    "top": false
   },
   {
@@ -154,44 +258,12 @@
    "top": false
   },
   {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "link": "https://www.bbc.com/news/articles/cqdrrd642v36o",
-   "time": "2026-12-24T12:32:00+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-   "desc": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-   "link": "https://www.bbc.com/news/videos/c8e33y26x5ezo",
-   "time": "2026-12-24T12:22:55+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
    "desc": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
    "link": "https://www.bbc.com/news/articles/c6lyy0lzdee0o",
    "time": "2026-12-24T12:08:05+00:00",
    "cat": "world",
    "top": true
-  },
-  {
-   "title": "Liverpool favour Fajardo as new technical director",
-   "desc": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
-   "link": "https://www.bbc.com/sport/football/articles/cmwyyxrj9g3wo",
-   "time": "2026-12-24T12:01:03+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Norwich name Tomasson head coach in Clement's absence",
-   "desc": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-   "link": "https://www.bbc.com/sport/football/articles/crlyygdxql3do",
-   "time": "2026-12-24T12:00:35+00:00",
-   "cat": "sport",
-   "top": false
   },
   {
    "title": "'I feel like an alien' says Zoella as she returns to YouTube",
@@ -207,14 +279,6 @@
    "link": "https://www.bbc.com/news/articles/cq399ndx0wwzo",
    "time": "2026-12-24T11:29:05+00:00",
    "cat": "world",
-   "top": true
-  },
-  {
-   "title": "'In the dark ages' - or is rugby finally letting stars shine?",
-   "desc": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
-   "link": "https://www.bbc.com/sport/rugby-union/articles/crkgv7qleyg1o",
-   "time": "2026-12-24T11:18:37+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -234,14 +298,6 @@
    "top": false
   },
   {
-   "title": "Warning for Christmas Day swims as large waves and high tides forecast",
-   "desc": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. \nMany people take to the waters in mass organised swims.",
-   "link": "https://www.bbc.com/weather/articles/c6eqqngr533po",
-   "time": "2026-12-24T09:54:32+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
    "desc": "British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.",
    "link": "https://www.bbc.com/sport/boxing/articles/cwkgr4v3kz3go",
@@ -255,22 +311,6 @@
    "link": "https://www.bbc.com/news/articles/c39wwrknqlg8o",
    "time": "2026-12-24T09:11:03+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-   "desc": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
-   "link": "https://www.bbc.com/news/articles/cm200pv5kye5o",
-   "time": "2026-12-24T09:11:00+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
-   "desc": "How much attention have you paid to what's happened in the world of sport over the past seven days?",
-   "link": "https://www.bbc.com/sport/articles/cmdeen04w042o",
-   "time": "2026-12-24T07:23:37+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -303,14 +343,6 @@
    "link": "https://www.bbc.com/news/articles/cm0ev3nd7qqgo",
    "time": "2026-12-24T06:24:36+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-   "desc": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-   "link": "https://www.bbc.com/sport/football/articles/c5vg21m8emlro",
-   "time": "2026-12-24T06:20:16+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -354,14 +386,6 @@
    "top": true
   },
   {
-   "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-   "desc": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
-   "link": "https://www.bbc.com/sport/football/articles/c6x22ywd0p9mo",
-   "time": "2026-12-23T21:39:20+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "BBC appeals to UN against Iran after being called 'military target'",
    "desc": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
    "link": "https://www.bbc.com/news/articles/cm5yy3yleev6o",
@@ -374,14 +398,6 @@
    "desc": "Star Wars: Gobaith Newydd features the voices of Hollywood stars Matthew Rhys and Rhys Ifans.",
    "link": "https://www.bbc.com/news/articles/c6800r0kv7xvo",
    "time": "2026-12-23T19:01:26+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Five of Clint Eastwood's essential films and how to watch them",
-   "desc": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
-   "link": "https://www.bbc.com/news/articles/c64ggdnn21peo",
-   "time": "2026-12-23T17:53:00+00:00",
    "cat": "cul",
    "top": false
   },
@@ -423,14 +439,6 @@
    "link": "https://www.bbc.com/news/articles/cq622mjrxxrdo",
    "time": "2026-12-23T12:36:17+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Travis Scott teases GTA 6 music video with Lucia actress",
-   "desc": "Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.",
-   "link": "https://www.bbc.com/news/articles/cwdrrj4pyg4yo",
-   "time": "2026-12-23T10:38:28+00:00",
-   "cat": "cul",
    "top": false
   },
   {
@@ -506,22 +514,6 @@
    "top": false
   },
   {
-   "title": "SpaceX makes historic double catch of Starship rocket",
-   "desc": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-   "link": "https://www.bbc.com/news/videos/cq988yn96773o",
-   "time": "2026-12-22T20:13:34+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Severe storm to cause major holiday disruption in the US",
-   "desc": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
-   "link": "https://www.bbc.com/news/videos/cvwyy98zn3yeo",
-   "time": "2026-12-22T19:30:55+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
    "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
    "desc": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
    "link": "https://www.bbc.com/news/articles/cqvggl7ee3j3o",
@@ -534,14 +526,6 @@
    "desc": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
    "link": "https://www.bbc.com/news/articles/cmdxxrky7xpeo",
    "time": "2026-12-22T15:02:11+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "desc": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "link": "https://www.bbc.com/news/articles/ckq66r34m9z0o",
-   "time": "2026-12-22T14:38:28+00:00",
    "cat": "biz",
    "top": false
   },
@@ -591,6 +575,46 @@
    "link": "https://www.bbc.com/news/articles/cm0eve81dlxro",
    "time": "2026-12-20T00:40:33+00:00",
    "cat": "tech",
+   "top": false
+  },
+  {
+   "title": "Darts legend auctions toe 27 years after amputation",
+   "desc": "Darts legend Bobby George puts his amputated toe - which has been preserved in vodka for more than 20 years - up for auction to raise money for charity.",
+   "link": "https://www.bbc.com/sport/darts/articles/c5n4eddv7n4eo",
+   "time": "2026-12-02T13:14:27+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Cricketer causes a scandal by clicking his fingers",
+   "desc": "An amateur cricketer is banned for two years for his role in the ‘Clicky Ponting’ cheating scandal that made headlines across the globe.",
+   "link": "https://www.bbc.com/sport/cricket/articles/c62keenz7dzjo",
+   "time": "2026-11-06T12:00:21+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'Just pack it in' - manager hounded by imposter",
+   "desc": "Gainsborough Trinity condemn a person who has been approaching players while falsely claiming to be their manager.",
+   "link": "https://www.bbc.com/sport/football/articles/c0re0gevpnxo",
+   "time": "2026-09-10T15:22:16+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Medallist admits to affair in live TV interview",
+   "desc": "Winter Olympics bronze medallist Sturla Holm Laegreid says on live TV that he made the \"biggest mistake\" by cheating on his girlfriend.",
+   "link": "https://www.bbc.com/sport/articles/ckglnm521kko",
+   "time": "2026-02-10T17:19:20+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Why penis injections became a Winter Olympics talking point",
+   "desc": "Norwegian ski jumpers are sceptical of reports that male athletes are injecting their penises in a bid to improve sporting performance.",
+   "link": "https://www.bbc.com/sport/articles/czeje06yk4eo",
+   "time": "2026-02-07T09:30:05+00:00",
+   "cat": "sport",
    "top": false
   }
  ]
