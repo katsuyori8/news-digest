@@ -1,21 +1,149 @@
 {
- "updated": "2026-12-24T01:42:47.878576+00:00",
+ "updated": "2026-12-24T08:25:51.807095+00:00",
  "items": [
   {
-   "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+   "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+   "desc": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+   "link": "https://www.bbc.com/sport/football/articles/cmdxx9xkz5d9o",
+   "time": "2026-12-24T07:57:18+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
    "desc": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
    "link": "https://www.bbc.com/news/articles/c9m228j70d4go",
-   "time": "2026-12-24T01:04:46+00:00",
+   "time": "2026-12-24T07:48:00+00:00",
    "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
+   "desc": "How much attention have you paid to what's happened in the world of sport over the past seven days?",
+   "link": "https://www.bbc.com/sport/articles/cmdeen04w042o",
+   "time": "2026-12-24T07:23:37+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "How a small audio drama studio is landing big names",
+   "desc": "Miriam Margolyes, Tom Baker and Alfred Molina are among the stars behind the mic at the Luton studio.",
+   "link": "https://www.bbc.com/news/articles/cmlydqkk7gdko",
+   "time": "2026-12-24T06:46:25+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Tracy Beaker star's struggle with perimenopause at 34",
+   "desc": "Dani Harmer says an important lesson has been to have the confidence to advocate for herself.",
+   "link": "https://www.bbc.com/news/articles/c5n4e0ede7ewo",
+   "time": "2026-12-24T06:28:22+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Oh yes it is! Panto proving a lifeline for theatres",
+   "desc": "Every boo and cheer, and every ticket sold, gives support throughout the year, theatres tell the BBC.",
+   "link": "https://www.bbc.com/news/articles/cm0ev3nd7qqgo",
+   "time": "2026-12-24T06:24:36+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Premier League cult heroes - tell us your stories",
+   "desc": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+   "link": "https://www.bbc.com/sport/football/articles/c5vg21m8emlro",
+   "time": "2026-12-24T06:20:16+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Are female athletes being left behind in battle for brand power?",
+   "desc": "Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.",
+   "link": "https://www.bbc.com/sport/tennis/articles/c61k9lmw8m38o",
+   "time": "2026-12-24T06:15:01+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "£50k reward offered in hunt for ex-minister's stolen medals",
+   "desc": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+   "link": "https://www.bbc.com/news/articles/cv5yy3y80l40o",
+   "time": "2026-12-24T06:08:43+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Anger over HS2 construction work on Christmas Day",
+   "desc": "Residents living next to an HS2 construction site in west London say they are angry work will continue on Christmas Day.",
+   "link": "https://www.bbc.com/news/articles/crz66jxen5wyo",
+   "time": "2026-12-24T06:03:24+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "One in four Church of England senior bishop posts vacant at Christmas",
+   "desc": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
+   "link": "https://www.bbc.com/news/articles/c6200j57zdqxo",
+   "time": "2026-12-24T06:00:04+00:00",
+   "cat": "uk",
    "top": true
   },
   {
    "title": "US and China agree to extend trade truce by six months",
    "desc": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "link": "https://www.bbc.com/news/articles/cwr55m6j35r9o",
-   "time": "2026-12-24T00:39:29+00:00",
+   "time": "2026-12-24T04:50:47+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+   "desc": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+   "link": "https://www.bbc.com/news/articles/ckq66lg6p7e0o",
+   "time": "2026-12-24T04:06:39+00:00",
    "cat": "world",
    "top": true
+  },
+  {
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "desc": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+   "link": "https://www.bbc.com/news/articles/c84gg2pgvzgzo",
+   "time": "2026-12-24T03:38:18+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "desc": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+   "link": "https://www.bbc.com/news/articles/cmn44v8jndqvo",
+   "time": "2026-12-24T03:20:17+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+   "desc": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+   "link": "https://www.bbc.com/news/articles/c84gg2ew9rdgo",
+   "time": "2026-12-24T02:24:17+00:00",
+   "cat": "sci",
+   "top": true
+  },
+  {
+   "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+   "desc": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+   "link": "https://www.bbc.com/news/articles/cm1ddpgq4vn1o",
+   "time": "2026-12-24T01:50:32+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "desc": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+   "link": "https://www.bbc.com/news/articles/ckgjj77x61neo",
+   "time": "2026-12-24T01:46:12+00:00",
+   "cat": "world",
+   "top": false
   },
   {
    "title": "Who died in 2026? Notable deaths of the year",
@@ -42,18 +170,10 @@
    "top": true
   },
   {
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "desc": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "link": "https://www.bbc.com/news/articles/ckgjj77x61neo",
-   "time": "2026-12-23T23:35:36+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-   "desc": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-   "link": "https://www.bbc.com/news/articles/crn44yd9q1d5o",
-   "time": "2026-12-23T23:00:48+00:00",
+   "title": "The complicated politics of Clint Eastwood",
+   "desc": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+   "link": "https://www.bbc.com/news/videos/crlyyg4q7xd2o",
+   "time": "2026-12-23T22:56:45+00:00",
    "cat": "world",
    "top": true
   },
@@ -70,14 +190,6 @@
    "desc": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
    "link": "https://www.bbc.com/sport/darts/articles/c6wyyevvn0weo",
    "time": "2026-12-23T21:57:25+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Woods to use career money exemption to play on 2027 Tour",
-   "desc": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
-   "link": "https://www.bbc.com/sport/golf/articles/c5n442ze87xdo",
-   "time": "2026-12-23T21:25:13+00:00",
    "cat": "sport",
    "top": false
   },
@@ -106,15 +218,7 @@
    "top": false
   },
   {
-   "title": "Lord offers £50k for ex-minister's stolen medals",
-   "desc": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
-   "link": "https://www.bbc.com/news/articles/cv5yy3y80l40o",
-   "time": "2026-12-23T20:04:41+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+   "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
    "desc": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
    "link": "https://www.bbc.com/news/articles/cmx22ln4xq17o",
    "time": "2026-12-23T19:55:03+00:00",
@@ -138,35 +242,11 @@
    "top": false
   },
   {
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "desc": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "link": "https://www.bbc.com/news/articles/cqgkk722013zo",
-   "time": "2026-12-23T18:43:15+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Doumbe charges Paul at chaotic weigh-in",
-   "desc": "Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai.",
-   "link": "https://www.bbc.com/sport/boxing/articles/c8933y353ygxo",
-   "time": "2026-12-23T17:53:47+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Five of Clint Eastwood's essential films and how to watch them",
    "desc": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
    "link": "https://www.bbc.com/news/articles/c64ggdnn21peo",
    "time": "2026-12-23T17:53:00+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Who is in Ballon d'Or contention at halfway point?",
-   "desc": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-   "link": "https://www.bbc.com/sport/football/articles/c6x2w93xw0lro",
-   "time": "2026-12-23T17:45:27+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -215,22 +295,6 @@
    "link": "https://www.bbc.com/news/articles/cmeww1742pv7o",
    "time": "2026-12-23T16:02:19+00:00",
    "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-   "desc": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-   "link": "https://www.bbc.com/sport/football/articles/cmvgglgjeln3o",
-   "time": "2026-12-23T15:59:43+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "desc": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "link": "https://www.bbc.com/news/articles/cj3vvk1e9wd4o",
-   "time": "2026-12-23T15:26:37+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -246,14 +310,6 @@
    "desc": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
    "link": "https://www.bbc.com/news/articles/crd66qdx25e7o",
    "time": "2026-12-23T13:38:37+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Ex-officer in Couzens' Met unit jailed for rape",
-   "desc": "Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.",
-   "link": "https://www.bbc.com/news/articles/c8933yvgg9wgo",
-   "time": "2026-12-23T13:18:40+00:00",
    "cat": "uk",
    "top": false
   },
@@ -278,22 +334,6 @@
    "desc": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
    "link": "https://www.bbc.com/news/articles/cq622mjrxxrdo",
    "time": "2026-12-23T12:36:17+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Joey Barton remains in prison as bail refused",
-   "desc": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-   "link": "https://www.bbc.com/news/articles/cmn88je29wv5o",
-   "time": "2026-12-23T11:26:55+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "desc": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-   "link": "https://www.bbc.com/news/articles/cqm22902kn23o",
-   "time": "2026-12-23T11:09:01+00:00",
    "cat": "world",
    "top": false
   },
@@ -326,7 +366,7 @@
    "desc": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
    "link": "https://www.bbc.com/weather/articles/crly5zexykv0o",
    "time": "2026-12-23T09:18:38+00:00",
-   "cat": "uk",
+   "cat": "sci",
    "top": false
   },
   {
@@ -335,14 +375,6 @@
    "link": "https://www.bbc.com/news/articles/cmy443eqk4y0o",
    "time": "2026-12-23T08:56:31+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-   "desc": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-   "link": "https://www.bbc.com/news/articles/cm4ggdqgv0e1o",
-   "time": "2026-12-23T08:03:46+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -362,35 +394,11 @@
    "top": false
   },
   {
-   "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
-   "desc": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
-   "link": "https://www.bbc.com/news/videos/cmzxxdr3p9ego",
-   "time": "2026-12-23T05:21:15+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Lily Collins hints Emily in Paris could return after final series",
-   "desc": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
-   "link": "https://www.bbc.com/news/articles/cqrkg3pj5157o",
-   "time": "2026-12-23T04:06:40+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
    "desc": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
    "link": "https://www.bbc.com/news/articles/cxj004drvqj2o",
    "time": "2026-12-23T03:03:02+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
-   "desc": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-   "link": "https://www.bbc.com/news/articles/cle0xl2xxx7o",
-   "time": "2026-12-23T02:27:39+00:00",
-   "cat": "cul",
    "top": false
   },
   {
@@ -490,26 +498,10 @@
    "top": false
   },
   {
-   "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-   "desc": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
-   "link": "https://www.bbc.com/news/articles/c85yy395w999o",
-   "time": "2026-12-22T11:04:36+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
    "title": "UK government borrows less than expected in November",
    "desc": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
    "link": "https://www.bbc.com/news/articles/ckg558lj0m70o",
    "time": "2026-12-22T10:32:49+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-   "desc": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-   "link": "https://www.bbc.com/news/articles/c8n500k4694wo",
-   "time": "2026-12-22T07:28:17+00:00",
    "cat": "biz",
    "top": false
   },
