@@ -1,19 +1,75 @@
 {
- "updated": "2026-12-25T16:18:44.812075+00:00",
+ "updated": "2026-12-25T21:27:16.003499+00:00",
  "items": [
+  {
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "desc": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+   "link": "https://www.bbc.com/news/articles/ck055pjm7gyno",
+   "time": "2026-12-25T21:15:05+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "desc": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+   "link": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
+   "time": "2026-12-25T21:14:34+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Bruce Willis' wife calls for US dementia registry",
+   "desc": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+   "link": "https://www.bbc.com/news/articles/cm4ggpd407ljo",
+   "time": "2026-12-25T21:01:04+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "desc": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "link": "https://www.bbc.com/news/articles/c3ewwx2r91eko",
+   "time": "2026-12-25T19:26:38+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
+   "desc": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+   "link": "https://www.bbc.com/news/videos/c5zjjde47nwno",
+   "time": "2026-12-25T19:25:43+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "UK sees one of its mildest Christmas Days on record",
+   "desc": "After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.",
+   "link": "https://www.bbc.com/weather/articles/cq74482xkpgzo",
+   "time": "2026-12-25T19:24:16+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Strictly Come Dancing crowns its Christmas champions",
+   "desc": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+   "link": "https://www.bbc.com/news/articles/cqn4ekpk9kk1o",
+   "time": "2026-12-25T18:38:38+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Harry Potter fans and critics give their verdicts on new TV show",
+   "desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+   "link": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
+   "time": "2026-12-25T17:42:42+00:00",
+   "cat": "cul",
+   "top": true
+  },
   {
    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
    "desc": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
    "link": "https://www.bbc.com/news/articles/crp331wp7gnlo",
    "time": "2026-12-25T16:09:00+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "desc": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others cancelled so far.",
-   "link": "https://www.bbc.com/news/articles/ck055pjm7gyno",
-   "time": "2026-12-25T16:07:43+00:00",
    "cat": "world",
    "top": false
   },
@@ -47,7 +103,7 @@
    "link": "https://www.bbc.com/news/articles/crz66j8wze87o",
    "time": "2026-12-25T14:18:05+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "China warns of global economic chaos over US chip law",
@@ -59,19 +115,19 @@
   },
   {
    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "desc": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+   "desc": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
    "link": "https://www.bbc.com/news/articles/c6eww2r589vzo",
    "time": "2026-12-25T13:03:48+00:00",
    "cat": "world",
    "top": true
   },
   {
-   "title": "Harry Potter fans and critics give their verdicts on new TV show",
-   "desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-   "link": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
-   "time": "2026-12-25T13:00:11+00:00",
-   "cat": "cul",
-   "top": true
+   "title": "Man in serious condition after Christmas Eve crash",
+   "desc": "The man in his 60s was taken to a London hospital following the crash on Barton Hill Drive.",
+   "link": "https://www.bbc.com/news/articles/cwddd644v17do",
+   "time": "2026-12-25T12:41:35+00:00",
+   "cat": "uk",
+   "top": false
   },
   {
    "title": "Hundreds brave wintery waters for Christmas Day dips",
@@ -106,14 +162,6 @@
    "top": false
   },
   {
-   "title": "UK records its mildest Christmas Day morning on record",
-   "desc": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
-   "link": "https://www.bbc.com/weather/articles/cq74482xkpgzo",
-   "time": "2026-12-25T10:48:04+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Tribe out of tour after Christmas Eve eye surgery",
    "desc": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
    "link": "https://www.bbc.com/sport/cricket/articles/c6jrr4rx7nxgo",
@@ -135,15 +183,15 @@
    "link": "https://www.bbc.com/sport/articles/cq0k667pn4lmo",
    "time": "2026-12-25T08:35:33+00:00",
    "cat": "sport",
-   "top": false
+   "top": true
   },
   {
-   "title": "Our story about an act of kindness went global last Christmas - we hope it inspired others",
+   "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
    "desc": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
    "link": "https://www.bbc.com/news/articles/cmkgvg97471xo",
    "time": "2026-12-25T08:31:12+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "What is it like to play sport on Christmas Day?",
@@ -170,6 +218,14 @@
    "top": false
   },
   {
+   "title": "Evicted brothers face first Christmas apart in 55 years",
+   "desc": "Darren Marshall says it will feel \"very odd\" not to be in the same house as his brother Steven.",
+   "link": "https://www.bbc.com/news/articles/c85y1zp6lgl6o",
+   "time": "2026-12-25T05:35:45+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
    "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
    "desc": "How much attention did you pay to what happened in the world between January and March 2026?",
    "link": "https://www.bbc.com/news/articles/cqr7gyk4y7r9o",
@@ -184,14 +240,6 @@
    "time": "2026-12-25T01:21:15+00:00",
    "cat": "sci",
    "top": false
-  },
-  {
-   "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
-   "desc": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
-   "link": "https://www.bbc.com/news/articles/c6n839e57d0no",
-   "time": "2026-12-25T00:27:01+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -226,14 +274,6 @@
    "top": false
   },
   {
-   "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-   "desc": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
-   "link": "https://www.bbc.com/news/articles/cmkggzp653n9o",
-   "time": "2026-12-24T22:28:24+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
    "desc": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island.",
    "link": "https://www.bbc.com/news/articles/c96228krg7leo",
@@ -258,27 +298,11 @@
    "top": false
   },
   {
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "desc": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-   "link": "https://www.bbc.com/news/articles/cmd77n2q87qno",
-   "time": "2026-12-24T20:56:02+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
    "desc": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
    "link": "https://www.bbc.com/news/articles/c6999rjzyrnlo",
    "time": "2026-12-24T20:54:43+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Man, 18, dies after being hit by police car",
-   "desc": "The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.",
-   "link": "https://www.bbc.com/news/articles/c9zrr70p0dxvo",
-   "time": "2026-12-24T20:20:43+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -311,14 +335,6 @@
    "link": "https://www.bbc.com/news/articles/cqdrrd642v36o",
    "time": "2026-12-24T16:40:54+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Man arrested after teenager found with fatal stab wounds after car accident",
-   "desc": "Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.",
-   "link": "https://www.bbc.com/news/articles/cmd66vw04228o",
-   "time": "2026-12-24T16:28:41+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -450,22 +466,6 @@
    "top": false
   },
   {
-   "title": "BBC appeals to UN against Iran after being called 'military target'",
-   "desc": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
-   "link": "https://www.bbc.com/news/articles/cm5yy3yleev6o",
-   "time": "2026-12-23T20:17:22+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Charli XCX denies 'hurtful' claims she ripped off another artist",
-   "desc": "Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album.",
-   "link": "https://www.bbc.com/news/articles/cqpvv2wezz1po",
-   "time": "2026-12-23T16:36:54+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
    "desc": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
    "link": "https://www.bbc.com/news/articles/cmeww1742pv7o",
@@ -510,7 +510,7 @@
    "desc": "When most things are getting more expensive, televisions have become better value. Why is that?",
    "link": "https://www.bbc.com/news/articles/cw0740mk59ydo",
    "time": "2026-12-23T00:01:37+00:00",
-   "cat": "biz",
+   "cat": "tech",
    "top": false
   },
   {
