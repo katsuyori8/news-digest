@@ -1,11 +1,99 @@
 {
- "updated": "2026-12-26T01:33:17.392660+00:00",
+ "updated": "2026-12-26T08:17:57.768704+00:00",
  "items": [
   {
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "desc": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "title": "Watch: Thousands gather on beaches for Christmas Day swims",
+   "desc": "More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.",
+   "link": "https://www.bbc.com/news/videos/cmz77qnp82rdo",
+   "time": "2026-12-26T08:09:46+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Man arrested on suspicion of Christmas Day murder",
+   "desc": "Cleveland Police says it was called to a property in Hartlepool on Friday over welfare concerns.",
+   "link": "https://www.bbc.com/news/articles/c35yydj582kvo",
+   "time": "2026-12-26T08:08:05+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+   "desc": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
+   "link": "https://www.bbc.com/sport/formula1/articles/cm5y11jj84zyo",
+   "time": "2026-12-26T07:54:39+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Drink-driving killed my little brother and tore a hole in our family",
+   "desc": "Aled Bowen's sister says her family can't 'escape' the death of her 18-year-old brother.",
+   "link": "https://www.bbc.com/news/articles/cqvg2l4wj2lzo",
+   "time": "2026-12-26T07:38:28+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+   "desc": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
    "link": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
-   "time": "2026-12-26T01:15:47+00:00",
+   "time": "2026-12-26T07:32:20+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "desc": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "link": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+   "time": "2026-12-26T07:05:51+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Who am I? Plus today's other quizzes",
+   "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.com/sport/football/articles/cm7448219y40o",
+   "time": "2026-12-26T06:27:25+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "The reasons behind Liverpool's curious running stats",
+   "desc": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+   "link": "https://www.bbc.com/sport/football/articles/cx8ddj6vj82no",
+   "time": "2026-12-26T06:25:23+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "More than 12,000 assaults on school staff in five years",
+   "desc": "More than 170 assaults resulted in injuries that required the member of staff to take at least three days off work.",
+   "link": "https://www.bbc.com/news/articles/c3wy02zej9ero",
+   "time": "2026-12-26T06:20:45+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Unlicensed betting sponsors to be banned from Premier League",
+   "desc": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+   "link": "https://www.bbc.com/sport/football/articles/cr5yyxjyqgppo",
+   "time": "2026-12-26T06:07:10+00:00",
+   "cat": "sport",
+   "top": true
+  },
+  {
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "desc": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "link": "https://www.bbc.com/news/articles/cmy5530nvexxo",
+   "time": "2026-12-26T05:23:39+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Japan's defence minister admits communication failures in soldier's death",
+   "desc": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "link": "https://www.bbc.com/news/articles/cwy88y54lv9jo",
+   "time": "2026-12-26T05:10:00+00:00",
    "cat": "world",
    "top": true
   },
@@ -23,7 +111,7 @@
    "link": "https://www.bbc.com/news/articles/cqvggmdy33ryo",
    "time": "2026-12-26T00:07:34+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
@@ -63,7 +151,7 @@
    "link": "https://www.bbc.com/news/articles/cm4ggpd407ljo",
    "time": "2026-12-25T21:01:04+00:00",
    "cat": "cul",
-   "top": false
+   "top": true
   },
   {
    "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -87,14 +175,14 @@
    "link": "https://www.bbc.com/news/articles/cqn4ekpk9kk1o",
    "time": "2026-12-25T18:38:38+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Harry Potter fans and critics give their verdicts on new TV show",
    "desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
    "link": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
    "time": "2026-12-25T17:42:42+00:00",
-   "cat": "cul",
+   "cat": "world",
    "top": true
   },
   {
@@ -111,29 +199,13 @@
    "link": "https://www.bbc.com/news/articles/c9m2201g30l7o",
    "time": "2026-12-25T15:33:54+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
    "desc": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
    "link": "https://www.bbc.com/news/articles/cqy778zkn448o",
    "time": "2026-12-25T15:19:36+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Watch: The King's Christmas message in full",
-   "desc": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
-   "link": "https://www.bbc.com/news/videos/cmjrr240nz4wo",
-   "time": "2026-12-25T15:10:04+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Camilla misses traditional service at Sandringham due to flu",
-   "desc": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
-   "link": "https://www.bbc.com/news/articles/crz66j8wze87o",
-   "time": "2026-12-25T14:18:05+00:00",
    "cat": "uk",
    "top": false
   },
@@ -218,10 +290,10 @@
    "top": false
   },
   {
-   "title": "BBC Sport's big cricket quiz of the year",
-   "desc": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
-   "link": "https://www.bbc.com/sport/cricket/articles/cmx22k71ngggo",
-   "time": "2026-12-25T08:25:35+00:00",
+   "title": "What is it like to play sport on Christmas Day?",
+   "desc": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
+   "link": "https://www.bbc.com/sport/articles/cqrmm2m1422jo",
+   "time": "2026-12-25T08:13:50+00:00",
    "cat": "sport",
    "top": false
   },
@@ -230,14 +302,6 @@
    "desc": "Sir Stephen Fry, Shobna Gulati, and Adjoa Andoh back volunteers who keep lonely end-of-life patients company.",
    "link": "https://www.bbc.com/news/articles/c8lydd7l0z6go",
    "time": "2026-12-25T08:10:26+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Evicted brothers face first Christmas apart in 55 years",
-   "desc": "Darren Marshall says it will feel \"very odd\" not to be in the same house as his brother Steven.",
-   "link": "https://www.bbc.com/news/articles/c85y1zp6lgl6o",
-   "time": "2026-12-25T05:35:45+00:00",
    "cat": "uk",
    "top": false
   },
@@ -263,14 +327,6 @@
    "link": "https://www.bbc.com/sport/boxing/articles/cq4gg74kz9eyo",
    "time": "2026-12-24T23:52:31+00:00",
    "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Australian mainland set for first white Christmas in 20 years",
-   "desc": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-   "link": "https://www.bbc.com/news/articles/cq399ndx0wwzo",
-   "time": "2026-12-24T23:45:25+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -318,7 +374,15 @@
    "desc": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
    "link": "https://www.bbc.com/news/articles/cm5yyxqy7nrwo",
    "time": "2026-12-24T19:16:27+00:00",
-   "cat": "world",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+   "desc": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+   "link": "https://www.bbc.com/sport/football/articles/cr5yy34dxx78o",
+   "time": "2026-12-24T18:59:18+00:00",
+   "cat": "sport",
    "top": false
   },
   {
@@ -330,19 +394,11 @@
    "top": false
   },
   {
-   "title": "Belgium's king uses Christmas message to call for end to political crisis",
-   "desc": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-   "link": "https://www.bbc.com/news/articles/c65yyrjn18vno",
-   "time": "2026-12-24T16:58:08+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
    "link": "https://www.bbc.com/news/articles/cqdrrd642v36o",
    "time": "2026-12-24T16:40:54+00:00",
-   "cat": "world",
+   "cat": "biz",
    "top": false
   },
   {
@@ -383,6 +439,14 @@
    "link": "https://www.bbc.com/news/articles/cr200g58l81yo",
    "time": "2026-12-24T14:22:48+00:00",
    "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+   "desc": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+   "link": "https://www.bbc.com/sport/football/articles/cme33101z2pzo",
+   "time": "2026-12-24T13:56:24+00:00",
+   "cat": "sport",
    "top": false
   },
   {
@@ -439,14 +503,6 @@
    "link": "https://www.bbc.com/news/articles/c5n4e0ede7ewo",
    "time": "2026-12-24T06:28:22+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Take on BBC Sport's Christmas crossword",
-   "desc": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-   "link": "https://www.bbc.com/sport/articles/c5y44l9vk09yo",
-   "time": "2026-12-24T06:27:38+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -567,46 +623,6 @@
    "link": "https://www.bbc.com/news/articles/cwm22n3r0575o",
    "time": "2026-12-21T20:46:23+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Darts legend auctions toe 27 years after amputation",
-   "desc": "Darts legend Bobby George puts his amputated toe - which has been preserved in vodka for more than 20 years - up for auction to raise money for charity.",
-   "link": "https://www.bbc.com/sport/darts/articles/c5n4eddv7n4eo",
-   "time": "2026-12-02T13:14:27+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Cricketer causes a scandal by clicking his fingers",
-   "desc": "An amateur cricketer is banned for two years for his role in the ‘Clicky Ponting’ cheating scandal that made headlines across the globe.",
-   "link": "https://www.bbc.com/sport/cricket/articles/c62keenz7dzjo",
-   "time": "2026-11-06T12:00:21+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "'Just pack it in' - manager hounded by imposter",
-   "desc": "Gainsborough Trinity condemn a person who has been approaching players while falsely claiming to be their manager.",
-   "link": "https://www.bbc.com/sport/football/articles/c0re0gevpnxo",
-   "time": "2026-09-10T15:22:16+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Medallist admits to affair in live TV interview",
-   "desc": "Winter Olympics bronze medallist Sturla Holm Laegreid says on live TV that he made the \"biggest mistake\" by cheating on his girlfriend.",
-   "link": "https://www.bbc.com/sport/articles/ckglnm521kko",
-   "time": "2026-02-10T17:19:20+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Why penis injections became a Winter Olympics talking point",
-   "desc": "Norwegian ski jumpers are sceptical of reports that male athletes are injecting their penises in a bid to improve sporting performance.",
-   "link": "https://www.bbc.com/sport/articles/czeje06yk4eo",
-   "time": "2026-02-07T09:30:05+00:00",
-   "cat": "sport",
    "top": false
   }
  ]
