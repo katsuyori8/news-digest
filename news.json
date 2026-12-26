@@ -1,19 +1,99 @@
 {
- "updated": "2026-12-26T15:05:58.206122+00:00",
+ "updated": "2026-12-26T19:34:31.994841+00:00",
  "items": [
   {
-   "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
-   "desc": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
-   "link": "https://www.bbc.com/weather/articles/cq1kkelz982mo",
-   "time": "2026-12-26T14:29:33+00:00",
-   "cat": "uk",
+   "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+   "desc": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+   "link": "https://www.bbc.com/sport/football/articles/cw8rrj268mdpo",
+   "time": "2026-12-26T19:22:15+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "desc": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+   "link": "https://www.bbc.com/news/articles/crz99gl7dpdzo",
+   "time": "2026-12-26T19:03:59+00:00",
+   "cat": "world",
    "top": true
   },
   {
-   "title": "England captain Root returns after injury scare",
-   "desc": "England captain Joe Root is able to return after a huge injury scare on the first day of the second Test against South Africa.",
+   "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+   "desc": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+   "link": "https://www.bbc.com/sport/football/articles/c6800v9kz447o",
+   "time": "2026-12-26T18:55:02+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "desc": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+   "link": "https://www.bbc.com/news/articles/c6y44ped40gzo",
+   "time": "2026-12-26T18:27:47+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "desc": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+   "link": "https://www.bbc.com/news/articles/cwp883p2qeg5o",
+   "time": "2026-12-26T18:18:43+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Boxing Day sales footfall down 11% year on year",
+   "desc": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "link": "https://www.bbc.com/news/articles/cvy00939y8ydo",
+   "time": "2026-12-26T18:08:04+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Heavy rain and strong winds sweep in on Boxing Day",
+   "desc": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
+   "link": "https://www.bbc.com/weather/articles/cq1kkelz982mo",
+   "time": "2026-12-26T17:46:02+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Boundary pegs removed after injury to Root",
+   "desc": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
    "link": "https://www.bbc.com/sport/cricket/articles/cx244n8z0m82o",
-   "time": "2026-12-26T13:53:31+00:00",
+   "time": "2026-12-26T17:39:04+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Six-try Bristol beat Newcastle to go top of Prem",
+   "desc": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/cwzr5d5gy838o",
+   "time": "2026-12-26T17:20:21+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Dragons end 22-game losing streak against Cardiff",
+   "desc": "Dragons strike late to end nightmare 22-game losing streak against rivals Cardiff at Rodney Parade in the United Rugby Championship.",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/c5744x712kw4o",
+   "time": "2026-12-26T17:15:04+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+   "desc": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
+   "link": "https://www.bbc.com/news/articles/cm79914yllelo",
+   "time": "2026-12-26T16:57:16+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Garnacho wants to leave Villa in January - Emery",
+   "desc": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
+   "link": "https://www.bbc.com/sport/football/articles/ckx22vxv7l0xo",
+   "time": "2026-12-26T16:51:39+00:00",
    "cat": "sport",
    "top": false
   },
@@ -21,17 +101,73 @@
    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
    "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
    "link": "https://www.bbc.com/news/articles/cmq55l7xl5qpo",
-   "time": "2026-12-26T13:50:26+00:00",
+   "time": "2026-12-26T16:48:08+00:00",
    "cat": "world",
    "top": true
   },
   {
-   "title": "Boxing Day sales off to steady start, early data suggests",
-   "desc": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-   "link": "https://www.bbc.com/news/articles/cvy00939y8ydo",
-   "time": "2026-12-26T13:45:48+00:00",
+   "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+   "desc": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+   "link": "https://www.bbc.com/news/videos/c39wwl2kqvyqo",
+   "time": "2026-12-26T16:45:35+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
+   "desc": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+   "link": "https://www.bbc.com/news/articles/cm3ee3xqj5l3o",
+   "time": "2026-12-26T16:34:51+00:00",
    "cat": "uk",
    "top": true
+  },
+  {
+   "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+   "desc": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+   "link": "https://www.bbc.com/sport/football/articles/cmvggpk43q1vo",
+   "time": "2026-12-26T16:28:27+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "desc": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+   "link": "https://www.bbc.com/news/articles/cqrkk011ggjno",
+   "time": "2026-12-26T16:14:23+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Bavuma battles before England dismiss South Africa for 247",
+   "desc": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+   "link": "https://www.bbc.com/sport/cricket/articles/cqkgg1wm9ry3o",
+   "time": "2026-12-26T16:04:16+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Lulamba becomes joint-youngest King George winner",
+   "desc": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
+   "link": "https://www.bbc.com/sport/horse-racing/articles/c94ggjdzrngvo",
+   "time": "2026-12-26T15:59:30+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "link": "https://www.bbc.com/news/articles/cm700e9dg8xwo",
+   "time": "2026-12-26T15:19:58+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "US storm continues to disrupt holiday travel",
+   "desc": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+   "link": "https://www.bbc.com/news/articles/ck055pjm7gyno",
+   "time": "2026-12-26T15:12:08+00:00",
+   "cat": "sci",
+   "top": false
   },
   {
    "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
@@ -42,28 +178,20 @@
    "top": true
   },
   {
-   "title": "Chohan taken to hospital after collision with team-mate",
-   "desc": "English spinner Jafer Chohan is taken to hospital after colliding with Sydney Sixers team-mate Lachlan Shaw during a Big Bash game.",
-   "link": "https://www.bbc.com/sport/cricket/articles/cvwyy4k056plo",
-   "time": "2026-12-26T13:12:51+00:00",
-   "cat": "sport",
-   "top": false
+   "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+   "desc": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
+   "link": "https://www.bbc.com/news/articles/c5wyyxdxrv12o",
+   "time": "2026-12-26T13:18:48+00:00",
+   "cat": "uk",
+   "top": true
   },
   {
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "desc": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "desc": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "link": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
    "time": "2026-12-26T13:05:14+00:00",
    "cat": "world",
    "top": true
-  },
-  {
-   "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-   "desc": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
-   "link": "https://www.bbc.com/sport/football/articles/cmgrrwdljenno",
-   "time": "2026-12-26T12:17:02+00:00",
-   "cat": "sport",
-   "top": false
   },
   {
    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
@@ -90,20 +218,12 @@
    "top": false
   },
   {
-   "title": "Bears seal play-off spot as Bills close in on AFC top seed",
-   "desc": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
-   "link": "https://www.bbc.com/sport/american-football/articles/cjlyy29z0vexo",
-   "time": "2026-12-26T10:13:49+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
    "desc": "From keeping labels intact to avoiding online scammers, experts share their tips.",
    "link": "https://www.bbc.com/news/articles/c35y19vlx8vpo",
    "time": "2026-12-26T09:50:53+00:00",
    "cat": "biz",
-   "top": true
+   "top": false
   },
   {
    "title": "Dad and son rescued from beach mud on Christmas Day",
@@ -127,14 +247,6 @@
    "link": "https://www.bbc.com/news/articles/cv8eew9dywgno",
    "time": "2026-12-26T08:42:40+00:00",
    "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "link": "https://www.bbc.com/news/articles/cm700e9dg8xwo",
-   "time": "2026-12-26T08:34:20+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -162,27 +274,19 @@
    "top": false
   },
   {
+   "title": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
+   "desc": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\".",
+   "link": "https://www.bbc.com/news/articles/c6qjjrdg0qpwo",
+   "time": "2026-12-26T07:43:55+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
    "title": "Al Jazeera network banned from operating in Pakistan",
    "desc": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
    "link": "https://www.bbc.com/news/articles/cqz00rxr929lo",
    "time": "2026-12-26T07:05:51+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Who am I? Plus today's other quizzes",
-   "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "link": "https://www.bbc.com/sport/football/articles/cm7448219y40o",
-   "time": "2026-12-26T06:27:25+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "The reasons behind Liverpool's curious running stats",
-   "desc": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-   "link": "https://www.bbc.com/sport/football/articles/cx8ddj6vj82no",
-   "time": "2026-12-26T06:25:23+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -210,36 +314,12 @@
    "top": false
   },
   {
-   "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
-   "desc": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
-   "link": "https://www.bbc.com/news/articles/cqvggmdy33ryo",
-   "time": "2026-12-26T00:07:34+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Love Is Blind South Africa fuels debate over paying bride prices",
    "desc": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
    "link": "https://www.bbc.com/news/articles/c6grrygj2ndwo",
    "time": "2026-12-26T00:02:20+00:00",
    "cat": "world",
    "top": false
-  },
-  {
-   "title": "The ice swimmer who lost her tolerance to cold and then found it again",
-   "desc": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
-   "link": "https://www.bbc.com/news/articles/cm5ynw5gn9wgo",
-   "time": "2026-12-26T00:00:55+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Squeezable and stretchable - the year of the squishy",
-   "desc": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
-   "link": "https://www.bbc.com/news/articles/cq4ggljrrd01o",
-   "time": "2026-12-26T00:00:32+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
@@ -250,12 +330,12 @@
    "top": true
   },
   {
-   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "desc": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-   "link": "https://www.bbc.com/news/articles/ck055pjm7gyno",
-   "time": "2026-12-25T21:15:05+00:00",
+   "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+   "desc": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+   "link": "https://www.bbc.com/news/articles/cw0k66dg5dn3o",
+   "time": "2026-12-26T00:00:17+00:00",
    "cat": "world",
-   "top": false
+   "top": true
   },
   {
    "title": "Bruce Willis' wife calls for US dementia registry",
@@ -266,19 +346,11 @@
    "top": false
   },
   {
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "desc": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "link": "https://www.bbc.com/news/articles/c3ewwx2r91eko",
-   "time": "2026-12-25T19:26:38+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Strictly Come Dancing crowns its Christmas champions",
    "desc": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
    "link": "https://www.bbc.com/news/articles/cqn4ekpk9kk1o",
    "time": "2026-12-25T18:38:38+00:00",
-   "cat": "uk",
+   "cat": "cul",
    "top": false
   },
   {
@@ -286,15 +358,7 @@
    "desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
    "link": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
    "time": "2026-12-25T17:42:42+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-   "desc": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
-   "link": "https://www.bbc.com/news/articles/c9m2201g30l7o",
-   "time": "2026-12-25T15:33:54+00:00",
-   "cat": "uk",
+   "cat": "cul",
    "top": false
   },
   {
@@ -314,14 +378,6 @@
    "top": false
   },
   {
-   "title": "66 goals in 10 games - the most remarkable day in English football history?",
-   "desc": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-   "link": "https://www.bbc.com/sport/football/articles/cm4gny51z92yo",
-   "time": "2026-12-25T12:02:24+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
    "desc": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
    "link": "https://www.bbc.com/news/videos/cmrlln9283p4o",
@@ -330,27 +386,11 @@
    "top": false
   },
   {
-   "title": "The 26 best sports photos of 2026 - and the stories behind them",
-   "desc": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-   "link": "https://www.bbc.com/sport/articles/cq0k667pn4lmo",
-   "time": "2026-12-25T08:35:33+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "desc": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "link": "https://www.bbc.com/news/articles/c6n88g99jy72o",
    "time": "2026-12-25T01:21:15+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "desc": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-   "link": "https://www.bbc.com/news/articles/cqj33m7vg8exo",
-   "time": "2026-12-25T00:22:28+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -514,22 +554,6 @@
    "top": false
   },
   {
-   "title": "Take on BBC Sport's Christmas crossword",
-   "desc": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-   "link": "https://www.bbc.com/sport/articles/c5y44l9vk09yo",
-   "time": "2026-12-24T06:27:38+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Oh yes it is! Panto proving a lifeline for theatres",
-   "desc": "Every boo and cheer, and every ticket sold, gives support throughout the year, theatres tell the BBC.",
-   "link": "https://www.bbc.com/news/articles/cm0ev3nd7qqgo",
-   "time": "2026-12-24T06:24:36+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "desc": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
    "link": "https://www.bbc.com/news/articles/cmn44v8jndqvo",
@@ -546,10 +570,10 @@
    "top": false
   },
   {
-   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "desc": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-   "link": "https://www.bbc.com/news/articles/cmeww1742pv7o",
-   "time": "2026-12-23T16:02:19+00:00",
+   "title": "Notable deaths 2026",
+   "desc": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+   "link": "https://www.bbc.com/news/articles/cm1j6e1w00pko",
+   "time": "2026-12-24T00:09:06+00:00",
    "cat": "cul",
    "top": false
   },
