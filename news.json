@@ -1,19 +1,59 @@
 {
- "updated": "2026-12-25T21:27:16.003499+00:00",
+ "updated": "2026-12-26T01:33:17.392660+00:00",
  "items": [
+  {
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "desc": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "link": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
+   "time": "2026-12-26T01:15:47+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "desc": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+   "time": "2026-12-26T00:15:05+00:00",
+   "cat": "tech",
+   "top": false
+  },
+  {
+   "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+   "desc": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+   "link": "https://www.bbc.com/news/articles/cqvggmdy33ryo",
+   "time": "2026-12-26T00:07:34+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+   "desc": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+   "link": "https://www.bbc.com/news/articles/cq4ggljrrd01o",
+   "time": "2026-12-26T00:00:32+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+   "desc": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+   "link": "https://www.bbc.com/news/articles/cmgll2pn877eo",
+   "time": "2026-12-26T00:00:29+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+   "desc": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+   "link": "https://www.bbc.com/news/articles/cw0k66dg5dn3o",
+   "time": "2026-12-26T00:00:17+00:00",
+   "cat": "world",
+   "top": true
+  },
   {
    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
    "desc": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
    "link": "https://www.bbc.com/news/articles/ck055pjm7gyno",
    "time": "2026-12-25T21:15:05+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-   "desc": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-   "link": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
-   "time": "2026-12-25T21:14:34+00:00",
    "cat": "world",
    "top": false
   },
@@ -32,14 +72,6 @@
    "time": "2026-12-25T19:26:38+00:00",
    "cat": "world",
    "top": false
-  },
-  {
-   "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
-   "desc": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
-   "link": "https://www.bbc.com/news/videos/c5zjjde47nwno",
-   "time": "2026-12-25T19:25:43+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "UK sees one of its mildest Christmas Days on record",
@@ -111,15 +143,7 @@
    "link": "https://www.bbc.com/news/articles/c9x22ny8pjpno",
    "time": "2026-12-25T14:01:20+00:00",
    "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "desc": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-   "link": "https://www.bbc.com/news/articles/c6eww2r589vzo",
-   "time": "2026-12-25T13:03:48+00:00",
-   "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Man in serious condition after Christmas Eve crash",
@@ -183,7 +207,7 @@
    "link": "https://www.bbc.com/sport/articles/cq0k667pn4lmo",
    "time": "2026-12-25T08:35:33+00:00",
    "cat": "sport",
-   "top": true
+   "top": false
   },
   {
    "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
@@ -194,10 +218,10 @@
    "top": false
   },
   {
-   "title": "What is it like to play sport on Christmas Day?",
-   "desc": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
-   "link": "https://www.bbc.com/sport/articles/cqrmm2m1422jo",
-   "time": "2026-12-25T08:13:50+00:00",
+   "title": "BBC Sport's big cricket quiz of the year",
+   "desc": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
+   "link": "https://www.bbc.com/sport/cricket/articles/cmx22k71ngggo",
+   "time": "2026-12-25T08:25:35+00:00",
    "cat": "sport",
    "top": false
   },
@@ -210,28 +234,12 @@
    "top": false
   },
   {
-   "title": "Owner of 'best beach hut' explains Britain's obsession with them",
-   "desc": "Sebastian Blair, who waited nine years to get his beach hut, calls them a \"quirky, British thing\".",
-   "link": "https://www.bbc.com/news/articles/cm62plg9j85jo",
-   "time": "2026-12-25T05:38:55+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Evicted brothers face first Christmas apart in 55 years",
    "desc": "Darren Marshall says it will feel \"very odd\" not to be in the same house as his brother Steven.",
    "link": "https://www.bbc.com/news/articles/c85y1zp6lgl6o",
    "time": "2026-12-25T05:35:45+00:00",
    "cat": "uk",
    "top": false
-  },
-  {
-   "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-   "desc": "How much attention did you pay to what happened in the world between January and March 2026?",
-   "link": "https://www.bbc.com/news/articles/cqr7gyk4y7r9o",
-   "time": "2026-12-25T01:25:04+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
@@ -558,14 +566,6 @@
    "desc": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
    "link": "https://www.bbc.com/news/articles/cwm22n3r0575o",
    "time": "2026-12-21T20:46:23+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "link": "https://www.bbc.com/news/articles/cqp88nw0nxyyo",
-   "time": "2026-12-21T15:54:41+00:00",
    "cat": "tech",
    "top": false
   },
