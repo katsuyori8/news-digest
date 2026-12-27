@@ -1,13 +1,149 @@
 {
- "updated": "2026-12-27T09:54:35.829762+00:00",
+ "updated": "2026-12-27T16:49:58.610822+00:00",
  "items": [
   {
-   "title": "Man charged with murdering woman on Christmas Day",
-   "desc": "The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.",
-   "link": "https://www.bbc.com/news/articles/ckj00r3050rro",
-   "time": "2026-12-27T09:20:18+00:00",
+   "title": "Two police motorcyclists seriously injured in M40 crash",
+   "desc": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+   "link": "https://www.bbc.com/news/articles/cm4gg7p8y42yo",
+   "time": "2026-12-27T16:41:18+00:00",
    "cat": "uk",
    "top": true
+  },
+  {
+   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+   "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "link": "https://www.bbc.com/news/articles/cw5yy4l24873o",
+   "time": "2026-12-27T16:28:24+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "desc": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "link": "https://www.bbc.com/news/articles/c60rrq5gnxpro",
+   "time": "2026-12-27T16:09:39+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "link": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+   "time": "2026-12-27T16:00:48+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Atkinson keeps England alive in gripping Test",
+   "desc": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+   "link": "https://www.bbc.com/sport/cricket/articles/cm4ggxdxr5rpo",
+   "time": "2026-12-27T15:54:26+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Ruth Jones vows Gavin and Stacey will not return to screens",
+   "desc": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+   "link": "https://www.bbc.com/news/articles/cwd00jjkvlgpo",
+   "time": "2026-12-27T15:45:04+00:00",
+   "cat": "cul",
+   "top": true
+  },
+  {
+   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "link": "https://www.bbc.com/news/articles/cv5yye85lrrro",
+   "time": "2026-12-27T15:37:15+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Man charged with murder of teen stabbed in Eltham",
+   "desc": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
+   "link": "https://www.bbc.com/news/articles/cv8eedpjkle5o",
+   "time": "2026-12-27T15:14:10+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Man in his 30s dies after Christmas Eve house fire",
+   "desc": "Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.",
+   "link": "https://www.bbc.com/news/articles/cqrmm7jl9x4ko",
+   "time": "2026-12-27T14:50:27+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Police seek man as murder inquiry launched",
+   "desc": "Detectives say they are \"keen\" to speak to a man about a fatal stabbing on Christmas Day.",
+   "link": "https://www.bbc.com/news/articles/cmvggl8wzp8zo",
+   "time": "2026-12-27T14:17:59+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "desc": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "link": "https://www.bbc.com/news/articles/c3qjjvvqk0zqo",
+   "time": "2026-12-27T14:00:47+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "desc": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+   "link": "https://www.bbc.com/news/articles/c3y0085rxvlko",
+   "time": "2026-12-27T13:34:38+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "desc": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+   "link": "https://www.bbc.com/news/articles/cmrllk3glgp1o",
+   "time": "2026-12-27T12:01:12+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
+   "desc": "Australia wicketkeeper Alex Carey - playing with a broken finger - takes three catches as his side keep themselves in the third Test of the series against New Zealand.",
+   "link": "https://www.bbc.com/sport/cricket/articles/cqlyy553xed5o",
+   "time": "2026-12-27T11:22:46+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Tribute to man killed when car hit pedestrians",
+   "desc": "Stephen Johnson, who died at the scene in Quinton, \"meant the absolute world to us\", his family says.",
+   "link": "https://www.bbc.com/news/articles/c693387q2124o",
+   "time": "2026-12-27T11:19:02+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
+   "desc": "From World Cups and Lions tours in Australia, to huge Six Nations games at the Aviva Stadium, there is plenty to look forward to in 2027 for Irish Rugby.",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/ck053335mdy9o",
+   "time": "2026-12-27T10:42:51+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+   "desc": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
+   "link": "https://www.bbc.com/news/articles/cvrllk3l9598o",
+   "time": "2026-12-27T10:29:17+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Rare The Hobbit book found in charity shop sells for £5,200",
+   "desc": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+   "link": "https://www.bbc.com/news/articles/c5n44x07mrx8o",
+   "time": "2026-12-27T09:59:54+00:00",
+   "cat": "uk",
+   "top": false
   },
   {
    "title": "Beirut flights to resume after street protests stopped air travel",
@@ -23,7 +159,7 @@
    "link": "https://www.bbc.com/news/articles/c50mmvep8xwzo",
    "time": "2026-12-27T09:13:58+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -34,52 +170,20 @@
    "top": false
   },
   {
-   "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
-   "desc": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-   "link": "https://www.bbc.com/news/videos/cqvgge7yl0x4o",
-   "time": "2026-12-27T07:58:57+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "Deluxe albums are keeping us hooked - for better or worse",
    "desc": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
    "link": "https://www.bbc.com/news/articles/cwkgrr57p8l2o",
    "time": "2026-12-27T07:36:04+00:00",
-   "cat": "world",
+   "cat": "cul",
    "top": true
   },
   {
-   "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-   "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-   "link": "https://www.bbc.com/news/articles/cv5yye85lrrro",
-   "time": "2026-12-27T07:26:19+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
-   "desc": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-   "link": "https://www.bbc.com/news/articles/c5n44x07mrx8o",
-   "time": "2026-12-27T07:25:52+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "'My younger sister can win PDC World Championship'",
-   "desc": "Taylor Greaves, a talented darts player in his own right, believes sister Beau can go all the way.",
-   "link": "https://www.bbc.com/news/articles/cqlyyvwj8kl2o",
-   "time": "2026-12-27T07:19:22+00:00",
+   "title": "Darts ace, 13, 'buzzing' after skills land him share of £10k prize",
+   "desc": "Kian hit a 170 checkout in a £10,000 Big Fish comp but then was told he was not eligible to enter.",
+   "link": "https://www.bbc.com/news/articles/cwddd7vq50l4o",
+   "time": "2026-12-27T07:25:00+00:00",
    "cat": "uk",
    "top": false
-  },
-  {
-   "title": "Hezbollah's top military commander killed in Israeli air strike",
-   "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "link": "https://www.bbc.com/news/articles/cw5yy4l24873o",
-   "time": "2026-12-27T06:48:17+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Can putting away digital screens make for a happier life?",
@@ -114,8 +218,8 @@
    "top": true
   },
   {
-   "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
-   "desc": "How much attention did you pay to what happened in the world over the past seven days?",
+   "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
+   "desc": "How much attention did you pay to what happened in the world between July and September?",
    "link": "https://www.bbc.com/news/articles/cmd773pyq2pyo",
    "time": "2026-12-26T23:51:05+00:00",
    "cat": "world",
@@ -186,35 +290,11 @@
    "top": false
   },
   {
-   "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-   "desc": "How Newcastle and Man City players rated following their Premier League match.",
-   "link": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
-   "time": "2026-12-26T22:00:02+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-   "desc": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-   "link": "https://www.bbc.com/sport/football/articles/cxj00r620qvjo",
-   "time": "2026-12-26T21:16:32+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
    "desc": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
    "link": "https://www.bbc.com/news/articles/cwp883p2qeg5o",
    "time": "2026-12-26T20:45:16+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-   "desc": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-   "link": "https://www.bbc.com/sport/football/articles/c5m22errnkdxo",
-   "time": "2026-12-26T20:21:21+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -230,15 +310,7 @@
    "desc": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
    "link": "https://www.bbc.com/news/articles/cvy00939y8ydo",
    "time": "2026-12-26T18:08:04+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
-   "desc": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
-   "link": "https://www.bbc.com/news/articles/cm79914yllelo",
-   "time": "2026-12-26T16:57:16+00:00",
-   "cat": "uk",
+   "cat": "biz",
    "top": false
   },
   {
@@ -258,43 +330,11 @@
    "top": false
   },
   {
-   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-   "desc": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-   "link": "https://www.bbc.com/news/articles/cqrkk011ggjno",
-   "time": "2026-12-26T16:14:23+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "link": "https://www.bbc.com/news/articles/cm700e9dg8xwo",
-   "time": "2026-12-26T15:19:58+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "US storm continues to disrupt holiday travel",
    "desc": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
    "link": "https://www.bbc.com/news/articles/ck055pjm7gyno",
    "time": "2026-12-26T15:12:08+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Two men die in Christmas Day house fire",
-   "desc": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
-   "link": "https://www.bbc.com/news/articles/cq2eex1y23w4o",
-   "time": "2026-12-26T14:16:51+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Man killed and second in hospital after stabbing",
-   "desc": "A man in his 40s was pronounced dead at a home in Newton Aycliffe at 20:15 GMT on Christmas Day.",
-   "link": "https://www.bbc.com/news/articles/c5zjjdw4yxvzo",
-   "time": "2026-12-26T13:44:38+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -306,43 +346,11 @@
    "top": false
   },
   {
-   "title": "Christmas tree mix-up leads to cannabis arrests",
-   "desc": "Concerned member of public thought Christmas trees were being stolen - but they were cannabis plants.",
-   "link": "https://www.bbc.com/news/articles/cmjwwl8402lzo",
-   "time": "2026-12-26T13:33:20+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-   "desc": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-   "link": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
-   "time": "2026-12-26T13:05:14+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
    "desc": "From keeping labels intact to avoiding online scammers, experts share their tips.",
    "link": "https://www.bbc.com/news/articles/c35y19vlx8vpo",
    "time": "2026-12-26T09:50:53+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Dad and son rescued from beach mud on Christmas Day",
-   "desc": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.",
-   "link": "https://www.bbc.com/news/articles/cm2kkx4k04gko",
-   "time": "2026-12-26T09:29:57+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Japan's defence minister admits failures over soldier's death",
-   "desc": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-   "link": "https://www.bbc.com/news/articles/cwy88y54lv9jo",
-   "time": "2026-12-26T05:10:00+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -538,43 +546,11 @@
    "top": false
   },
   {
-   "title": "Final supermoon of 2026 lights up sky across Scotland",
-   "desc": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
-   "link": "https://www.bbc.com/news/articles/c3zxxrypp5j7o",
-   "time": "2026-12-24T11:02:29+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
-   "desc": "Hospital de Faro thanked the singer's family for the \"gesture of recognition and affection\".",
-   "link": "https://www.bbc.com/news/articles/cjy55lwvqpwyo",
-   "time": "2026-12-24T10:57:27+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "How a small audio drama studio is landing big names",
-   "desc": "Miriam Margolyes, Tom Baker and Alfred Molina are among the stars behind the mic at the Luton studio.",
-   "link": "https://www.bbc.com/news/articles/cmlydqkk7gdko",
-   "time": "2026-12-24T06:46:25+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "desc": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
    "link": "https://www.bbc.com/news/articles/cmn44v8jndqvo",
    "time": "2026-12-24T03:20:17+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Notable deaths 2026",
-   "desc": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-   "link": "https://www.bbc.com/news/articles/cm1j6e1w00pko",
-   "time": "2026-12-24T00:09:06+00:00",
-   "cat": "cul",
    "top": false
   },
   {
@@ -598,7 +574,7 @@
    "desc": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
    "link": "https://www.bbc.com/news/articles/cm200p74pq3eo",
    "time": "2026-12-23T09:57:01+00:00",
-   "cat": "biz",
+   "cat": "tech",
    "top": false
   },
   {
