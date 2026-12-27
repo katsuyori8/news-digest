@@ -1,44 +1,116 @@
 {
- "updated": "2026-12-27T02:44:56.113279+00:00",
+ "updated": "2026-12-27T09:54:35.829762+00:00",
  "items": [
+  {
+   "title": "Man charged with murdering woman on Christmas Day",
+   "desc": "The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.",
+   "link": "https://www.bbc.com/news/articles/ckj00r3050rro",
+   "time": "2026-12-27T09:20:18+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Beirut flights to resume after street protests stopped air travel",
+   "desc": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "link": "https://www.bbc.com/news/articles/c6y44ped40gzo",
+   "time": "2026-12-27T09:18:03+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "link": "https://www.bbc.com/news/articles/c50mmvep8xwzo",
+   "time": "2026-12-27T09:13:58+00:00",
+   "cat": "world",
+   "top": true
+  },
   {
    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
    "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
    "link": "https://www.bbc.com/news/articles/cmn44xd9ndxzo",
-   "time": "2026-12-27T02:07:06+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "link": "https://www.bbc.com/news/articles/c50mmvep8xwzo",
-   "time": "2026-12-27T00:40:13+00:00",
+   "time": "2026-12-27T08:33:11+00:00",
    "cat": "world",
    "top": false
   },
   {
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "link": "https://www.bbc.com/news/articles/cw5yy4l24873o",
-   "time": "2026-12-27T00:38:41+00:00",
+   "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+   "desc": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+   "link": "https://www.bbc.com/news/videos/cqvgge7yl0x4o",
+   "time": "2026-12-27T07:58:57+00:00",
    "cat": "world",
    "top": true
   },
   {
-   "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
-   "desc": "A first look at what is dominating Sunday's front page headlines.",
-   "link": "https://www.bbc.com/news/articles/c6x22ywwq58eo",
-   "time": "2026-12-27T00:30:37+00:00",
+   "title": "Deluxe albums are keeping us hooked - for better or worse",
+   "desc": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
+   "link": "https://www.bbc.com/news/articles/cwkgrr57p8l2o",
+   "time": "2026-12-27T07:36:04+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+   "link": "https://www.bbc.com/news/articles/cv5yye85lrrro",
+   "time": "2026-12-27T07:26:19+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
+   "desc": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+   "link": "https://www.bbc.com/news/articles/c5n44x07mrx8o",
+   "time": "2026-12-27T07:25:52+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "'My younger sister can win PDC World Championship'",
+   "desc": "Taylor Greaves, a talented darts player in his own right, believes sister Beau can go all the way.",
+   "link": "https://www.bbc.com/news/articles/cqlyyvwj8kl2o",
+   "time": "2026-12-27T07:19:22+00:00",
    "cat": "uk",
    "top": false
   },
   {
-   "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-   "desc": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-   "link": "https://www.bbc.com/news/articles/c98rrdk7p86yo",
-   "time": "2026-12-27T00:03:03+00:00",
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
+   "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "link": "https://www.bbc.com/news/articles/cw5yy4l24873o",
+   "time": "2026-12-27T06:48:17+00:00",
    "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Can putting away digital screens make for a happier life?",
+   "desc": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+   "link": "https://www.bbc.com/news/articles/cvlyjy0g99jxo",
+   "time": "2026-12-27T06:38:24+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "'She's world class' - Greaves' stock continues to rise",
+   "desc": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+   "link": "https://www.bbc.com/sport/darts/articles/c8lyywrkxzz3o",
+   "time": "2026-12-27T06:23:46+00:00",
+   "cat": "sport",
+   "top": true
+  },
+  {
+   "title": "The basketball player who has a whole tribe watching him",
+   "desc": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+   "link": "https://www.bbc.com/sport/basketball/articles/cq8e0erdlez2o",
+   "time": "2026-12-27T06:16:51+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "England faces more water restrictions this summer unless heavy rain falls",
+   "desc": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+   "link": "https://www.bbc.com/news/articles/cmwyy8yg24pxo",
+   "time": "2026-12-27T05:08:33+00:00",
+   "cat": "uk",
    "top": true
   },
   {
@@ -58,20 +130,12 @@
    "top": false
   },
   {
-   "title": "Korean food is having a global moment - but is struggling at home",
+   "title": "Korean food is having a global moment but is struggling at home",
    "desc": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
    "link": "https://www.bbc.com/news/articles/ck987736p3v4o",
    "time": "2026-12-26T23:05:52+00:00",
    "cat": "world",
    "top": true
-  },
-  {
-   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-   "desc": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "link": "https://www.bbc.com/news/articles/c6y44ped40gzo",
-   "time": "2026-12-26T23:03:13+00:00",
-   "cat": "world",
-   "top": false
   },
   {
    "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
@@ -94,14 +158,6 @@
    "desc": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
    "link": "https://www.bbc.com/sport/football/videos/c8p3vlllnx72o",
    "time": "2026-12-26T22:37:25+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
-   "desc": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
-   "link": "https://www.bbc.com/sport/football/videos/c68x077789pro",
-   "time": "2026-12-26T22:37:20+00:00",
    "cat": "sport",
    "top": false
   },
@@ -154,18 +210,10 @@
    "top": false
   },
   {
-   "title": "Heavy rain and strong winds sweep in on Boxing Day",
-   "desc": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
-   "link": "https://www.bbc.com/weather/articles/cq1kkelz982mo",
-   "time": "2026-12-26T20:38:06+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-   "desc": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-   "link": "https://www.bbc.com/sport/football/articles/cm7886yxy2qpo",
-   "time": "2026-12-26T19:34:43+00:00",
+   "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+   "desc": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+   "link": "https://www.bbc.com/sport/football/articles/c5m22errnkdxo",
+   "time": "2026-12-26T20:21:21+00:00",
    "cat": "sport",
    "top": false
   },
@@ -199,7 +247,7 @@
    "link": "https://www.bbc.com/news/articles/cmq55l7xl5qpo",
    "time": "2026-12-26T16:48:08+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
@@ -207,7 +255,7 @@
    "link": "https://www.bbc.com/news/articles/cm3ee3xqj5l3o",
    "time": "2026-12-26T16:34:51+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
@@ -215,14 +263,6 @@
    "link": "https://www.bbc.com/news/articles/cqrkk011ggjno",
    "time": "2026-12-26T16:14:23+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Bavuma battles before England dismiss South Africa for 247",
-   "desc": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-   "link": "https://www.bbc.com/sport/cricket/articles/cqkgg1wm9ry3o",
-   "time": "2026-12-26T16:04:16+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -263,7 +303,7 @@
    "link": "https://www.bbc.com/news/articles/cj4ggx43ek5po",
    "time": "2026-12-26T13:35:20+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Christmas tree mix-up leads to cannabis arrests",
@@ -274,26 +314,10 @@
    "top": false
   },
   {
-   "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
-   "desc": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
-   "link": "https://www.bbc.com/news/articles/c5wyyxdxrv12o",
-   "time": "2026-12-26T13:18:48+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
    "desc": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "link": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
    "time": "2026-12-26T13:05:14+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-   "desc": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-   "link": "https://www.bbc.com/news/articles/cmy5530nvexxo",
-   "time": "2026-12-26T12:10:29+00:00",
    "cat": "world",
    "top": false
   },
@@ -314,14 +338,6 @@
    "top": false
   },
   {
-   "title": "Man arrested on suspicion of Christmas Day murder",
-   "desc": "The woman was pronounced dead at the scene and a 59-year-old man is being questioned.",
-   "link": "https://www.bbc.com/news/articles/c35yydj582kvo",
-   "time": "2026-12-26T08:08:05+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Japan's defence minister admits failures over soldier's death",
    "desc": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
    "link": "https://www.bbc.com/news/articles/cwy88y54lv9jo",
@@ -335,14 +351,6 @@
    "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
    "time": "2026-12-26T00:15:05+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-   "desc": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-   "link": "https://www.bbc.com/news/articles/c6grrygj2ndwo",
-   "time": "2026-12-26T00:02:20+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -554,27 +562,11 @@
    "top": false
   },
   {
-   "title": "Tracy Beaker star's struggle with perimenopause at 34",
-   "desc": "Dani Harmer says an important lesson has been to have the confidence to advocate for herself.",
-   "link": "https://www.bbc.com/news/articles/c5n4e0ede7ewo",
-   "time": "2026-12-24T06:28:22+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "desc": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
    "link": "https://www.bbc.com/news/articles/cmn44v8jndqvo",
    "time": "2026-12-24T03:20:17+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-   "desc": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-   "link": "https://www.bbc.com/news/articles/c84gg2ew9rdgo",
-   "time": "2026-12-24T02:24:17+00:00",
-   "cat": "sci",
    "top": false
   },
   {
