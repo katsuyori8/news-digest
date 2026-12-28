@@ -1,13 +1,221 @@
 {
- "updated": "2026-12-28T08:46:46.939226+00:00",
+ "updated": "2026-12-28T19:50:57.340215+00:00",
  "items": [
+  {
+   "title": "Monday Night Club",
+   "desc": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+   "link": "https://www.bbc.com/sounds/play/live:bbc_radio_five_live",
+   "time": "2026-12-28T21:00:00+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "McParland hat-trick helps Northampton past Quins",
+   "desc": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/ckpqqlrnwdjgo",
+   "time": "2026-12-28T19:47:10+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "UK 'concerned' after US military strike on Cuba",
+   "desc": "US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\".",
+   "link": "https://www.bbc.com/news/articles/cm1wweylqrpvo",
+   "time": "2026-12-28T19:40:37+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Macron and UN say US strikes on Cuba violated international law",
+   "desc": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
+   "link": "https://www.bbc.com/news/articles/ckeddn7gq3d1o",
+   "time": "2026-12-28T19:39:18+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+   "desc": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+   "link": "https://www.bbc.com/sport/football/articles/c6jrr8v1y9e5o",
+   "time": "2026-12-28T19:25:37+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Stokesian Sonny shows he can handle the heat",
+   "desc": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+   "link": "https://www.bbc.com/sport/cricket/articles/c61kkmd94lmmo",
+   "time": "2026-12-28T19:06:37+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "British couple in Iran sign letter appealing for help",
+   "desc": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
+   "link": "https://www.bbc.com/news/articles/c63ee1yv4gy0o",
+   "time": "2026-12-28T18:24:06+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "desc": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+   "link": "https://www.bbc.com/news/articles/c3lyyerrvewqo",
+   "time": "2026-12-28T18:15:46+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+   "desc": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+   "link": "https://www.bbc.com/sport/football/articles/c8kggyk2q14do",
+   "time": "2026-12-28T17:40:29+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+   "desc": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+   "link": "https://www.bbc.com/news/articles/ckn88ye6e4v5o",
+   "time": "2026-12-28T16:53:59+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "What we know so far about US attack on Cuba",
+   "desc": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "link": "https://www.bbc.com/news/articles/ckz66p2x3lzeo",
+   "time": "2026-12-28T16:36:02+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Horner in the running to be Ferrari team boss",
+   "desc": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+   "link": "https://www.bbc.com/sport/formula1/articles/cqd00j2734pxo",
+   "time": "2026-12-28T16:25:32+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Anderson through but Self's dream run ends",
+   "desc": "Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.",
+   "link": "https://www.bbc.com/sport/darts/articles/crwyywd0p0d7o",
+   "time": "2026-12-28T16:22:33+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+   "desc": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+   "link": "https://www.bbc.com/sport/football/articles/c6700jl72718o",
+   "time": "2026-12-28T16:21:26+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Brilliant Bedingham leaves England needing history",
+   "desc": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+   "link": "https://www.bbc.com/sport/cricket/articles/cqx22p5z2161o",
+   "time": "2026-12-28T16:06:35+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Paul considering retirement after defeat by Doumbe",
+   "desc": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
+   "link": "https://www.bbc.com/sport/boxing/articles/cv0llzdjnlz5o",
+   "time": "2026-12-28T16:05:27+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Sunderland great Kerr dies aged 79",
+   "desc": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+   "link": "https://www.bbc.com/sport/football/articles/c3j448758708o",
+   "time": "2026-12-28T15:41:22+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+   "desc": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+   "link": "https://www.bbc.com/news/articles/c6702ldj0r45o",
+   "time": "2026-12-28T14:56:00+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "'Fireball' meteor shower to end the year and start 2027",
+   "desc": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+   "link": "https://www.bbc.com/weather/articles/cmewvj7g5k0xo",
+   "time": "2026-12-28T14:16:14+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Man in court accused of Christmas Day murder",
+   "desc": "Philip Quinn appears in court charged with the murder of a 41-year-old woman in Hartlepool.",
+   "link": "https://www.bbc.com/news/articles/cr3ee1q3xpkjo",
+   "time": "2026-12-28T13:59:20+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Man accused of teen's murder appears in court",
+   "desc": "Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.",
+   "link": "https://www.bbc.com/news/articles/c94gg365ge5eo",
+   "time": "2026-12-28T12:02:11+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "The athlete who made history 11 seconds too late",
+   "desc": "Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.",
+   "link": "https://www.bbc.com/sport/athletics/articles/cr868d6wg9w3o",
+   "time": "2026-12-28T11:14:28+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "desc": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+   "link": "https://www.bbc.com/news/articles/cm755z9y31plo",
+   "time": "2026-12-28T10:58:53+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "desc": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "link": "https://www.bbc.com/news/articles/cj5y1z6kzzxro",
+   "time": "2026-12-28T09:25:52+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+   "desc": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+   "link": "https://www.bbc.com/news/articles/ckgee7gjp3j9o",
+   "time": "2026-12-28T09:09:15+00:00",
+   "cat": "uk",
+   "top": true
+  },
   {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "link": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
    "time": "2026-12-28T08:29:23+00:00",
    "cat": "world",
-   "top": true
+   "top": false
+  },
+  {
+   "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+   "desc": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+   "link": "https://www.bbc.com/news/articles/cqrmm2492pgeo",
+   "time": "2026-12-28T07:33:01+00:00",
+   "cat": "uk",
+   "top": false
   },
   {
    "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
@@ -26,43 +234,11 @@
    "top": false
   },
   {
-   "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
-   "desc": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
-   "link": "https://www.bbc.com/sport/american-football/articles/cmlyyexgynqpo",
-   "time": "2026-12-28T07:15:18+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Who am I? Plus today's other quizzes",
-   "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "link": "https://www.bbc.com/sport/football/articles/cjg44z9q4qw5o",
-   "time": "2026-12-28T06:38:24+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-   "desc": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
-   "link": "https://www.bbc.com/news/articles/ckgee7gjp3j9o",
-   "time": "2026-12-28T05:25:21+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
    "title": "Public sector workers can't afford pay cuts - TUC",
    "desc": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
    "link": "https://www.bbc.com/news/articles/c9n77mk86jr7o",
    "time": "2026-12-28T04:29:56+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-   "desc": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
-   "link": "https://www.bbc.com/news/articles/c6702ldj0r45o",
-   "time": "2026-12-28T03:49:15+00:00",
-   "cat": "world",
    "top": true
   },
   {
@@ -87,15 +263,7 @@
    "link": "https://www.bbc.com/news/articles/cw2447qzr0vro",
    "time": "2026-12-28T03:10:33+00:00",
    "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
-   "desc": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
-   "link": "https://www.bbc.com/news/articles/cjx2rrpgpxgro",
-   "time": "2026-12-28T02:36:18+00:00",
-   "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
@@ -103,14 +271,6 @@
    "link": "https://www.bbc.com/news/articles/c3n0019vj08do",
    "time": "2026-12-28T01:13:42+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "You don't need a receipt - your rights to return Christmas presents",
-   "desc": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-   "link": "https://www.bbc.com/news/articles/cj5y1z6kzzxro",
-   "time": "2026-12-28T00:45:30+00:00",
-   "cat": "biz",
    "top": false
   },
   {
@@ -122,27 +282,11 @@
    "top": false
   },
   {
-   "title": "Who has made Troy's Premier League team of the week?",
-   "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "link": "https://www.bbc.com/sport/football/articles/c9kggrzydz8ko",
-   "time": "2026-12-27T23:56:04+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Greaves makes history with win to reach last 16",
    "desc": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
    "link": "https://www.bbc.com/sport/darts/articles/cvj665rwz70wo",
    "time": "2026-12-27T23:45:03+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-   "desc": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-   "link": "https://www.bbc.com/sport/football/articles/ck86634eg437o",
-   "time": "2026-12-27T23:21:56+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -151,7 +295,7 @@
    "link": "https://www.bbc.com/news/articles/cx2447z85m8do",
    "time": "2026-12-27T23:05:52+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -159,14 +303,6 @@
    "link": "https://www.bbc.com/news/articles/cq788x74yjz2o",
    "time": "2026-12-27T22:37:54+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Woods wants to play majors in 2027 after 'long journey'",
-   "desc": "Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his \"long journey\" back to the sport's elite level.",
-   "link": "https://www.bbc.com/sport/golf/articles/c6wyy7rp4x9yo",
-   "time": "2026-12-27T22:11:59+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -186,74 +322,10 @@
    "top": false
   },
   {
-   "title": "Disasi header earns Palace deserved draw against Arsenal",
-   "desc": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-   "link": "https://www.bbc.com/sport/football/videos/c3n0lwww9nkno",
-   "time": "2026-12-27T21:32:28+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Rashford scores stunner as Man Utd beat Forest",
-   "desc": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-   "link": "https://www.bbc.com/sport/football/videos/cr3wg3339eeyo",
-   "time": "2026-12-27T21:32:23+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-   "desc": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-   "link": "https://www.bbc.com/sport/football/videos/cm5y1777qqrpo",
-   "time": "2026-12-27T21:32:14+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-   "desc": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-   "link": "https://www.bbc.com/sport/football/articles/cqn44m149vjro",
-   "time": "2026-12-27T21:11:37+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Tigers ransack Bath to storm back to top of Prem",
-   "desc": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
-   "link": "https://www.bbc.com/sport/rugby-union/articles/c6x2e9emj5deo",
-   "time": "2026-12-27T20:27:08+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Tributes to men killed in Christmas Day house fire",
-   "desc": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
-   "link": "https://www.bbc.com/news/articles/c68005drrme8o",
-   "time": "2026-12-27T19:27:49+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "desc": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
    "link": "https://www.bbc.com/news/articles/c3qjjvvqk0zqo",
    "time": "2026-12-27T19:16:26+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-   "desc": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-   "link": "https://www.bbc.com/news/videos/cm700qxlwqylo",
-   "time": "2026-12-27T19:07:14+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-   "desc": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
-   "link": "https://www.bbc.com/news/articles/cm2kk5qw33g9o",
-   "time": "2026-12-27T18:22:24+00:00",
    "cat": "uk",
    "top": false
   },
@@ -263,14 +335,6 @@
    "link": "https://www.bbc.com/news/articles/c5n44x07mrx8o",
    "time": "2026-12-27T18:01:34+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Man arrested in Christmas Day murder investigation",
-   "desc": "Police are investigating after a man in his 40s was found dead in Newton Aycliffe on Friday.",
-   "link": "https://www.bbc.com/news/articles/cmvggl8wzp8zo",
-   "time": "2026-12-27T17:57:39+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -294,15 +358,7 @@
    "desc": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
    "link": "https://www.bbc.com/news/articles/cwd00jjkvlgpo",
    "time": "2026-12-27T15:45:04+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Man charged with murder of teen stabbed in Eltham",
-   "desc": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
-   "link": "https://www.bbc.com/news/articles/cv8eedpjkle5o",
-   "time": "2026-12-27T15:14:10+00:00",
-   "cat": "uk",
+   "cat": "cul",
    "top": false
   },
   {
@@ -310,14 +366,6 @@
    "desc": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
    "link": "https://www.bbc.com/news/articles/c3y0085rxvlko",
    "time": "2026-12-27T13:34:38+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-   "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "link": "https://www.bbc.com/news/articles/c50mmvep8xwzo",
-   "time": "2026-12-27T09:13:58+00:00",
    "cat": "world",
    "top": false
   },
@@ -450,14 +498,6 @@
    "top": false
   },
   {
-   "title": "Australia v New Zealand - third Test scorecard",
-   "desc": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
-   "link": "https://www.bbc.com/sport/cricket/scorecard/e-237191",
-   "time": "2026-12-25T00:00:00+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "DR Congo floods kill at least 115 in Kinshasa",
    "desc": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
    "link": "https://www.bbc.com/news/articles/cmx22n1ekdz3o",
@@ -535,14 +575,6 @@
    "link": "https://www.bbc.com/news/articles/crpddvjpyx50o",
    "time": "2026-12-24T15:28:06+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-   "desc": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-   "link": "https://www.bbc.com/news/articles/ckgjj77x61neo",
-   "time": "2026-12-24T14:53:43+00:00",
-   "cat": "sci",
    "top": false
   },
   {
