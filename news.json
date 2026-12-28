@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-28T01:29:39.850621+00:00",
+ "updated": "2026-12-28T08:46:46.939226+00:00",
  "items": [
+  {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "link": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+   "time": "2026-12-28T08:29:23+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
+   "desc": "Meg Draper was 18 when she died from meningitis while at university in October 2025.",
+   "link": "https://www.bbc.com/news/articles/ckzd9dpdq9y6o",
+   "time": "2026-12-28T07:20:50+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "desc": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+   "link": "https://www.bbc.com/news/articles/cv5yyewknr3go",
+   "time": "2026-12-28T07:15:27+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+   "desc": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+   "link": "https://www.bbc.com/sport/american-football/articles/cmlyyexgynqpo",
+   "time": "2026-12-28T07:15:18+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Who am I? Plus today's other quizzes",
+   "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "link": "https://www.bbc.com/sport/football/articles/cjg44z9q4qw5o",
+   "time": "2026-12-28T06:38:24+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+   "desc": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+   "link": "https://www.bbc.com/news/articles/ckgee7gjp3j9o",
+   "time": "2026-12-28T05:25:21+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Public sector workers can't afford pay cuts - TUC",
+   "desc": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+   "link": "https://www.bbc.com/news/articles/c9n77mk86jr7o",
+   "time": "2026-12-28T04:29:56+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+   "desc": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+   "link": "https://www.bbc.com/news/articles/c6702ldj0r45o",
+   "time": "2026-12-28T03:49:15+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "link": "https://www.bbc.com/news/articles/c6wyy9080x2mo",
+   "time": "2026-12-28T03:37:58+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Colder air to return to UK this week with chances for snow",
+   "desc": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
+   "link": "https://www.bbc.com/weather/articles/cm788w68y0vdo",
+   "time": "2026-12-28T03:12:53+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "link": "https://www.bbc.com/news/articles/cw2447qzr0vro",
+   "time": "2026-12-28T03:10:33+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+   "desc": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
+   "link": "https://www.bbc.com/news/articles/cjx2rrpgpxgro",
+   "time": "2026-12-28T02:36:18+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "desc": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+   "link": "https://www.bbc.com/news/articles/c3n0019vj08do",
+   "time": "2026-12-28T01:13:42+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "You don't need a receipt - your rights to return Christmas presents",
+   "desc": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "link": "https://www.bbc.com/news/articles/cj5y1z6kzzxro",
+   "time": "2026-12-28T00:45:30+00:00",
+   "cat": "biz",
+   "top": false
+  },
   {
    "title": "Indian courts have more than 50 million pending cases - can AI help?",
    "desc": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
@@ -34,14 +146,6 @@
    "top": false
   },
   {
-   "title": "How Rashford gave Man Utd something different in number nine role",
-   "desc": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-   "link": "https://www.bbc.com/sport/football/videos/cmn00ygz8y07o",
-   "time": "2026-12-27T23:21:05+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
    "desc": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
    "link": "https://www.bbc.com/news/articles/cx2447z85m8do",
@@ -50,36 +154,12 @@
    "top": true
   },
   {
-   "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-   "desc": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-   "link": "https://www.bbc.com/sport/football/articles/cqrkkej1kjmro",
-   "time": "2026-12-27T23:01:46+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Should Arsenal's goal have been ruled out for handball?",
-   "desc": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
-   "link": "https://www.bbc.com/sport/football/videos/cq233n1l1j0zo",
-   "time": "2026-12-27T23:01:18+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "desc": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-   "link": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-   "time": "2026-12-27T22:57:46+00:00",
-   "cat": "biz",
-   "top": true
-  },
-  {
    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
    "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
    "link": "https://www.bbc.com/news/articles/cq788x74yjz2o",
    "time": "2026-12-27T22:37:54+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Woods wants to play majors in 2027 after 'long journey'",
@@ -102,16 +182,8 @@
    "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
    "link": "https://www.bbc.com/news/articles/cv5yye85lrrro",
    "time": "2026-12-27T21:55:31+00:00",
-   "cat": "world",
+   "cat": "cul",
    "top": false
-  },
-  {
-   "title": "Trump says he plans to ban US cash transfers to Somalia",
-   "desc": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
-   "link": "https://www.bbc.com/news/articles/cqm223kp3py8o",
-   "time": "2026-12-27T21:44:15+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Disasi header earns Palace deserved draw against Arsenal",
@@ -138,14 +210,6 @@
    "top": false
   },
   {
-   "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-   "desc": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-   "link": "https://www.bbc.com/sport/football/articles/cwm221j3nvvjo",
-   "time": "2026-12-27T21:32:06+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
    "desc": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
    "link": "https://www.bbc.com/sport/football/articles/cqn44m149vjro",
@@ -154,19 +218,11 @@
    "top": false
   },
   {
-   "title": "Serbia's student-led movement declares victory in presidential election",
-   "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "link": "https://www.bbc.com/news/articles/cw2447qzr0vro",
-   "time": "2026-12-27T21:08:48+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Two police motorcyclists seriously injured in M40 crash",
-   "desc": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
-   "link": "https://www.bbc.com/news/articles/cm4gg7p8y42yo",
-   "time": "2026-12-27T19:55:12+00:00",
-   "cat": "uk",
+   "title": "Tigers ransack Bath to storm back to top of Prem",
+   "desc": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/c6x2e9emj5deo",
+   "time": "2026-12-27T20:27:08+00:00",
+   "cat": "sport",
    "top": false
   },
   {
@@ -183,7 +239,7 @@
    "link": "https://www.bbc.com/news/articles/c3qjjvvqk0zqo",
    "time": "2026-12-27T19:16:26+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -202,11 +258,11 @@
    "top": false
   },
   {
-   "title": "Rare The Hobbit book found in charity shop sells for £5,200",
+   "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
    "desc": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
    "link": "https://www.bbc.com/news/articles/c5n44x07mrx8o",
    "time": "2026-12-27T18:01:34+00:00",
-   "cat": "uk",
+   "cat": "cul",
    "top": false
   },
   {
@@ -223,7 +279,7 @@
    "link": "https://www.bbc.com/news/articles/cw5yy4l24873o",
    "time": "2026-12-27T17:51:10+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Historic Paris BHV department store closes after 170 years",
@@ -239,7 +295,7 @@
    "link": "https://www.bbc.com/news/articles/cwd00jjkvlgpo",
    "time": "2026-12-27T15:45:04+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Man charged with murder of teen stabbed in Eltham",
@@ -254,38 +310,6 @@
    "desc": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
    "link": "https://www.bbc.com/news/articles/c3y0085rxvlko",
    "time": "2026-12-27T13:34:38+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "desc": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-   "link": "https://www.bbc.com/news/articles/cmrllk3glgp1o",
-   "time": "2026-12-27T12:01:12+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
-   "desc": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
-   "link": "https://www.bbc.com/news/articles/cvrllk3l9598o",
-   "time": "2026-12-27T10:29:17+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Man charged with murdering woman on Christmas Day",
-   "desc": "The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.",
-   "link": "https://www.bbc.com/news/articles/ckj00r3050rro",
-   "time": "2026-12-27T09:20:18+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Beirut flights to resume after street protests stopped air travel",
-   "desc": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "link": "https://www.bbc.com/news/articles/c6y44ped40gzo",
-   "time": "2026-12-27T09:18:03+00:00",
    "cat": "world",
    "top": false
   },
@@ -327,22 +351,6 @@
    "link": "https://www.bbc.com/news/articles/cvlyjy0g99jxo",
    "time": "2026-12-27T06:38:24+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "desc": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-   "link": "https://www.bbc.com/news/articles/cwp883p2qeg5o",
-   "time": "2026-12-26T20:45:16+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "desc": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "link": "https://www.bbc.com/news/articles/crz99gl7dpdzo",
-   "time": "2026-12-26T19:03:59+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -442,6 +450,14 @@
    "top": false
   },
   {
+   "title": "Australia v New Zealand - third Test scorecard",
+   "desc": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
+   "link": "https://www.bbc.com/sport/cricket/scorecard/e-237191",
+   "time": "2026-12-25T00:00:00+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
    "title": "DR Congo floods kill at least 115 in Kinshasa",
    "desc": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
    "link": "https://www.bbc.com/news/articles/cmx22n1ekdz3o",
@@ -530,14 +546,6 @@
    "top": false
   },
   {
-   "title": "US and China agree to extend trade truce by six months",
-   "desc": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "link": "https://www.bbc.com/news/articles/cwr55m6j35r9o",
-   "time": "2026-12-24T14:25:11+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
    "desc": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "link": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
@@ -558,14 +566,6 @@
    "desc": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
    "link": "https://www.bbc.com/news/articles/cmn44v8jndqvo",
    "time": "2026-12-24T03:20:17+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Pet owners given more information on vet costs as reforms kick in",
-   "desc": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-   "link": "https://www.bbc.com/news/articles/c6p33w0xkvw1o",
-   "time": "2026-12-23T15:14:00+00:00",
    "cat": "biz",
    "top": false
   },
@@ -614,14 +614,6 @@
    "desc": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
    "link": "https://www.bbc.com/news/articles/c6y88941pj2vo",
    "time": "2026-12-22T02:55:57+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "link": "https://www.bbc.com/news/articles/ckqxxjdl92l7o",
-   "time": "2026-12-21T22:46:57+00:00",
    "cat": "tech",
    "top": false
   }
