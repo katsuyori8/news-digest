@@ -1,12 +1,108 @@
 {
- "updated": "2026-12-28T19:50:57.340215+00:00",
+ "updated": "2026-12-29T02:49:36.746364+00:00",
  "items": [
   {
-   "title": "Monday Night Club",
-   "desc": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
-   "link": "https://www.bbc.com/sounds/play/live:bbc_radio_five_live",
-   "time": "2026-12-28T21:00:00+00:00",
+   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "desc": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+   "link": "https://www.bbc.com/news/articles/cm8e00xw37lno",
+   "time": "2026-12-29T01:44:59+00:00",
+   "cat": "tech",
+   "top": false
+  },
+  {
+   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "desc": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+   "link": "https://www.bbc.com/news/articles/c68jj8vmkvpko",
+   "time": "2026-12-29T00:02:30+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Second seed Van Veen out after superb Gurney comeback",
+   "desc": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+   "link": "https://www.bbc.com/sport/darts/articles/crwyywd0p0d7o",
+   "time": "2026-12-28T23:10:35+00:00",
    "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+   "desc": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\".",
+   "link": "https://www.bbc.com/news/articles/cm1wweylqrpvo",
+   "time": "2026-12-28T21:49:34+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
+   "desc": "Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.",
+   "link": "https://www.bbc.com/news/articles/ck0jxxxdny65o",
+   "time": "2026-12-28T21:34:38+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "desc": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+   "link": "https://www.bbc.com/news/articles/c6d99q3lgje4o",
+   "time": "2026-12-28T21:15:46+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "What we know so far about US attack on Cuba",
+   "desc": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "link": "https://www.bbc.com/news/articles/ckz66p2x3lzeo",
+   "time": "2026-12-28T20:28:25+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+   "desc": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+   "link": "https://www.bbc.com/news/articles/ckn88ye6e4v5o",
+   "time": "2026-12-28T20:14:24+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "desc": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+   "link": "https://www.bbc.com/news/articles/c3lyyerrvewqo",
+   "time": "2026-12-28T20:12:48+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+   "desc": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+   "link": "https://www.bbc.com/sport/football/articles/cmq88kj9pgk3o",
+   "time": "2026-12-28T20:08:37+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Putin admits Russian cruise missile entered Finnish airspace",
+   "desc": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+   "link": "https://www.bbc.com/news/articles/c9m223jg817po",
+   "time": "2026-12-28T20:03:17+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Sir Tony Robinson to join EastEnders for special appearance",
+   "desc": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+   "link": "https://www.bbc.com/news/articles/c65yyv74y2vqo",
+   "time": "2026-12-28T20:00:02+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Former fetish club site could reopen as church",
+   "desc": "Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.",
+   "link": "https://www.bbc.com/news/articles/c6kgg0r1gg5vo",
+   "time": "2026-12-28T19:53:59+00:00",
+   "cat": "uk",
    "top": false
   },
   {
@@ -16,22 +112,6 @@
    "time": "2026-12-28T19:47:10+00:00",
    "cat": "sport",
    "top": false
-  },
-  {
-   "title": "UK 'concerned' after US military strike on Cuba",
-   "desc": "US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\".",
-   "link": "https://www.bbc.com/news/articles/cm1wweylqrpvo",
-   "time": "2026-12-28T19:40:37+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Macron and UN say US strikes on Cuba violated international law",
-   "desc": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
-   "link": "https://www.bbc.com/news/articles/ckeddn7gq3d1o",
-   "time": "2026-12-28T19:39:18+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "Everton owners at heart of crisis - but Moyes must also take blame",
@@ -55,14 +135,6 @@
    "link": "https://www.bbc.com/news/articles/c63ee1yv4gy0o",
    "time": "2026-12-28T18:24:06+00:00",
    "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-   "desc": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
-   "link": "https://www.bbc.com/news/articles/c3lyyerrvewqo",
-   "time": "2026-12-28T18:15:46+00:00",
-   "cat": "world",
    "top": true
   },
   {
@@ -74,34 +146,10 @@
    "top": false
   },
   {
-   "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-   "desc": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
-   "link": "https://www.bbc.com/news/articles/ckn88ye6e4v5o",
-   "time": "2026-12-28T16:53:59+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "What we know so far about US attack on Cuba",
-   "desc": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "link": "https://www.bbc.com/news/articles/ckz66p2x3lzeo",
-   "time": "2026-12-28T16:36:02+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "Horner in the running to be Ferrari team boss",
    "desc": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
    "link": "https://www.bbc.com/sport/formula1/articles/cqd00j2734pxo",
    "time": "2026-12-28T16:25:32+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Anderson through but Self's dream run ends",
-   "desc": "Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.",
-   "link": "https://www.bbc.com/sport/darts/articles/crwyywd0p0d7o",
-   "time": "2026-12-28T16:22:33+00:00",
    "cat": "sport",
    "top": false
   },
@@ -118,7 +166,7 @@
    "desc": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
    "link": "https://www.bbc.com/sport/cricket/articles/cqx22p5z2161o",
    "time": "2026-12-28T16:06:35+00:00",
-   "cat": "sport",
+   "cat": "uk",
    "top": false
   },
   {
@@ -134,16 +182,16 @@
    "desc": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
    "link": "https://www.bbc.com/sport/football/articles/c3j448758708o",
    "time": "2026-12-28T15:41:22+00:00",
-   "cat": "sport",
+   "cat": "uk",
    "top": false
   },
   {
-   "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-   "desc": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
-   "link": "https://www.bbc.com/news/articles/c6702ldj0r45o",
-   "time": "2026-12-28T14:56:00+00:00",
-   "cat": "world",
-   "top": true
+   "title": "Hibs hit with double stand closure over pyro displays",
+   "desc": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+   "link": "https://www.bbc.com/sport/football/articles/cqkgg05yk2k8o",
+   "time": "2026-12-28T15:30:19+00:00",
+   "cat": "uk",
+   "top": false
   },
   {
    "title": "'Fireball' meteor shower to end the year and start 2027",
@@ -194,14 +242,6 @@
    "top": false
   },
   {
-   "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-   "desc": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
-   "link": "https://www.bbc.com/news/articles/ckgee7gjp3j9o",
-   "time": "2026-12-28T09:09:15+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "link": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
@@ -218,15 +258,7 @@
    "top": false
   },
   {
-   "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
-   "desc": "Meg Draper was 18 when she died from meningitis while at university in October 2025.",
-   "link": "https://www.bbc.com/news/articles/ckzd9dpdq9y6o",
-   "time": "2026-12-28T07:20:50+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Japan executes man who stabbed 19 people in a care home",
+   "title": "Japan executes man who stabbed 19 people to death in a care home",
    "desc": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
    "link": "https://www.bbc.com/news/articles/cv5yyewknr3go",
    "time": "2026-12-28T07:15:27+00:00",
@@ -234,27 +266,11 @@
    "top": false
   },
   {
-   "title": "Public sector workers can't afford pay cuts - TUC",
-   "desc": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
-   "link": "https://www.bbc.com/news/articles/c9n77mk86jr7o",
-   "time": "2026-12-28T04:29:56+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
    "link": "https://www.bbc.com/news/articles/c6wyy9080x2mo",
    "time": "2026-12-28T03:37:58+00:00",
    "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Colder air to return to UK this week with chances for snow",
-   "desc": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
-   "link": "https://www.bbc.com/weather/articles/cm788w68y0vdo",
-   "time": "2026-12-28T03:12:53+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -279,14 +295,6 @@
    "link": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
    "time": "2026-12-28T00:20:31+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Greaves makes history with win to reach last 16",
-   "desc": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-   "link": "https://www.bbc.com/sport/darts/articles/cvj665rwz70wo",
-   "time": "2026-12-27T23:45:03+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -326,7 +334,7 @@
    "desc": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
    "link": "https://www.bbc.com/news/articles/c3qjjvvqk0zqo",
    "time": "2026-12-27T19:16:26+00:00",
-   "cat": "uk",
+   "cat": "biz",
    "top": false
   },
   {
@@ -638,14 +646,6 @@
    "desc": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
    "link": "https://www.bbc.com/news/articles/c6zxxg4n80wvo",
    "time": "2026-12-22T11:56:42+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "desc": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "link": "https://www.bbc.com/news/articles/c6y88941pj2vo",
-   "time": "2026-12-22T02:55:57+00:00",
    "cat": "tech",
    "top": false
   }
