@@ -1,12 +1,140 @@
 {
- "updated": "2026-12-29T18:36:36.253142+00:00",
+ "updated": "2026-12-30T00:12:18.299501+00:00",
  "items": [
   {
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "title": "'Be careful what you wish for' - Moyes warns fans",
+   "desc": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+   "link": "https://www.bbc.com/sport/football/articles/cx2441d42r52o",
+   "time": "2026-12-29T23:54:57+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
    "desc": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
    "link": "https://www.bbc.com/news/articles/cmeqqj05qlj4o",
-   "time": "2026-12-29T18:33:55+00:00",
+   "time": "2026-12-29T23:46:29+00:00",
    "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Cross ends Greaves' dream run as Littler marches on",
+   "desc": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
+   "link": "https://www.bbc.com/sport/darts/articles/c9zrrnp8zl7yo",
+   "time": "2026-12-29T23:45:50+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+   "desc": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+   "link": "https://www.bbc.com/sport/football/articles/cm3vvw70lek6o",
+   "time": "2026-12-29T23:23:18+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+   "desc": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+   "link": "https://www.bbc.com/sport/football/articles/cqrkkn8jzlgpo",
+   "time": "2026-12-29T23:12:26+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Everton left to rue missed chances in goalless draw against Man City",
+   "desc": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
+   "link": "https://www.bbc.com/sport/football/videos/cmx28rrryqqeo",
+   "time": "2026-12-29T22:58:30+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains",
+   "desc": "Rosie Mulligan and Alistair Abbott played the traditional Scottish sport as children - now they're helping to grow the game down south.",
+   "link": "https://www.bbc.com/news/articles/cjx2rvxr6969o",
+   "time": "2026-12-29T22:49:40+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+   "desc": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+   "link": "https://www.bbc.com/sport/football/articles/cw800ygnnkzlo",
+   "time": "2026-12-29T22:32:54+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Arsenal must use 'special talent' Dowman - Arteta",
+   "desc": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+   "link": "https://www.bbc.com/sport/football/articles/cm3vvwn7z75wo",
+   "time": "2026-12-29T22:31:51+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Five star Leeds thrash Hull to move into top four",
+   "desc": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+   "link": "https://www.bbc.com/sport/football/videos/ck879wwwl4gpo",
+   "time": "2026-12-29T22:29:08+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'She's world class' - Greaves' historic run is just the start",
+   "desc": "If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.",
+   "link": "https://www.bbc.com/sport/darts/articles/c8lyywrkxzz3o",
+   "time": "2026-12-29T22:21:16+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+   "desc": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
+   "link": "https://www.bbc.com/news/articles/cm1dd4z990keo",
+   "time": "2026-12-29T22:12:18+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Cyber attacks are a question of 'when, not if', expert warns",
+   "desc": "Businesses must prepare for increasingly sophisticated attacks, an expert says.",
+   "link": "https://www.bbc.com/news/articles/crx277q3d048o",
+   "time": "2026-12-29T21:39:00+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "desc": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+   "link": "https://www.bbc.com/news/articles/crx22gw8891wo",
+   "time": "2026-12-29T21:34:32+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "desc": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "link": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo",
+   "time": "2026-12-29T20:40:58+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+   "desc": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+   "link": "https://www.bbc.com/sport/football/articles/cw2334r01velo",
+   "time": "2026-12-29T20:00:14+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+   "desc": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+   "link": "https://www.bbc.com/sport/cricket/articles/cmy44l71k8ezo",
+   "time": "2026-12-29T19:13:29+00:00",
+   "cat": "sport",
    "top": false
   },
   {
@@ -18,35 +146,19 @@
    "top": false
   },
   {
-   "title": "The Stanley Cup winner hoping to take ice hockey to new heights in Scotland",
-   "desc": "BBC Scotland's Scott Mullen talks to Glasgow Clan head coach Jack Skille before the first of two historic ice hockey matches at the Hydro.",
-   "link": "https://www.bbc.com/sport/ice-hockey/articles/ck055l7j9mm1o",
-   "time": "2026-12-29T18:09:03+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
    "desc": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
    "link": "https://www.bbc.com/news/articles/cm0rrz0pxwe2o",
    "time": "2026-12-29T17:54:00+00:00",
    "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Aluko likely to lead Ipswich in next two games",
-   "desc": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-   "link": "https://www.bbc.com/sport/football/articles/c8lyyzkwv29do",
-   "time": "2026-12-29T17:20:53+00:00",
-   "cat": "sport",
    "top": false
   },
   {
-   "title": "Bunting sends Barney packing as Chisnall wins again",
-   "desc": "Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.",
-   "link": "https://www.bbc.com/sport/darts/articles/c9zrrnp8zl7yo",
-   "time": "2026-12-29T17:03:54+00:00",
-   "cat": "sport",
+   "title": "Billionaire's staff cottages plans branded 'feudal'",
+   "desc": "The plans for Chris Rokos' estate are said to be required for staff who \"need to be available 24/7\".",
+   "link": "https://www.bbc.com/news/articles/cr2kkgql1k2do",
+   "time": "2026-12-29T17:03:23+00:00",
+   "cat": "uk",
    "top": false
   },
   {
@@ -58,11 +170,11 @@
    "top": true
   },
   {
-   "title": "Lossiemouth eases to victory in December Hurdle",
-   "desc": "Lossiemouth retains the December Hurdle title with a comfortable win at the final day of the Leopardstown Christmas Festival.",
-   "link": "https://www.bbc.com/sport/horse-racing/articles/c6n00j917994o",
-   "time": "2026-12-29T16:42:48+00:00",
-   "cat": "sport",
+   "title": "Mum killed at Christmas was kind friend, say family",
+   "desc": "Claire Harvey's family say they are \"heartbroken\" following her death on Christmas Day.",
+   "link": "https://www.bbc.com/news/articles/cv8ee76r02g9o",
+   "time": "2026-12-29T16:19:05+00:00",
+   "cat": "uk",
    "top": false
   },
   {
@@ -72,14 +184,6 @@
    "time": "2026-12-29T16:18:28+00:00",
    "cat": "uk",
    "top": true
-  },
-  {
-   "title": "Mayfair club closed over drugs and spiking fears",
-   "desc": "Dear Darling has its licence suspended following a Met Police investigation.",
-   "link": "https://www.bbc.com/news/articles/cmqlldq25kn4o",
-   "time": "2026-12-29T16:18:10+00:00",
-   "cat": "uk",
-   "top": false
   },
   {
    "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
@@ -106,30 +210,6 @@
    "top": true
   },
   {
-   "title": "Co-op ram-raid gang sentenced for shop attacks",
-   "desc": "More than £50,000 was stolen from different stores between January and March 2025, a court hears.",
-   "link": "https://www.bbc.com/news/articles/cm4gg0k7pkd4o",
-   "time": "2026-12-29T15:14:44+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Extra blankets for patients as hospital heating fails on Christmas Day",
-   "desc": "The health board used portable heaters and provided extra blankets due to issues with the heating system",
-   "link": "https://www.bbc.com/news/articles/cmvgg1pxe84no",
-   "time": "2026-12-29T14:37:26+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Fleming 'learning a lot' from 'different' Brook",
-   "desc": "England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.",
-   "link": "https://www.bbc.com/sport/cricket/articles/cvgll0125xnxo",
-   "time": "2026-12-29T14:35:57+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "One dead and five injured after California Sikh temple shooting",
    "desc": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
    "link": "https://www.bbc.com/news/articles/c63ee4ne5k4wo",
@@ -138,20 +218,12 @@
    "top": false
   },
   {
-   "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
-   "desc": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
-   "link": "https://www.bbc.com/sport/football/articles/c90kkgz05eg3o",
-   "time": "2026-12-29T14:17:07+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
    "desc": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
    "link": "https://www.bbc.com/sport/cricket/articles/cwvgge0d2jvpo",
    "time": "2026-12-29T13:57:24+00:00",
-   "cat": "sport",
-   "top": true
+   "cat": "uk",
+   "top": false
   },
   {
    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
@@ -159,46 +231,6 @@
    "link": "https://www.bbc.com/news/articles/cw200dg3jmzyo",
    "time": "2026-12-29T13:52:30+00:00",
    "cat": "world",
-   "top": false
-  },
-  {
-   "title": "US strike on Havana in maps and images",
-   "desc": "Satellite images showed at least one building had been almost entirely destroyed.",
-   "link": "https://www.bbc.com/news/articles/ckg55yr1yv29o",
-   "time": "2026-12-29T13:34:52+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "England crumble to huge defeat in second Test",
-   "desc": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
-   "link": "https://www.bbc.com/sport/cricket/articles/cq2dd4551l01o",
-   "time": "2026-12-29T13:15:53+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "A collective top-order disappointment - SA-England player ratings",
-   "desc": "Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
-   "link": "https://www.bbc.com/sport/cricket/articles/cjzxxk2y4gx7o",
-   "time": "2026-12-29T13:06:40+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Appeal for women sexually assaulted in Canary Wharf",
-   "desc": "Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.",
-   "link": "https://www.bbc.com/news/articles/cmx22epywlv9o",
-   "time": "2026-12-29T12:49:24+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-   "desc": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-   "link": "https://www.bbc.com/sport/football/articles/c3lyyd8g4v44o",
-   "time": "2026-12-29T11:39:58+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -230,23 +262,7 @@
    "desc": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
    "link": "https://www.bbc.com/news/articles/cxg55y535y61o",
    "time": "2026-12-29T11:00:35+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Konate on Liverpool exit and wanting to become best in the world",
-   "desc": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
-   "link": "https://www.bbc.com/sport/football/articles/c9vggeynkmn2o",
-   "time": "2026-12-29T10:11:39+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Australian rules player Impey dies in boat accident",
-   "desc": "Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.",
-   "link": "https://www.bbc.com/sport/articles/c64gg0rjjzjzo",
-   "time": "2026-12-29T09:48:37+00:00",
-   "cat": "sport",
+   "cat": "cul",
    "top": false
   },
   {
@@ -287,7 +303,7 @@
    "link": "https://www.bbc.com/news/articles/c64gg5nzdd15o",
    "time": "2026-12-29T05:48:49+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
@@ -295,22 +311,6 @@
    "link": "https://www.bbc.com/news/articles/cm3ww8xqgqjlo",
    "time": "2026-12-29T04:56:34+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-   "desc": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
-   "link": "https://www.bbc.com/news/articles/c6kgg9vv94jgo",
-   "time": "2026-12-29T03:21:17+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Special educational needs reform rollout 'patchy', minister says",
-   "desc": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
-   "link": "https://www.bbc.com/news/articles/cqn00l7z008zo",
-   "time": "2026-12-29T03:11:34+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -326,14 +326,6 @@
    "desc": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
    "link": "https://www.bbc.com/news/articles/cwe99ne5gngdo",
    "time": "2026-12-29T01:41:10+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "desc": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-   "link": "https://www.bbc.com/news/articles/c68jj8vmkvpko",
-   "time": "2026-12-29T00:02:30+00:00",
    "cat": "world",
    "top": false
   },
