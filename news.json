@@ -1,19 +1,171 @@
 {
- "updated": "2026-12-30T15:31:20.926144+00:00",
+ "updated": "2026-12-30T21:36:52.031372+00:00",
  "items": [
   {
-   "title": "'We'll see if I come back' - Smith debates future",
-   "desc": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
-   "link": "https://www.bbc.com/sport/cricket/articles/cmdxxq322637o",
-   "time": "2026-12-30T15:16:28+00:00",
+   "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+   "desc": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+   "link": "https://www.bbc.com/news/videos/c8wyy7er7zxdo",
+   "time": "2026-12-30T21:31:57+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "link": "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
+   "time": "2026-12-30T21:03:27+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+   "desc": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+   "link": "https://www.bbc.com/weather/articles/c5744kppl7l8o",
+   "time": "2026-12-30T20:19:05+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+   "desc": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
+   "link": "https://www.bbc.com/sport/football/articles/cm755dweyy73o",
+   "time": "2026-12-30T20:08:01+00:00",
    "cat": "sport",
    "top": false
+  },
+  {
+   "title": "'Giant of Northern Soul' Russ Winstanley dies",
+   "desc": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
+   "link": "https://www.bbc.com/news/articles/cm1dd4z990keo",
+   "time": "2026-12-30T19:39:41+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Loughnane breaks McCoy's record for most winners in a year",
+   "desc": "Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.",
+   "link": "https://www.bbc.com/sport/horse-racing/articles/cr788j5w7g2vo",
+   "time": "2026-12-30T19:30:19+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+   "desc": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+   "link": "https://www.bbc.com/news/articles/cmwy07x8xn96o",
+   "time": "2026-12-30T19:17:46+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+   "desc": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+   "link": "https://www.bbc.com/sport/football/articles/cv2dd4dz25ypo",
+   "time": "2026-12-30T19:11:08+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "desc": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+   "link": "https://www.bbc.com/news/articles/c9gkkg7pr32no",
+   "time": "2026-12-30T18:49:24+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Fifteen taken to hospital after tower block fire",
+   "desc": "Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.",
+   "link": "https://www.bbc.com/news/articles/cvzee13j5lwzo",
+   "time": "2026-12-30T18:40:02+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+   "desc": "Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.",
+   "link": "https://www.bbc.com/news/articles/cm2dd4wnnnpko",
+   "time": "2026-12-30T18:35:33+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+   "desc": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+   "link": "https://www.bbc.com/news/videos/c6233085kvjpo",
+   "time": "2026-12-30T18:33:47+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+   "desc": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+   "link": "https://www.bbc.com/news/articles/cm2kkvd35dldo",
+   "time": "2026-12-30T18:09:22+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "desc": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+   "link": "https://www.bbc.com/news/articles/cwm22x8rrjvgo",
+   "time": "2026-12-30T18:02:06+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+   "desc": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+   "link": "https://www.bbc.com/news/articles/cme33450xl04o",
+   "time": "2026-12-30T17:50:01+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Former deputy head charged with drug trafficking",
+   "desc": "Danielle Fox, 40, was charged as part of an investigation into \"serious organised crime\".",
+   "link": "https://www.bbc.com/news/articles/cwjddx581707o",
+   "time": "2026-12-30T17:16:24+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Ruthless Anderson books spot in 11th quarter-final",
+   "desc": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
+   "link": "https://www.bbc.com/sport/darts/articles/cmkggdg16922o",
+   "time": "2026-12-30T17:08:28+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Bristol City appoint Oxford's Ramsey as head coach",
+   "desc": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
+   "link": "https://www.bbc.com/sport/football/articles/cmx203le9gzqo",
+   "time": "2026-12-30T17:00:58+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Family sentenced for keeping 84 dogs in squalor",
+   "desc": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
+   "link": "https://www.bbc.com/news/articles/c9vg2z41vn68o",
+   "time": "2026-12-30T16:55:03+00:00",
+   "cat": "uk",
+   "top": true
   },
   {
    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
    "desc": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
    "link": "https://www.bbc.com/news/articles/c68jj04n48meo",
-   "time": "2026-12-30T15:10:12+00:00",
+   "time": "2026-12-30T16:27:31+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "desc": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+   "link": "https://www.bbc.com/news/articles/c5y448l1mv9ko",
+   "time": "2026-12-30T16:12:12+00:00",
    "cat": "world",
    "top": true
   },
@@ -21,8 +173,32 @@
    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
    "desc": "The latest attacks have drawn condemnation from countries around the world.",
    "link": "https://www.bbc.com/news/articles/cm3vvwq30vx2o",
-   "time": "2026-12-30T15:01:36+00:00",
+   "time": "2026-12-30T15:35:16+00:00",
    "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Man charged with murder of his mother in south-east London",
+   "desc": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.",
+   "link": "https://www.bbc.com/news/articles/cmlyyj0w9ld4o",
+   "time": "2026-12-30T15:34:27+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "desc": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "link": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+   "time": "2026-12-30T15:32:19+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "'We'll see if I come back' - Smith's uncertain future",
+   "desc": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
+   "link": "https://www.bbc.com/sport/cricket/articles/cmdxxq322637o",
+   "time": "2026-12-30T15:16:28+00:00",
+   "cat": "sport",
    "top": false
   },
   {
@@ -34,15 +210,7 @@
    "top": false
   },
   {
-   "title": "Family sentenced for keeping 84 dogs in squalor",
-   "desc": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
-   "link": "https://www.bbc.com/news/articles/c9vg2z41vn68o",
-   "time": "2026-12-30T13:37:22+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
+   "title": "'Sky is the limit for Beau' - what next for trailblazer Greaves?",
    "desc": "Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.",
    "link": "https://www.bbc.com/sport/darts/articles/cry44l41xyygo",
    "time": "2026-12-30T13:36:29+00:00",
@@ -58,30 +226,6 @@
    "top": false
   },
   {
-   "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-   "desc": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-   "link": "https://www.bbc.com/weather/articles/c5744kppl7l8o",
-   "time": "2026-12-30T13:29:04+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "desc": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "link": "https://www.bbc.com/news/articles/cm4gg0113lwwo",
-   "time": "2026-12-30T13:14:06+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Man charged with murder of his mother in south-east London",
-   "desc": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.",
-   "link": "https://www.bbc.com/news/articles/cmlyyj0w9ld4o",
-   "time": "2026-12-30T13:12:45+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
    "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
    "desc": "Three commandos were on an afternoon hike on Tryfan when they heard a cry of “help”.",
    "link": "https://www.bbc.com/news/articles/cwm22j2y36jyo",
@@ -90,35 +234,11 @@
    "top": false
   },
   {
-   "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-   "desc": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-   "link": "https://www.bbc.com/news/articles/cme33450xl04o",
-   "time": "2026-12-30T13:03:45+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-   "desc": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
-   "link": "https://www.bbc.com/news/videos/cr7443w7kyp7o",
-   "time": "2026-12-30T13:02:34+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "New Dune film to be released in China despite cancellation of premiere",
    "desc": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
    "link": "https://www.bbc.com/news/articles/cvzeede52dldo",
    "time": "2026-12-30T12:51:21+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Deportation review hearing for mother of Henry Nowak killer",
-   "desc": "The review hearing for the mother of Henry Nowak's killer is due next week.",
-   "link": "https://www.bbc.com/news/articles/cm2dd4wnnnpko",
-   "time": "2026-12-30T12:45:14+00:00",
-   "cat": "uk",
+   "cat": "cul",
    "top": false
   },
   {
@@ -151,22 +271,6 @@
    "link": "https://www.bbc.com/news/articles/cm0rrzk28w1ko",
    "time": "2026-12-30T11:56:25+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "Vikings lead thousands in torchlight procession through Edinburgh",
-   "desc": "Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a \"river of fire\" through the city.",
-   "link": "https://www.bbc.com/news/articles/c60rrzk1dlkno",
-   "time": "2026-12-30T11:54:15+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Corsican crime figure shot dead in French Riviera",
-   "desc": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
-   "link": "https://www.bbc.com/news/articles/c64ggenxepklo",
-   "time": "2026-12-30T11:50:23+00:00",
-   "cat": "world",
    "top": false
   },
   {
@@ -206,23 +310,7 @@
    "desc": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
    "link": "https://www.bbc.com/news/articles/cw3dd82971jgo",
    "time": "2026-12-30T10:47:35+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Barra faces empty supermarket shelves into the new year as ferries cancelled",
-   "desc": "Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.",
-   "link": "https://www.bbc.com/news/articles/ckp88y0j2e47o",
-   "time": "2026-12-30T10:47:17+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "McIlroy eyes Masters history in 2027 before home Ryder Cup",
-   "desc": "BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.",
-   "link": "https://www.bbc.com/sport/golf/articles/c63ee1k998ezo",
-   "time": "2026-12-30T10:32:05+00:00",
-   "cat": "sport",
+   "cat": "biz",
    "top": false
   },
   {
@@ -234,28 +322,12 @@
    "top": false
   },
   {
-   "title": "Returning Raducanu confident but expects 'hiccups' after seven months out",
-   "desc": "Emma Raducanu says she feels confident in her body but expects \"hiccups down the road\" as she prepares to return to action after seven months out with injury.",
-   "link": "https://www.bbc.com/sport/tennis/articles/c98rrkzyvv3do",
-   "time": "2026-12-30T09:34:42+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "'Giant of Northern Soul' Russ Winstanley dies",
-   "desc": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
-   "link": "https://www.bbc.com/news/articles/cm1dd4z990keo",
-   "time": "2026-12-30T08:32:08+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "New UK-funded French task force to target small boat crossings from remote spots",
    "desc": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
    "link": "https://www.bbc.com/news/articles/cky887z36686o",
    "time": "2026-12-30T08:27:38+00:00",
    "cat": "uk",
-   "top": true
+   "top": false
   },
   {
    "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
@@ -280,14 +352,6 @@
    "time": "2026-12-30T07:43:30+00:00",
    "cat": "sport",
    "top": false
-  },
-  {
-   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "desc": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-   "link": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo",
-   "time": "2026-12-30T07:34:28+00:00",
-   "cat": "world",
-   "top": true
   },
   {
    "title": "How raising cows taught city school kids about their food",
@@ -351,38 +415,6 @@
    "link": "https://www.bbc.com/news/articles/cw300l7240gdo",
    "time": "2026-12-30T01:03:49+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "'Be careful what you wish for' - Moyes warns Everton fans",
-   "desc": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-   "link": "https://www.bbc.com/sport/football/articles/cx2441d42r52o",
-   "time": "2026-12-29T23:54:57+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Five-star Leeds thrash Hull to move into top four",
-   "desc": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
-   "link": "https://www.bbc.com/sport/football/videos/ck879wwwl4gpo",
-   "time": "2026-12-29T22:29:08+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-   "desc": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-   "link": "https://www.bbc.com/news/articles/crx22gw8891wo",
-   "time": "2026-12-29T21:34:32+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
-   "desc": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
-   "link": "https://www.bbc.com/sport/cricket/articles/cmy44l71k8ezo",
-   "time": "2026-12-29T19:13:29+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -538,14 +570,6 @@
    "top": false
   },
   {
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "desc": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "link": "https://www.bbc.com/news/articles/c35y19vlx8vpo",
-   "time": "2026-12-26T09:50:53+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
    "title": "German voice actors who fear being dubbed out of existence by AI",
    "desc": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
    "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
@@ -559,22 +583,6 @@
    "link": "https://www.bbc.com/news/articles/c9x22ny8pjpno",
    "time": "2026-12-25T14:01:20+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "desc": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-   "link": "https://www.bbc.com/news/videos/cmrlln9283p4o",
-   "time": "2026-12-25T09:14:22+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "desc": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "link": "https://www.bbc.com/news/articles/c6n88g99jy72o",
-   "time": "2026-12-25T01:21:15+00:00",
-   "cat": "sci",
    "top": false
   },
   {
@@ -606,22 +614,6 @@
    "desc": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
    "link": "https://www.bbc.com/news/articles/cm200p74pq3eo",
    "time": "2026-12-23T09:57:01+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Why TV prices are beating inflation",
-   "desc": "When most things are getting more expensive, televisions have become better value. Why is that?",
-   "link": "https://www.bbc.com/news/articles/cw0740mk59ydo",
-   "time": "2026-12-23T00:01:37+00:00",
-   "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-   "desc": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-   "link": "https://www.bbc.com/news/articles/cqvggl7ee3j3o",
-   "time": "2026-12-22T17:21:29+00:00",
    "cat": "tech",
    "top": false
   }
