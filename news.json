@@ -1,21 +1,237 @@
 {
- "updated": "2026-12-31T09:44:28.643046+00:00",
+ "updated": "2026-12-31T17:44:04.404671+00:00",
  "items": [
   {
-   "title": "Teen dies and passengers hurt in car and bus crash",
-   "desc": "Two bus passengers are taken to hospital with serious injuries after the Dudley crash, police say.",
+   "title": "Teen dead and eight hurt after car crashes with bus",
+   "desc": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.",
    "link": "https://www.bbc.com/news/articles/cw4gg93z1dvmo",
-   "time": "2026-12-31T09:34:33+00:00",
+   "time": "2026-12-31T17:18:28+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+   "desc": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+   "link": "https://www.bbc.com/news/articles/cj3vv9nvnk5go",
+   "time": "2026-12-31T17:09:13+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Everton aiming to have new owners by summer 2027",
+   "desc": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+   "link": "https://www.bbc.com/sport/football/articles/c6pwwzjvd2ddo",
+   "time": "2026-12-31T17:01:59+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Wildcats breed in England for first time in a century",
+   "desc": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+   "link": "https://www.bbc.com/news/articles/cmx22y85enewo",
+   "time": "2026-12-31T16:30:59+00:00",
    "cat": "uk",
    "top": false
   },
   {
-   "title": "Dozens feared dead after avalanche buries Kashmir village",
-   "desc": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-   "link": "https://www.bbc.com/news/articles/cwlyy8dexke3o",
-   "time": "2026-12-31T09:34:08+00:00",
+   "title": "Real Madrid agree to sign Gabriel on three-year deal",
+   "desc": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+   "link": "https://www.bbc.com/sport/football/articles/cjy566g6ggvro",
+   "time": "2026-12-31T16:28:02+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Family pay tribute to 'fearless' mother found dead in Dulwich home",
+   "desc": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday.",
+   "link": "https://www.bbc.com/news/articles/cqvggpd251g3o",
+   "time": "2026-12-31T15:45:42+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+   "desc": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+   "link": "https://www.bbc.com/sport/football/articles/cmx22eqvyr2do",
+   "time": "2026-12-31T15:32:45+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Why has the US banned Chinese cars?",
+   "desc": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+   "link": "https://www.bbc.com/news/articles/c6kgxrvmg0m7o",
+   "time": "2026-12-31T15:16:36+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Google Maps waterfall joke got 'a bit out of hand'",
+   "desc": "Google is investigating reviews and photos of the so-called waterfall in Levenshulme.",
+   "link": "https://www.bbc.com/news/articles/c3j44n4r9v7jo",
+   "time": "2026-12-31T15:08:20+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+   "desc": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+   "link": "https://www.bbc.com/news/articles/cm788e8ppjjxo",
+   "time": "2026-12-31T14:57:33+00:00",
+   "cat": "cul",
+   "top": false
+  },
+  {
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "desc": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+   "link": "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
+   "time": "2026-12-31T14:55:56+00:00",
    "cat": "world",
    "top": true
+  },
+  {
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "desc": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+   "link": "https://www.bbc.com/news/articles/cm2kkvd35dldo",
+   "time": "2026-12-31T14:48:18+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Father 'shocked' as childminder who left more than 20 children alone eligible for early release",
+   "desc": "Amanda Mathewson could serve just 15% of her two-year sentence for neglecting children in Dunfermline.",
+   "link": "https://www.bbc.com/news/articles/ckdddergn52do",
+   "time": "2026-12-31T14:07:42+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Farke signs new Leeds deal until 2029",
+   "desc": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+   "link": "https://www.bbc.com/sport/football/articles/cw244qg6n9d2o",
+   "time": "2026-12-31T13:59:50+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+   "link": "https://www.bbc.com/news/articles/cwlyy8dexke3o",
+   "time": "2026-12-31T13:29:33+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+   "desc": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+   "link": "https://www.bbc.com/weather/articles/crvgg8jelg1xo",
+   "time": "2026-12-31T12:34:04+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "desc": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+   "link": "https://www.bbc.com/news/articles/c6zjjnpp0nmko",
+   "time": "2026-12-31T12:33:17+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Crowd cheers as off-duty officer detains suspect",
+   "desc": "Police say the teenager was being chased by a beat officer on a bicycle.",
+   "link": "https://www.bbc.com/news/articles/cky99v47yz55o",
+   "time": "2026-12-31T12:18:39+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "desc": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+   "link": "https://www.bbc.com/news/articles/cvj66889373do",
+   "time": "2026-12-31T12:06:55+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
+   "title": "Arsenal's Dowman signs first professional contract",
+   "desc": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+   "link": "https://www.bbc.com/sport/football/articles/crq55z5j50vjo",
+   "time": "2026-12-31T12:01:21+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Who makes our pundits' Lions women XV?",
+   "desc": "With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/cwrkknyz7ypxo",
+   "time": "2026-12-31T11:55:47+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Yellow weather warning for icy surfaces across NI on NYE",
+   "desc": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
+   "link": "https://www.bbc.com/news/articles/cw622g3z2mggo",
+   "time": "2026-12-31T11:20:21+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "desc": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+   "link": "https://www.bbc.com/news/articles/cxg55q0zp831o",
+   "time": "2026-12-31T11:08:35+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "desc": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "link": "https://www.bbc.com/news/articles/cw0kkx3gdgz4o",
+   "time": "2026-12-31T10:52:37+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+   "desc": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+   "link": "https://www.bbc.com/news/articles/cqx220kzwj7ro",
+   "time": "2026-12-31T10:50:55+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Dropped spinner Lyon in Australia plans for India",
+   "desc": "Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.",
+   "link": "https://www.bbc.com/sport/cricket/articles/c370059vk9r2o",
+   "time": "2026-12-31T10:29:16+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+   "desc": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+   "link": "https://www.bbc.com/news/articles/cm0rrzk28w1ko",
+   "time": "2026-12-31T10:26:02+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "desc": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+   "link": "https://www.bbc.com/news/articles/c39ww88kpjpro",
+   "time": "2026-12-31T10:11:44+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Maguire penalty award at Arsenal was incorrect - panel",
+   "desc": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+   "link": "https://www.bbc.com/sport/football/articles/cjlyyzd6nl5lo",
+   "time": "2026-12-31T10:02:13+00:00",
+   "cat": "sport",
+   "top": false
   },
   {
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
@@ -34,22 +250,6 @@
    "top": false
   },
   {
-   "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
-   "desc": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
-   "link": "https://www.bbc.com/news/articles/cm788e8ppjjxo",
-   "time": "2026-12-31T08:54:54+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
-   "desc": "About 5,000 fireworks will be launched from Edinburgh Castle to celebrate the new year.",
-   "link": "https://www.bbc.com/news/articles/cqkgg8exx9p4o",
-   "time": "2026-12-31T08:46:49+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "desc": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
    "link": "https://www.bbc.com/news/articles/crvgg8qxqn5wo",
@@ -58,19 +258,11 @@
    "top": true
   },
   {
-   "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-   "desc": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "link": "https://www.bbc.com/news/articles/cm0rrzk28w1ko",
-   "time": "2026-12-31T08:27:19+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Bet365 boss gets £276m payout but profits fall",
    "desc": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
    "link": "https://www.bbc.com/news/articles/cw8rrgvepl5zo",
    "time": "2026-12-31T08:11:04+00:00",
-   "cat": "uk",
+   "cat": "biz",
    "top": false
   },
   {
@@ -98,26 +290,10 @@
    "top": false
   },
   {
-   "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-   "desc": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "link": "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
-   "time": "2026-12-31T06:49:42+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "Former Liberia vice-president ordered back to prison over drug charges",
    "desc": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
    "link": "https://www.bbc.com/news/articles/crpddzjznj4yo",
    "time": "2026-12-31T06:48:52+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "desc": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "link": "https://www.bbc.com/news/articles/cw0kkx3gdgz4o",
-   "time": "2026-12-31T06:32:41+00:00",
    "cat": "world",
    "top": false
   },
@@ -130,14 +306,6 @@
    "top": false
   },
   {
-   "title": "'Amazing' marble-like creatures appear on beaches",
-   "desc": "Hundreds of sea gooseberries - usually spotted in the summer - wash up on South Shields beaches.",
-   "link": "https://www.bbc.com/news/articles/ckg55q7ze8vro",
-   "time": "2026-12-31T06:19:49+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
    "desc": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
    "link": "https://www.bbc.com/news/articles/c8933pzyr930o",
@@ -146,27 +314,11 @@
    "top": false
   },
   {
-   "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
-   "desc": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-   "link": "https://www.bbc.com/weather/articles/c5744kppl7l8o",
-   "time": "2026-12-31T04:15:32+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "desc": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-   "link": "https://www.bbc.com/news/articles/cm2kkvd35dldo",
-   "time": "2026-12-31T02:19:56+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
    "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
    "desc": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
    "link": "https://www.bbc.com/news/articles/credqd1jz2lxo",
    "time": "2026-12-31T01:57:48+00:00",
-   "cat": "uk",
+   "cat": "cul",
    "top": false
   },
   {
@@ -178,15 +330,7 @@
    "top": false
   },
   {
-   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "desc": "The latest attacks have drawn condemnation from countries around the world.",
-   "link": "https://www.bbc.com/news/articles/cm3vvwq30vx2o",
-   "time": "2026-12-31T01:16:09+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+   "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
    "desc": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
    "link": "https://www.bbc.com/sport/football/articles/cmp331yd7r5lo",
    "time": "2026-12-31T00:58:09+00:00",
@@ -199,22 +343,6 @@
    "link": "https://www.bbc.com/news/articles/cmkggw51egl3o",
    "time": "2026-12-31T00:10:50+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Who has made Troy's Premier League team of the week?",
-   "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "link": "https://www.bbc.com/sport/football/articles/cmq55wzx0vgyo",
-   "time": "2026-12-31T00:09:06+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Why Man Utd's January agenda hangs on Rashford's future",
-   "desc": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-   "link": "https://www.bbc.com/sport/football/articles/c65yy5xl4k5qo",
-   "time": "2026-12-31T00:08:49+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -223,23 +351,7 @@
    "link": "https://www.bbc.com/news/articles/cwz0kze7zxjmo",
    "time": "2026-12-31T00:07:05+00:00",
    "cat": "biz",
-   "top": true
-  },
-  {
-   "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
-   "desc": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
-   "link": "https://www.bbc.com/sport/football/articles/c8dxxnqx9d0xo",
-   "time": "2026-12-31T00:06:24+00:00",
-   "cat": "sport",
    "top": false
-  },
-  {
-   "title": "The dogs that survived a house of 'horror' and found loving homes",
-   "desc": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.",
-   "link": "https://www.bbc.com/news/articles/c6lyy4qlpq10o",
-   "time": "2026-12-31T00:03:27+00:00",
-   "cat": "uk",
-   "top": true
   },
   {
    "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
@@ -247,54 +359,6 @@
    "link": "https://www.bbc.com/news/articles/cqx22g7npx1go",
    "time": "2026-12-30T23:56:58+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
-   "desc": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
-   "link": "https://www.bbc.com/sport/darts/articles/cmkggdg16922o",
-   "time": "2026-12-30T23:55:49+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-   "desc": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
-   "link": "https://www.bbc.com/sport/football/articles/cx4gg2mj93lvo",
-   "time": "2026-12-30T23:45:38+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Liverpool score five as they fight back to beat 10-man Villa",
-   "desc": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is  sent off in the first half.",
-   "link": "https://www.bbc.com/sport/football/videos/cxlyldde3g24o",
-   "time": "2026-12-30T23:10:31+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Musetti beats Djokovic for £5.7m Six Kings win",
-   "desc": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.7m in the Six Kings Slam exhibition tournament in Riyadh.",
-   "link": "https://www.bbc.com/sport/tennis/articles/cqevvdxd3719o",
-   "time": "2026-12-30T22:49:42+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "'I started a petition as a worried mum' - honours for social media campaigners",
-   "desc": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
-   "link": "https://www.bbc.com/news/articles/c6qxx0z7x84xo",
-   "time": "2026-12-30T22:32:39+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
-   "desc": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
-   "link": "https://www.bbc.com/sport/articles/cre33l4leyvyo",
-   "time": "2026-12-30T22:31:28+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -318,7 +382,7 @@
    "desc": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
    "link": "https://www.bbc.com/news/articles/cwm22x8rrjvgo",
    "time": "2026-12-30T18:02:06+00:00",
-   "cat": "world",
+   "cat": "tech",
    "top": false
   },
   {
@@ -334,14 +398,6 @@
    "desc": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
    "link": "https://www.bbc.com/news/articles/c68jj04n48meo",
    "time": "2026-12-30T16:27:31+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "desc": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-   "link": "https://www.bbc.com/news/articles/c5y448l1mv9ko",
-   "time": "2026-12-30T16:12:12+00:00",
    "cat": "world",
    "top": false
   },
@@ -410,14 +466,6 @@
    "top": false
   },
   {
-   "title": "India's biggest corporate feuds that went public in 2026",
-   "desc": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-   "link": "https://www.bbc.com/news/articles/cqdr11k4ge82o",
-   "time": "2026-12-30T01:40:10+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
    "title": "The end of the world? Why some experts are worried - and others aren't",
    "desc": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
    "link": "https://www.bbc.com/news/articles/cw300l7240gdo",
@@ -450,35 +498,11 @@
    "top": false
   },
   {
-   "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
-   "desc": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
-   "link": "https://www.bbc.com/news/articles/cm3ww8xqgqjlo",
-   "time": "2026-12-29T04:56:34+00:00",
-   "cat": "cul",
-   "top": false
-  },
-  {
    "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
    "desc": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
    "link": "https://www.bbc.com/news/articles/cm8e00xw37lno",
    "time": "2026-12-29T01:44:59+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "'Fireball' meteor shower to end the year and start 2027",
-   "desc": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-   "link": "https://www.bbc.com/weather/articles/cmewvj7g5k0xo",
-   "time": "2026-12-28T14:16:14+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-   "desc": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-   "link": "https://www.bbc.com/news/articles/cj5y1z6kzzxro",
-   "time": "2026-12-28T09:25:52+00:00",
-   "cat": "biz",
    "top": false
   },
   {
@@ -495,14 +519,6 @@
    "link": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
    "time": "2026-12-28T00:20:31+00:00",
    "cat": "tech",
-   "top": false
-  },
-  {
-   "title": "US northeast braces for another powerful winter storm",
-   "desc": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-   "link": "https://www.bbc.com/news/articles/c3x22jev7rpqo",
-   "time": "2026-12-27T22:04:40+00:00",
-   "cat": "sci",
    "top": false
   },
   {
