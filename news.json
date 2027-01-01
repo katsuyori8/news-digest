@@ -1,9 +1,89 @@
 {
- "updated": "2026-12-31T23:14:45.328179+00:00",
+ "updated": "2027-01-01T03:55:33.850188+00:00",
  "items": [
   {
+   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+   "desc": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+   "link": "https://www.bbc.com/news/articles/cw622g1xkmn2o",
+   "time": "2027-01-01T02:52:11+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "desc": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+   "link": "https://www.bbc.com/news/articles/cm2kkvd35dldo",
+   "time": "2027-01-01T02:43:08+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+   "desc": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+   "link": "https://www.bbc.com/news/articles/cxlyyqglyr4jo",
+   "time": "2027-01-01T02:07:11+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "'They only want change' - One Cuban's hope for the future of the island",
+   "desc": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
+   "link": "https://www.bbc.com/news/videos/c6j99epwepd4o",
+   "time": "2027-01-01T02:05:31+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "At least 60 dead after avalanche buries Kashmir village",
+   "desc": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+   "link": "https://www.bbc.com/news/articles/cw0778394981o",
+   "time": "2027-01-01T01:43:18+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+   "desc": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+   "link": "https://www.bbc.com/news/articles/cmwyynz2qyvlo",
+   "time": "2027-01-01T01:08:55+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Stop young people being 'left behind', archbishop to say in new year speech",
+   "desc": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
+   "link": "https://www.bbc.com/news/articles/c6lyywgkd0jjo",
+   "time": "2027-01-01T00:23:20+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Energy bills rise for millions as new price cap kicks in",
+   "desc": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+   "link": "https://www.bbc.com/news/articles/cmlyy8yv9z7yo",
+   "time": "2027-01-01T00:03:35+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Lifelong smoking ban for under-18s starts in UK",
+   "desc": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
+   "link": "https://www.bbc.com/news/articles/cvy0ee88rwpxo",
+   "time": "2027-01-01T00:03:29+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "desc": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "link": "https://www.bbc.com/news/articles/cxr556j571y1o",
+   "time": "2026-12-31T23:49:15+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
    "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-   "desc": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+   "desc": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
    "link": "https://www.bbc.com/news/videos/c3qjj4x7vvjeo",
    "time": "2026-12-31T22:01:34+00:00",
    "cat": "world",
@@ -23,7 +103,7 @@
    "link": "https://www.bbc.com/news/articles/c6d99l5721g3o",
    "time": "2026-12-31T21:46:27+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "'The toughest year for Cubans' - BBC reports from Havana",
@@ -46,14 +126,6 @@
    "desc": "Jockey Billy Loughnane caps off a remarkable 2026 with a stunning five-timer at Lingfield, extending his tally to 312 winners for the calendar year.",
    "link": "https://www.bbc.com/sport/horse-racing/articles/c52eewygdg4wo",
    "time": "2026-12-31T21:02:04+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-   "desc": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
-   "link": "https://www.bbc.com/sport/football/articles/c65yygw78387o",
-   "time": "2026-12-31T20:39:11+00:00",
    "cat": "sport",
    "top": false
   },
@@ -98,14 +170,6 @@
    "top": false
   },
   {
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "desc": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-   "link": "https://www.bbc.com/news/articles/cm2kkvd35dldo",
-   "time": "2026-12-31T18:59:27+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
    "title": "Woman caught smuggling £400,000 worth of cannabis from Thailand to UK",
    "desc": "Charlie Griffiths, 25, claimed she had been on holiday when she was stopped at London Heathrow Airport.",
    "link": "https://www.bbc.com/news/articles/cm4gg75y3nw9o",
@@ -134,16 +198,8 @@
    "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
    "link": "https://www.bbc.com/news/articles/cwlyy8dexke3o",
    "time": "2026-12-31T17:53:40+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "'This is no way to live': Cubans call for change after US strikes",
-   "desc": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-   "link": "https://www.bbc.com/news/videos/cqe882jrwwweo",
-   "time": "2026-12-31T17:51:20+00:00",
-   "cat": "world",
-   "top": true
+   "cat": "sci",
+   "top": false
   },
   {
    "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
@@ -151,7 +207,7 @@
    "link": "https://www.bbc.com/news/articles/cj3vv9nvnk5go",
    "time": "2026-12-31T17:09:13+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Everton aiming to have new owners by summer 2027",
@@ -202,14 +258,6 @@
    "top": false
   },
   {
-   "title": "Google Maps waterfall joke got 'a bit out of hand'",
-   "desc": "Google is investigating reviews and photos of the so-called waterfall in Levenshulme.",
-   "link": "https://www.bbc.com/news/articles/c3j44n4r9v7jo",
-   "time": "2026-12-31T15:08:20+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
    "desc": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
    "link": "https://www.bbc.com/news/articles/cm788e8ppjjxo",
@@ -239,7 +287,7 @@
    "link": "https://www.bbc.com/news/articles/c6zjjnpp0nmko",
    "time": "2026-12-31T12:33:17+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
@@ -294,15 +342,23 @@
    "desc": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
    "link": "https://www.bbc.com/news/articles/c39ww88kpjpro",
    "time": "2026-12-31T10:11:44+00:00",
-   "cat": "world",
-   "top": true
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Maguire penalty award at Arsenal was incorrect - panel",
+   "desc": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+   "link": "https://www.bbc.com/sport/football/articles/cjlyyzd6nl5lo",
+   "time": "2026-12-31T10:02:13+00:00",
+   "cat": "sport",
+   "top": false
   },
   {
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
    "desc": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
    "link": "https://www.bbc.com/news/articles/cr1eegddg6ewo",
    "time": "2026-12-31T09:21:59+00:00",
-   "cat": "uk",
+   "cat": "biz",
    "top": false
   },
   {
@@ -338,14 +394,6 @@
    "top": false
   },
   {
-   "title": "Former Liberia vice-president ordered back to prison over drug charges",
-   "desc": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-   "link": "https://www.bbc.com/news/articles/crpddzjznj4yo",
-   "time": "2026-12-31T06:48:52+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Tribe could have lost some sight in right eye without Christmas operation",
    "desc": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
    "link": "https://www.bbc.com/sport/cricket/articles/cjzxx150rrpwo",
@@ -374,7 +422,7 @@
    "desc": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
    "link": "https://www.bbc.com/news/articles/cm933gg8dwl2o",
    "time": "2026-12-31T01:52:39+00:00",
-   "cat": "world",
+   "cat": "biz",
    "top": false
   },
   {
@@ -382,7 +430,7 @@
    "desc": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
    "link": "https://www.bbc.com/news/articles/cmkggw51egl3o",
    "time": "2026-12-31T00:10:50+00:00",
-   "cat": "uk",
+   "cat": "sci",
    "top": false
   },
   {
@@ -490,34 +538,10 @@
    "top": false
   },
   {
-   "title": "'The space mission that's kept me awake at night'",
-   "desc": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-   "link": "https://www.bbc.com/news/articles/c95yy5vpmmnlo",
-   "time": "2026-12-30T06:05:25+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
    "title": "The end of the world? Why some experts are worried - and others aren't",
    "desc": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
    "link": "https://www.bbc.com/news/articles/cw300l7240gdo",
    "time": "2026-12-30T01:03:49+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "Flooding and power outages as storms hit US coasts",
-   "desc": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
-   "link": "https://www.bbc.com/news/videos/c3kgg1ygyq09o",
-   "time": "2026-12-29T18:15:14+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "desc": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-   "link": "https://www.bbc.com/news/articles/cq999y8ezkxxo",
-   "time": "2026-12-29T16:18:28+00:00",
    "cat": "biz",
    "top": false
   },
