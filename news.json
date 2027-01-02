@@ -1,21 +1,149 @@
 {
- "updated": "2027-01-02T08:20:06.147276+00:00",
+ "updated": "2027-01-02T15:39:41.012280+00:00",
  "items": [
+  {
+   "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
+   "desc": "Mauricio Pochettino believes Manchester United are \"moving in the right direction,\" despite suffering a 4-2 away defeat to Brighton in the Premier League.",
+   "link": "https://www.bbc.com/sport/football/videos/c64gg2kp5rwvo",
+   "time": "2027-01-02T15:23:25+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+   "desc": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+   "link": "https://www.bbc.com/news/articles/cx7vv79ge32yo",
+   "time": "2027-01-02T15:20:32+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Burnham says UK does not support US-Israel strikes on Iran",
+   "desc": "In a statement, the prime minister said \"more conflict in the Middle East is not the answer\".",
+   "link": "https://www.bbc.com/news/articles/ck0557qgqrppo",
+   "time": "2027-01-02T15:11:15+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "UK flights to Middle East disrupted as travel warnings issued",
+   "desc": "British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.",
+   "link": "https://www.bbc.com/news/articles/cw77715y23r2o",
+   "time": "2027-01-02T14:40:58+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Who shone on landmark day and who was rusty? Brighton v Man Utd ratings",
+   "desc": "Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.",
+   "link": "https://www.bbc.com/sport/football/articles/c84ggr56pq2do",
+   "time": "2027-01-02T14:28:09+00:00",
+   "cat": "sport",
+   "top": false
+  },
   {
    "title": "What we know about US and Israel's latest strikes on Iran",
    "desc": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
    "link": "https://www.bbc.com/news/articles/ck9ddqxx042do",
-   "time": "2027-01-02T07:48:16+00:00",
+   "time": "2027-01-02T14:05:09+00:00",
    "cat": "world",
    "top": true
   },
   {
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "desc": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-   "link": "https://www.bbc.com/news/articles/cv4gg681zw37o",
-   "time": "2027-01-02T07:31:51+00:00",
+   "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+   "desc": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+   "link": "https://www.bbc.com/news/articles/c5399x2vlkvwo",
+   "time": "2027-01-02T13:33:15+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Arrests after 52 dogs stolen from research site",
+   "desc": "Police detain seven people after dogs are taken from a company that breeds beagles for testing.",
+   "link": "https://www.bbc.com/news/articles/c68jjgx81r8po",
+   "time": "2027-01-02T13:04:37+00:00",
    "cat": "uk",
    "top": true
+  },
+  {
+   "title": "Arrests in murder inquiry after man's disappearance",
+   "desc": "A man is held on suspicion of conspiracy to commit murder after arriving on a flight from the US.",
+   "link": "https://www.bbc.com/news/articles/cmp885r7y769o",
+   "time": "2027-01-02T12:57:55+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+   "desc": "Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.",
+   "link": "https://www.bbc.com/weather/articles/cmgqq3kwnpp2o",
+   "time": "2027-01-02T12:55:59+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Ex-Liverpool manager Rafael Benitez appointed Ipswich boss",
+   "desc": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+   "link": "https://www.bbc.com/sport/football/articles/c9m22yp3gm28o",
+   "time": "2027-01-02T12:48:39+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "desc": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+   "link": "https://www.bbc.com/news/articles/c9vgg7l80jjdo",
+   "time": "2027-01-02T11:21:44+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
+   "desc": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+   "link": "https://www.bbc.com/news/videos/c699915z3329o",
+   "time": "2027-01-02T11:15:04+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Ipswich reject Forest's bid for defender Davis",
+   "desc": "Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.",
+   "link": "https://www.bbc.com/sport/football/articles/c52ee3v8wdxgo",
+   "time": "2027-01-02T11:11:40+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Dangerous drivers who kill could face lifetime driving ban",
+   "desc": "Transport Secretary Heidi Alexander says while causing death by dangerous driving can carry a heavy prison sentence, it is \"simply not right or fair\" those convicted can drive again under existing laws.",
+   "link": "https://www.bbc.com/news/articles/c9144kmm5emyo",
+   "time": "2027-01-02T11:11:36+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Middle East conflict could tip world closer to recession, economist warns",
+   "desc": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+   "link": "https://www.bbc.com/news/articles/cmwyywkxe011o",
+   "time": "2027-01-02T10:51:56+00:00",
+   "cat": "biz",
+   "top": true
+  },
+  {
+   "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+   "desc": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+   "link": "https://www.bbc.com/sport/football/articles/cvlyy45gxr77o",
+   "time": "2027-01-02T09:26:07+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Littler 'might not' play in 2027 Premier League",
+   "desc": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days.",
+   "link": "https://www.bbc.com/sport/darts/articles/cm877j51n4djo",
+   "time": "2027-01-02T07:59:25+00:00",
+   "cat": "sport",
+   "top": false
   },
   {
    "title": "Babysitters & nappy-changing owner - England captain's rugby return",
@@ -26,35 +154,19 @@
    "top": false
   },
   {
-   "title": "Five-year-old boy dies in parents' arms after developing sepsis",
-   "desc": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
-   "link": "https://www.bbc.com/news/articles/cvwy0dr4rrwko",
-   "time": "2027-01-02T07:14:38+00:00",
+   "title": "Gay veteran wins review of 1980 sex attack case",
+   "desc": "Bernard Emslie denies that he pleaded guilty in 1980 to a charge of indecent assault, a court hears.",
+   "link": "https://www.bbc.com/news/articles/cm4gge2dx99qo",
+   "time": "2027-01-02T07:07:11+00:00",
    "cat": "uk",
    "top": false
-  },
-  {
-   "title": "Storm Eric brings snow and ice for parts of the UK",
-   "desc": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-   "link": "https://www.bbc.com/news/articles/c9vgg7l80jjdo",
-   "time": "2027-01-02T07:05:48+00:00",
-   "cat": "uk",
-   "top": true
   },
   {
    "title": "Raducanu helps GB win on her return from injury",
    "desc": "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
    "link": "https://www.bbc.com/sport/tennis/articles/c9gkkd86ddmxo",
    "time": "2027-01-02T06:59:27+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-   "desc": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
-   "link": "https://www.bbc.com/news/videos/cw622nvrj0r2o",
-   "time": "2027-01-02T06:53:12+00:00",
-   "cat": "world",
+   "cat": "uk",
    "top": false
   },
   {
@@ -74,14 +186,6 @@
    "top": false
   },
   {
-   "title": "Who am I? Plus today's other quizzes",
-   "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "link": "https://www.bbc.com/sport/football/articles/cq788x075nzjo",
-   "time": "2027-01-02T06:37:08+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
    "desc": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
    "link": "https://www.bbc.com/sport/football/articles/cq9881xjl9l4o",
@@ -90,11 +194,11 @@
    "top": false
   },
   {
-   "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
-   "desc": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "desc": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
    "link": "https://www.bbc.com/news/articles/cr8661pglw9go",
    "time": "2027-01-02T06:01:22+00:00",
-   "cat": "uk",
+   "cat": "world",
    "top": true
   },
   {
@@ -102,23 +206,7 @@
    "desc": "The opener of the latest series has attracted positive reviews from critics.",
    "link": "https://www.bbc.com/news/articles/c90kk3nxrxl5o",
    "time": "2027-01-02T05:27:29+00:00",
-   "cat": "cul",
-   "top": true
-  },
-  {
-   "title": "We're hearing sirens and seeing flares:  BBC reporter in Jerusalem",
-   "desc": "Iran has vowed a response to US-Israel strikes and air raid sirens have been heard across Israel.",
-   "link": "https://www.bbc.com/news/videos/cw8dd17gjn0jo",
-   "time": "2027-01-02T05:01:01+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-   "desc": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-   "link": "https://www.bbc.com/news/articles/cmkggry0lkxgo",
-   "time": "2027-01-02T03:28:53+00:00",
-   "cat": "world",
+   "cat": "uk",
    "top": true
   },
   {
@@ -126,14 +214,6 @@
    "desc": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
    "link": "https://www.bbc.com/news/articles/ck9ddqyqg8gwo",
    "time": "2027-01-02T02:33:52+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
-   "desc": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
-   "link": "https://www.bbc.com/news/articles/crq8ljw2wx9xo",
-   "time": "2027-01-02T01:47:25+00:00",
    "cat": "world",
    "top": false
   },
@@ -146,6 +226,22 @@
    "top": false
   },
   {
+   "title": "I kept my new year's resolution all year - here's how I did it",
+   "desc": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
+   "link": "https://www.bbc.com/news/articles/cm4gglgdkk92o",
+   "time": "2027-01-02T01:12:28+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "How Pepsi lost its fizz in the soda wars",
+   "desc": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+   "link": "https://www.bbc.com/news/articles/cwzr5gk76vj6o",
+   "time": "2027-01-02T01:07:52+00:00",
+   "cat": "biz",
+   "top": false
+  },
+  {
    "title": "Littler to face Humphries in titanic semi-final tie",
    "desc": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
    "link": "https://www.bbc.com/sport/darts/articles/cqdjj9g7pgg3o",
@@ -154,42 +250,10 @@
    "top": false
   },
   {
-   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-   "desc": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-   "link": "https://www.bbc.com/sport/football/articles/cv1jj5w51450o",
-   "time": "2027-01-01T23:51:39+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
-   "desc": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
-   "link": "https://www.bbc.com/sport/football/articles/cm200xdy25yzo",
-   "time": "2027-01-01T23:17:56+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Knight shines as Gloucester beat Bristol in snow",
-   "desc": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
-   "link": "https://www.bbc.com/sport/rugby-union/articles/cmdxx248y7d0o",
-   "time": "2027-01-01T23:06:34+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "My family received death threats - Calvert-Lewin",
    "desc": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
    "link": "https://www.bbc.com/sport/football/articles/crgqq3ny2q4no",
    "time": "2027-01-01T23:00:55+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Leeds beat struggling Everton to jump into top four",
-   "desc": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
-   "link": "https://www.bbc.com/sport/football/videos/cwkggnxm5n25o",
-   "time": "2027-01-01T22:39:12+00:00",
    "cat": "sport",
    "top": false
   },
@@ -210,7 +274,7 @@
    "top": false
   },
   {
-   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
    "desc": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
    "link": "https://www.bbc.com/news/articles/cw622g1xkmn2o",
    "time": "2027-01-01T21:48:47+00:00",
@@ -218,7 +282,15 @@
    "top": false
   },
   {
-   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "title": "Truck explosion in New York City injures eight people",
+   "desc": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "link": "https://www.bbc.com/news/articles/ck3008qlzrg3o",
+   "time": "2027-01-01T20:38:39+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight hurt",
    "desc": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
    "link": "https://www.bbc.com/news/articles/cre339210x1ko",
    "time": "2027-01-01T19:52:32+00:00",
@@ -231,14 +303,6 @@
    "link": "https://www.bbc.com/news/articles/c6pww7dl7ldgo",
    "time": "2027-01-01T19:33:30+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-   "desc": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-   "link": "https://www.bbc.com/sport/football/articles/cwm223yggr3no",
-   "time": "2027-01-01T19:08:26+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -250,7 +314,7 @@
    "top": false
   },
   {
-   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "title": "Cuba says drones targeted in US strikes were for defensive use",
    "desc": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
    "link": "https://www.bbc.com/news/articles/c94ggked2rzjo",
    "time": "2027-01-01T18:18:02+00:00",
@@ -271,15 +335,7 @@
    "link": "https://www.bbc.com/news/articles/cmx22q790zl6o",
    "time": "2027-01-01T17:37:50+00:00",
    "cat": "world",
-   "top": true
-  },
-  {
-   "title": "Inside the Havana shipyard targeted by US strikes",
-   "desc": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-   "link": "https://www.bbc.com/news/videos/c6pww7z5782ko",
-   "time": "2027-01-01T17:12:38+00:00",
-   "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
@@ -287,14 +343,6 @@
    "link": "https://www.bbc.com/weather/articles/crvgg8jelg1xo",
    "time": "2027-01-01T15:42:07+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "Man arrested over attempted rape of girl, 14",
-   "desc": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
-   "link": "https://www.bbc.com/news/articles/cqdjj9d17wnlo",
-   "time": "2027-01-01T15:33:11+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -314,14 +362,6 @@
    "top": false
   },
   {
-   "title": "Teen dies after car carrying seven people crashes",
-   "desc": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
-   "link": "https://www.bbc.com/news/articles/cvzeeln1w4x8o",
-   "time": "2027-01-01T12:26:53+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
    "title": "Lana Del Rey reveals release date for two new albums",
    "desc": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
    "link": "https://www.bbc.com/news/articles/c86229g1n7deo",
@@ -334,7 +374,7 @@
    "desc": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
    "link": "https://www.bbc.com/news/articles/cmlyy8yv9z7yo",
    "time": "2027-01-01T10:43:50+00:00",
-   "cat": "uk",
+   "cat": "biz",
    "top": false
   },
   {
@@ -343,22 +383,6 @@
    "link": "https://www.bbc.com/news/articles/cmqll2v049xvo",
    "time": "2027-01-01T09:40:46+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "'Christmas ruined' after woman's car locked in car park",
-   "desc": "A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.",
-   "link": "https://www.bbc.com/news/articles/c9144xpyk8rjo",
-   "time": "2027-01-01T07:26:56+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Two arrested after man dies in Slough triple stabbing",
-   "desc": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
-   "link": "https://www.bbc.com/news/articles/cm4gg7g9n3v7o",
-   "time": "2027-01-01T06:39:10+00:00",
-   "cat": "uk",
    "top": false
   },
   {
@@ -398,23 +422,7 @@
    "desc": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
    "link": "https://www.bbc.com/news/articles/cmwyynz2qyvlo",
    "time": "2027-01-01T01:08:55+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Lifelong smoking ban for under-18s starts in UK",
-   "desc": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
-   "link": "https://www.bbc.com/news/articles/cvy0ee88rwpxo",
-   "time": "2027-01-01T00:03:29+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-   "desc": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
-   "link": "https://www.bbc.com/news/videos/c3qjj4x7vvjeo",
-   "time": "2026-12-31T22:01:34+00:00",
-   "cat": "uk",
+   "cat": "cul",
    "top": false
   },
   {
@@ -530,14 +538,6 @@
    "top": false
   },
   {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "desc": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "link": "https://www.bbc.com/news/articles/c68jj04n48meo",
-   "time": "2026-12-30T16:27:31+00:00",
-   "cat": "biz",
-   "top": false
-  },
-  {
    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "desc": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
    "link": "https://www.bbc.com/news/articles/c6877pgrel7jo",
@@ -550,7 +550,7 @@
    "desc": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
    "link": "https://www.bbc.com/news/articles/cw3dd82971jgo",
    "time": "2026-12-30T10:47:35+00:00",
-   "cat": "biz",
+   "cat": "tech",
    "top": false
   },
   {
