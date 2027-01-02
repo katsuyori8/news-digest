@@ -1,13 +1,149 @@
 {
- "updated": "2027-01-01T20:16:43.303425+00:00",
+ "updated": "2027-01-02T01:27:40.792596+00:00",
  "items": [
   {
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "link": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o",
-   "time": "2027-01-01T20:09:27+00:00",
+   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "desc": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+   "link": "https://www.bbc.com/weather/articles/cj7520xvewpwo",
+   "time": "2027-01-02T01:17:07+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+   "desc": "The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.",
+   "link": "https://www.bbc.com/news/videos/cw8dd17gjn0jo",
+   "time": "2027-01-02T00:42:46+00:00",
    "cat": "world",
    "top": true
+  },
+  {
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "desc": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+   "link": "https://www.bbc.com/news/articles/c9vgg7l80jjdo",
+   "time": "2027-01-02T00:36:58+00:00",
+   "cat": "uk",
+   "top": true
+  },
+  {
+   "title": "Littler to face Humphries in huge semi-final clash",
+   "desc": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+   "link": "https://www.bbc.com/sport/darts/articles/cqdjj9g7pgg3o",
+   "time": "2027-01-02T00:03:42+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+   "desc": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+   "link": "https://www.bbc.com/sport/football/articles/cv1jj5w51450o",
+   "time": "2027-01-01T23:51:39+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "desc": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "link": "https://www.bbc.com/news/articles/cv4gg681zw37o",
+   "time": "2027-01-01T23:42:46+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+   "desc": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+   "link": "https://www.bbc.com/sport/football/articles/cm200xdy25yzo",
+   "time": "2027-01-01T23:17:56+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Knight shines as Gloucester beat Bristol in snow",
+   "desc": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
+   "link": "https://www.bbc.com/sport/rugby-union/articles/cmdxx248y7d0o",
+   "time": "2027-01-01T23:06:34+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "My family received death threats - Calvert-Lewin",
+   "desc": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+   "link": "https://www.bbc.com/sport/football/articles/crgqq3ny2q4no",
+   "time": "2027-01-01T23:00:55+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Leeds beat struggling Everton to jump into top four",
+   "desc": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+   "link": "https://www.bbc.com/sport/football/videos/cwkggnxm5n25o",
+   "time": "2027-01-01T22:39:12+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "desc": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+   "link": "https://www.bbc.com/news/articles/c5x220xz21k4o",
+   "time": "2027-01-01T22:23:24+00:00",
+   "cat": "sci",
+   "top": false
+  },
+  {
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "link": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o",
+   "time": "2027-01-01T22:20:53+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+   "desc": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+   "link": "https://www.bbc.com/news/articles/cvwy0dr4rrwko",
+   "time": "2027-01-01T21:48:58+00:00",
+   "cat": "uk",
+   "top": false
+  },
+  {
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "desc": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "link": "https://www.bbc.com/news/articles/cw622g1xkmn2o",
+   "time": "2027-01-01T21:48:47+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+   "desc": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
+   "link": "https://www.bbc.com/news/articles/ckq6692g1yg4o",
+   "time": "2027-01-01T21:47:59+00:00",
+   "cat": "world",
+   "top": true
+  },
+  {
+   "title": "Truck explosion in New York City injures eight people",
+   "desc": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "link": "https://www.bbc.com/news/articles/ck3008qlzrg3o",
+   "time": "2027-01-01T20:38:39+00:00",
+   "cat": "world",
+   "top": false
+  },
+  {
+   "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+   "desc": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+   "link": "https://www.bbc.com/sport/football/articles/cmy88dpn8g7po",
+   "time": "2027-01-01T20:17:58+00:00",
+   "cat": "sport",
+   "top": false
+  },
+  {
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "desc": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "link": "https://www.bbc.com/news/articles/cre339210x1ko",
+   "time": "2027-01-01T19:52:32+00:00",
+   "cat": "world",
+   "top": false
   },
   {
    "title": "Nigel Farage marries long-term partner Laure Ferrari",
@@ -15,30 +151,6 @@
    "link": "https://www.bbc.com/news/articles/c6pww7dl7ldgo",
    "time": "2027-01-01T19:33:30+00:00",
    "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Storm Eric brings snow and ice for parts of the UK",
-   "desc": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-   "link": "https://www.bbc.com/news/articles/c9vgg7l80jjdo",
-   "time": "2027-01-01T19:31:21+00:00",
-   "cat": "uk",
-   "top": true
-  },
-  {
-   "title": "Truck explosion in New York City injures eight people",
-   "desc": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
-   "link": "https://www.bbc.com/news/articles/ck3008qlzrg3o",
-   "time": "2027-01-01T19:12:43+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "desc": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-   "link": "https://www.bbc.com/news/articles/cv4gg681zw37o",
-   "time": "2027-01-01T19:10:11+00:00",
-   "cat": "world",
    "top": true
   },
   {
@@ -63,7 +175,7 @@
    "link": "https://www.bbc.com/news/articles/c94ggked2rzjo",
    "time": "2027-01-01T18:18:02+00:00",
    "cat": "world",
-   "top": true
+   "top": false
   },
   {
    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -88,30 +200,6 @@
    "time": "2027-01-01T17:12:38+00:00",
    "cat": "world",
    "top": true
-  },
-  {
-   "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-   "desc": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-   "link": "https://www.bbc.com/sport/football/articles/cmwyy7wlzd25o",
-   "time": "2027-01-01T16:52:59+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Powerful storm threatens second tornado near Los Angeles",
-   "desc": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-   "link": "https://www.bbc.com/news/articles/cw622g1xkmn2o",
-   "time": "2027-01-01T16:37:30+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
-   "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-   "desc": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-   "link": "https://www.bbc.com/sport/darts/articles/cqdjj9g7pgg3o",
-   "time": "2027-01-01T16:12:40+00:00",
-   "cat": "sport",
-   "top": false
   },
   {
    "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
@@ -146,27 +234,11 @@
    "top": false
   },
   {
-   "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-   "desc": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
-   "link": "https://www.bbc.com/news/articles/ckq6692g1yg4o",
-   "time": "2027-01-01T14:22:43+00:00",
-   "cat": "world",
-   "top": true
-  },
-  {
    "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
    "desc": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
    "link": "https://www.bbc.com/news/articles/ckpdd4v6xzx8o",
    "time": "2027-01-01T13:48:33+00:00",
    "cat": "cul",
-   "top": false
-  },
-  {
-   "title": "We discussed following legends - Maresca on Moyes chat",
-   "desc": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-   "link": "https://www.bbc.com/sport/football/articles/c6r77zny7jd7o",
-   "time": "2027-01-01T12:50:54+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -218,14 +290,6 @@
    "top": false
   },
   {
-   "title": "The surprise contenders in Europe's top leagues",
-   "desc": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
-   "link": "https://www.bbc.com/sport/football/articles/cw200zp08yl3o",
-   "time": "2027-01-01T09:50:10+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
    "title": "Is this really a 'weak ATP era'?",
    "desc": "Going into the 2027 season, the quality of the ATP top 10 and Alexander Zverev's status as world number one remains under question - so is this a weak era?",
    "link": "https://www.bbc.com/sport/tennis/articles/c6rmym3djmvpo",
@@ -238,23 +302,7 @@
    "desc": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
    "link": "https://www.bbc.com/news/articles/cmqll2v049xvo",
    "time": "2027-01-01T09:40:46+00:00",
-   "cat": "uk",
-   "top": false
-  },
-  {
-   "title": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
-   "desc": "Ten-time NBA All-Star Anthony Davis moves to the Golden State Warriors from the Washington Wizards as part of a trade that includes four-time NBA champion Draymond Green.",
-   "link": "https://www.bbc.com/sport/basketball/articles/cwz00d4850kmo",
-   "time": "2027-01-01T09:32:49+00:00",
-   "cat": "sport",
-   "top": false
-  },
-  {
-   "title": "Will 2027 finally see a new name on the Rugby World Cup?",
-   "desc": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
-   "link": "https://www.bbc.com/sport/rugby-union/articles/cmdeen25j8wno",
-   "time": "2027-01-01T08:54:41+00:00",
-   "cat": "sport",
+   "cat": "cul",
    "top": false
   },
   {
@@ -338,27 +386,11 @@
    "top": false
   },
   {
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "desc": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "link": "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
-   "time": "2026-12-31T20:15:31+00:00",
-   "cat": "world",
-   "top": false
-  },
-  {
    "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
    "desc": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
    "link": "https://www.bbc.com/news/videos/cqj99eprpv42o",
    "time": "2026-12-31T19:11:20+00:00",
    "cat": "sci",
-   "top": false
-  },
-  {
-   "title": "The men's footballers who could be on the move in January",
-   "desc": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-   "link": "https://www.bbc.com/sport/football/articles/cmrllk63201no",
-   "time": "2026-12-31T19:07:30+00:00",
-   "cat": "sport",
    "top": false
   },
   {
@@ -442,14 +474,6 @@
    "top": false
   },
   {
-   "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-   "desc": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
-   "link": "https://www.bbc.com/news/articles/c6kgrxe2k4g8o",
-   "time": "2026-12-31T06:52:41+00:00",
-   "cat": "sci",
-   "top": false
-  },
-  {
    "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
    "desc": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
    "link": "https://www.bbc.com/news/articles/c8933pzyr930o",
@@ -471,14 +495,6 @@
    "link": "https://www.bbc.com/news/articles/cm933gg8dwl2o",
    "time": "2026-12-31T01:52:39+00:00",
    "cat": "biz",
-   "top": false
-  },
-  {
-   "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-   "desc": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-   "link": "https://www.bbc.com/news/articles/cmkggw51egl3o",
-   "time": "2026-12-31T00:10:50+00:00",
-   "cat": "sci",
    "top": false
   },
   {
